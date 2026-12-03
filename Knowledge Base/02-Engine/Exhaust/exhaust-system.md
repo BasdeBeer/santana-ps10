@@ -123,6 +123,6 @@ Smoke limits are per CEE 72/306 and R 24-03. Noise is the mean maximum acoustic 
 
 ## Related
 
-- Engine torque table (manifold, turbocharger, elbow): `../Engine-Repair/training-engine-repair.md` section 8.
+- Engine torque table (manifold, turbocharger, elbow): `../Engine-Repair/engine-repair.md` section 8.
 - Intercooler removal with the radiator: Service Manual 6B-8.
 - Air intake system description: Service Manual section 6C; Training Manual fuel chapter p. 42.

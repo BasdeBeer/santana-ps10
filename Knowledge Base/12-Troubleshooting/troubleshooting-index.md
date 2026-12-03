@@ -11,13 +11,13 @@ Cross-reference only: where to look in the Knowledge Base and the manuals for ea
 - **Timing belt:** replace at 90,000 km (Service Manual 0B-2 maintenance schedule; procedure 6A-28). See `01-Maintenance-and-Lubrication/`
 
 ## Transmission
-- **Gearbox:** `03-Transmission/ZF-Gearbox/`
+- **Gearbox:** `03-Transmission/Gearbox/`
 - **Transfer case:** `03-Transmission/Transfer-Case/`
 - **Differentials:** `03-Transmission/Differentials/`
 - **Clutch:** `03-Transmission/Clutch/`
 
 ## Brakes
-- **Brake service, parking brake:** `05-Brakes/brakes-complete.md`
+- **Brake service, parking brake:** `05-Brakes/brakes.md`
 - **Rear brake disc replacement:** `05-Brakes/rear-brake-disc-replacement.md`
 
 ## Steering, suspension, tyres
@@ -25,7 +25,7 @@ Cross-reference only: where to look in the Knowledge Base and the manuals for ea
 - **General diagnosis tables (steering, suspension, tyres, vibration):** Service Manual Section 3-2 (3-2-1 onwards, PDF p.60)
 
 ## Electrical
-- **Fuses, bulbs, harness layout:** `08-Electrical/electrical-complete.md`
+- **Fuses, bulbs, harness layout:** `08-Electrical/electrical.md`
 - **Wiring diagrams (page index):** `08-Electrical/Wiring-Diagrams/wiring-diagrams-index.md`
 - **Warning lights:** `11-Owner-Guide/instruments-controls.md`
 

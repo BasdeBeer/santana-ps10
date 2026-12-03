@@ -2,7 +2,7 @@
 
 **Source:** Rear Brakes 5-29.pdf (1 scanned page).
 
-This page is Service Manual page 5-29 ("Brake disc substitution - Removal") with the lower half pasted over by typed notes from a previous owner/third party who did the job on a rear disc. Steps 1-5 are the printed Santana text. Steps 6-10 and "Installation" are the third party's notes, **not Santana manual text**. The original manual steps 6-9 and the manual installation torques are in `brakes-complete.md` (Service Manual 5-29, 5-30).
+This page is Service Manual page 5-29 ("Brake disc substitution - Removal") with the lower half pasted over by typed notes from a previous owner/third party who did the job on a rear disc. Steps 1-5 are the printed Santana text. Steps 6-10 and "Installation" are the third party's notes, **not Santana manual text**. The original manual steps 6-9 and the manual installation torques are in `brakes.md` (Service Manual 5-29, 5-30).
 
 ## Removal
 

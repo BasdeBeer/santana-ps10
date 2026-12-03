@@ -232,6 +232,6 @@ Wiring diagram only: fuel filter clog lamp and clog switch; fuel filter water pr
 
 ## Related
 
-- Engine special tools (790965 etc.) and common rail union torques: see `../Engine-Repair/training-engine-repair.md` sections 8 and 10.
+- Engine special tools (790965 etc.) and common rail union torques: see `../Engine-Repair/engine-repair.md` sections 8 and 10.
 - ECU connector pin tables: Service Manual 6C-37 to 6C-40.
 - Emission values: Service Manual 6C-6.

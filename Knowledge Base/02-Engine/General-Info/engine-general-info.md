@@ -107,7 +107,7 @@ Pressure lubrication by gear pump, pressure limiting valve, double-filtration oi
 | Periodic replacement, oil pan | 5.9 litres |
 | Periodic replacement, oil pan + filter | 7 litres |
 
-(Service Manual 0B-6 gives 7.3 litres for the drained engine; see `02-Engine/Lubrication/training-lubrication.md`.)
+(Service Manual 0B-6 gives 7.3 litres for the drained engine; see `02-Engine/Lubrication/lubrication.md`.)
 
 ## Cooling (6A-15)
 
@@ -118,7 +118,7 @@ By centrifugal pump, thermostat, fan with electromagnetic clutch, radiator, heat
 | Thermostat, beginning of opening | 79 °C ± 2 °C | 82 °C ± 2 °C |
 | Thermostat, maximum opening | 110 °C | 110 °C |
 
-Details: Section 6B and `02-Engine/Cooling-System/training-cooling-system.md`.
+Details: Section 6B and `02-Engine/Cooling-System/cooling-system.md`.
 
 ---
 

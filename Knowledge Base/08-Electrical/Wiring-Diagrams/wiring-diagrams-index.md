@@ -52,4 +52,4 @@ Notes:
 | ECU connector "B" pin list | 6C-39 | 421 |
 | Connection diagram, control unit to vehicle components (connector "B") | 6C-40 | 422 |
 
-Fuse ratings read from Diagrams-2 and the harness callout legends from 8-2 to 8-4 are in `../electrical-complete.md`.
+Fuse ratings read from Diagrams-2 and the harness callout legends from 8-2 to 8-4 are in `../electrical.md`.
