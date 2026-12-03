@@ -20,7 +20,7 @@ The two propeller shafts transmit motion from the transfer box to the front and 
 - Severe schedule (0B-3), item 3-4 Propeller shafts: inspect every 15,000 km / 9,000 miles / 12 months (severe codes B, D, E, H, I).
 
 Inspection (0B-18):
-1. With the vehicle on a pit or lift, turn the shafts sharply left and right by hand (see figure on 0B-18). The universal and constant velocity joints should show no clearance. The splines allow a maximum clearance of 0.10 mm; otherwise replace the faulty part.
+1. With the vehicle on a pit or lift, make quick left/right turning movements by hand as shown in the figure on 0B-18. The universal and constant velocity joints should show no clearance. The splines allow a maximum clearance of 0.10 mm; otherwise replace the faulty part.
 2. Road test: smooth running and no knocks in two-wheel and four-wheel drive; otherwise replace the faulty part.
 3. Check the tightness of the nuts at the flanges between the propeller shafts and the differential groups and transfer box: **2.8 ÷ 3.5 Kg-m (28 ÷ 35 Nm)**.
 
@@ -35,7 +35,7 @@ Lubrication (0B-18): grease the universal joints (nipples (1)) and the propeller
 ### Revision (4C-3, 4C-4)
 
 Splines:
-1. Fix the sleeve (2) in a bench vice.
+1. Remove item (1) (see figure on 4C-3) and fix the sleeve (2) in a bench vice.
 2. With a dial gauge on the shaft splines, rotate the shaft to find the play between splines. **Maximum play between splines: 0.10 mm.** Above this, replace the whole propeller shaft.
 
 Flange and joints:
@@ -47,7 +47,7 @@ Flange and joints:
 ### Crosshead (Universal Joint) Replacement (4C-4 to 4C-6)
 
 7. Before separating the two halves, check the alignment marks; make new ones if necessary to keep the original balance.
-8. Unscrew the cap (1) and pull the splined shaft (2) off.
+8. Unscrew the cap ("basket") (1) and pull the splined shaft (2) off.
 9. Remove the circlips (4) retaining the crosshead bearings.
 10. Using a tube with an internal diameter larger than the bearings and a soft drift slightly smaller than the bearings, press out the bearing on one side.
 11. The extracted bearing (5) ends up in the tube.
@@ -307,7 +307,7 @@ The repair can be done with the assembly on the axle, or with the assembly remov
 2. Reverse the removal, applying the recommended sealant to those mating surfaces and fitting new lock washers and new self-locking nuts.
    - **Nuts fixing differential group: 3.5 ÷ 4.25 Kg-m (35 ÷ 42.5 Nm)**
    - **Screws fixing driving flange: 3.5 ÷ 4.25 Kg-m (35 ÷ 42.5 Nm)**
-3. Refill with oil (0B-17: SAE 80W-90 API GL-5 hypoid oil, rear group 2,500 c.c.).
+3. Refill the differential with oil; the manual does not repeat this step here (0B-17: SAE 80W-90 API GL-5 hypoid oil, rear group 2,500 c.c.).
 
 ### Rear Shafts (Half Shafts) or Driving Flanges Replacement (4B-5, 4B-6)
 

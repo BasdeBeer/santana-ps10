@@ -4,7 +4,7 @@ Source: Parts Catalogue (`002  ZF equipped Parts catalogue (updated parts info).
 
 Which gearbox a vehicle has (notes on PDF p.121-122 and p.171-172): the LT-85 figures apply up to chassis VSFPSW20V00101807, except for a few pre-series vehicles that may have a ZF box; for chassis numbers 101750 to 101807 the catalogue says to check the shape of the gear lever. The ZF figures apply from chassis VSFPSW20V00101808. The LT-85 has a curved (or, on the very first vehicles, straight) gear lever and a Z-shaped handbrake lever; the ZF has a straight gear lever and a straight handbrake lever.
 
-Figures marked "BOITE LT85" in the catalogue (Fig. 41, 42, 43, 44, 45, 45A, 49, 50, 51, 79) do not apply to a ZF vehicle.
+The catalogue labels Fig. 41, 42, 43, 44, 45, 45A, 49, 50, 51 and 79 as LT-85 gearbox figures; check the label on the page before ordering from any transmission figure.
 
 The catalogue gives no internal parts breakdown for the ZF gearbox itself (no gears, shafts, bearings or synchronisers); only the complete gearbox number and the housings in Fig. 43A.
 
