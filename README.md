@@ -1,25 +1,22 @@
 # Santana PS10 Knowledge Base
 
-Documentation and knowledge base for a 2006 Santana PS10 station wagon.
+Documentation for a 2006 Santana PS10 station wagon (NL registration 24-BX-HS).
 
 ## Vehicle
 
 | | |
 |---|---|
-| **Engine** | Iveco 8140.43P, 2.8 Turbo Diesel, Euro III |
-| **Turbo** | Mitsubishi TD04 |
-| **Gearbox** | ZF LT-85 manual |
+| **Engine** | Iveco 2.8 turbo diesel, common rail, Bosch EDC MS 6.3 (plate 8140.43P) |
+| **Turbo** | Mitsubishi TD04L |
+| **Gearbox** | ZF manual |
 | **Transfer** | Part-time 4WD |
-| **Odometer** | ~120,000 km |
+
+Current odometer and service history: `Knowledge Base/01-Maintenance-and-Lubrication/maintenance-history.md`.
 
 ## What's in here
 
-- **`/Manuals/`** -- Original PDF service manual, parts catalogue, owner's manual, and training manual. Source of truth for all specs and procedures.
-- **`/Knowledge Base/`** -- Extracted markdown summaries organized by vehicle system, with a precomputed index layer in `00-Master-Index/` for fast lookups.
-- **`/Projects/`** -- Active retrofit and modification projects (cruise control, etc.).
-- **`/Verzekering/`** -- Insurance documents.
-- **`CLAUDE.md`** -- Instructions for Claude Code on how to use this repo.
-
-## Using with Claude Code
-
-Clone this repo and open it in Claude Code. The `CLAUDE.md` file tells Claude how to navigate the knowledge base, when to check source PDFs, and how to handle specs and part numbers. Ask it anything about the vehicle.
+- **`/Manuals/`** - Original PDF service manual, parts catalogue, owner's manual and training manual. Source of truth.
+- **`/Knowledge Base/`** - Markdown extracts organised by vehicle system, audited against the manuals, with lookup files in `00-Master-Index/`.
+- **`/Projects/`** - Cruise control retrofit, turbo investigation, speedometer issue.
+- **`/Verzekering/`** - Insurance documents (not in git).
+- **`CLAUDE.md`** - Instructions for Claude Code on how to use this repo.
