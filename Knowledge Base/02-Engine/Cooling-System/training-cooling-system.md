@@ -1,205 +1,64 @@
-# Santana PS10 EIII - Cooling System Training Manual
+# Engine Cooling System - General Description
 
-**Engine:** Iveco 8140.43P (2.8 TD, Euro III)
-**Source:** Dealer Training Manual - Cooling System (Pages 2-4)
+**Sources:**
+- Santana Training Manual, chapter 4 "Cooling System", chapter pages 2-4 (PDF pages 60-62). Scanned; read from page images.
+- The chapter repeats Service Manual 6B-2 and 6B-3 (PDF pages 373-374). The few extra values below are from the Service Manual pages cited next to them.
 
----
-
-## General Description
-
-The refrigeration system of engine is of forced circulation type and is constituted by the following elements:
-
-### System Components
-
-- **Reservoir Tank** - Cap incorporates two valves:
-  - One for emptying or flushing
-  - One for filling
-
-- **Radiator** - Dissipates heat that the cooling takes from the engine
-
-- **Thermometric Switch** - Fitted in the base of radiator getting on and off an electromagnetic fan
-
-- **Electromagnetic Fan** - Switching on when the temperature of coolant is 94 °C ± 2 °C and switching off at 80 °C ± 2 °C
-
-- **Heat Exchanger** - Cools oil of engine
-
-- **Centrifugal Type Water Pump** - Moved by the generator driving belt. In its axle incorporates the coupling bushing of the cooling fan
-
-- **Three Way Thermostat** - Regulating the flow of the refrigerating liquid
+The Training Manual chapter contains only the general description and the circuit diagram. Service procedures (electromagnetic pulley, water pump, thermostat, radiator) are in Service Manual Section 6B (6B-4 to 6B-11); coolant draining, filling and purging are in Service Manual 0B-8 to 0B-10 (`01-Maintenance-and-Lubrication/service-manual-maintenance.md`).
 
 ---
 
-## Running/Operation
+## 4.1 General Description (Training ch. 4 p. 2 / Service Manual 6B-2)
 
-### Thermostat Cold Startup
+The engine cooling system is of the forced circulation type and consists of:
 
-With a temperature of coolant below 79 °C ± 2 °C:
+- A reservoir tank whose cap incorporates two valves, one for emptying or flushing (outlet) and one for filling (inlet).
+- A radiator to dissipate the heat the coolant takes from the engine.
+- A thermometric switch fitted in the base of the radiator, switching an electromagnetic fan on and off.
+- An electromagnetic fan switching on when the coolant temperature is **94 °C ± 2 °C** and switching off at **80 °C ± 2 °C**.
+- A heat exchanger to cool the engine oil.
+- A centrifugal water pump driven by the generator driving belt. Its shaft carries the coupling hub of the cooling fan.
+- A three-way thermostat regulating the flow of coolant.
 
-- The water pump moves around the coolant from the engine and the heating system refrigerating the cylinders block and cylinder head (thermostat closed)
+## 4.2 Running (Training ch. 4 p. 2-3 / Service Manual 6B-2)
 
-### Thermostat Normal Operation
+- With the coolant temperature below 79 °C ± 2 °C, the water pump circulates the coolant through the engine and the heating system only, cooling the cylinder block and cylinder head (thermostat closed).
+- At normal coolant temperature (thermostat open), the thermostat sends the coolant heated by the engine to the radiator, and the water pump circulates all of the system coolant.
+- The circuit pressure, which varies with temperature, is regulated by the outlet and inlet valves of the reservoir tank cap.
 
-With a normal temperature of coolant (thermostat open):
+The outlet valve has two functions:
+- Keep the system slightly pressurized so as to raise the boiling point of the coolant.
+- Discharge to the outside the excess pressure produced when the coolant reaches too high a temperature.
 
-- The thermostat coolant heated by engine to radiator. In this situation, the water pump moves all of system coolant
+The inlet valve allows coolant to transfer from the reservoir tank to the radiator when there is a vacuum in the system because the coolant volume has decreased as its temperature dropped.
 
-### Pressure Regulation
+| | |
+|---|---|
+| Opening of flushing (outlet) valve | 1 ± 0.1 kg/cm² |
+| Opening of inlet valve | 0.005 ± 0.02 kg/cm² |
 
-The pressure of circuit, due to the changes of temperature, is regulated by the valves (outlet and inlet) of reservoir tank.
+(Both values as printed in the Training Manual and in Service Manual 6B-2.)
 
-**Outlet Valve Functions:**
-- Keep the system slightly pressurized in such a way the boiling point of coolant
-- Discharge outside the excess pressure produced when the coolant reaches too a high temperature
+**Thermostat opening - note on the 79 °C figure:** the running description above (written for both engine variants) says 79 °C. The general characteristics table in Service Manual 6A-15 gives the thermostat "beginning opening" as 79 °C ± 2 °C for the mechanical injection engine and **82 °C ± 2 °C for the common rail engine** (this vehicle), with maximum opening at 110 °C for both. Service Manual 6B-7 lists thermostat running data as: start of travel 79 °C ± 2 °C; travel at 97 °C ≥ 7 mm; travel at 110 °C ≤ 10.5 mm.
 
-**Inlet Valve Function:**
-- Allow the transfer of coolant from reservoir tank to the radiator when, within the system, there is a vacuum because decrease of coolant volume doesn't coolant temperature
+## 4.3 Diagram of the Cooling Circuit (Training ch. 4 p. 4 / Service Manual 6B-3)
 
-**Valve Specifications:**
-- Opening of flushing valve: 1 ± 0.1 Kg/cm²
-- Opening of inlet valve: 0.005 ± 0.02 Kg/cm²
+Legend of the figure (see the PDF for the drawing):
 
----
-
-## Cooling System Diagram
-
-**System Components (by number):**
-
-1. **Reservoir Tank** - Expansion tank with inlet/outlet valves
-2. **Degasifying Hoses** - Air release system
-3. **Thermostat Box** - Three-way thermostat assembly
-4. **Inlet Hose to Radiator** - From thermostat to radiator inlet
-5. **Outlet Hose of the Radiator** - From radiator to water pump
-6. **Water Radiator** - Main heat dissipation unit
-7. **By-pass Hose of Engine Filling and Heater Outlet** - Bypass system and heater circuit
-8. **Inlet Hose to Heater** - To vehicle cabin heating
-9. **Heat Exchanger** - Oil cooling unit for engine lubrication system
-
----
-
-## Thermostat Operation Specifications
-
-### Cold Start Condition
-Below 79 °C ± 2 °C:
-- Thermostat remains **closed**
-- Coolant bypasses radiator through engine heating circuit
-- Water pump circulates coolant through cylinder block and head only
-
-### Normal Operating Temperature
-Above 79 °C ± 2 °C:
-- Thermostat **opens**
-- Coolant flows through radiator for cooling
-- Fan electromagnetic switch engages at 94 °C ± 2 °C
-- Fan disengages at 80 °C ± 2 °C
-
-### Pressure System Details
-
-The cooling system is pressurized to raise the boiling point of the coolant and prevent cavitation.
-
-**Reservoir Cap Valve Functions:**
-- **Outlet (Relief) Valve**: Opens at 1 ± 0.1 Kg/cm² to prevent overpressurization
-- **Inlet (Check) Valve**: Opens at 0.005 ± 0.02 Kg/cm² to allow makeup coolant from reservoir
-
-**Maximum Thermostat Opening Temperature:** 110 °C
+1. Reservoir tank
+2. Degasifying hoses
+3. Thermostat box
+4. Inlet hose to radiator
+5. Outlet hose of the radiator
+6. Water radiator
+7. By-pass hose of engine filling and heater outlet
+8. Inlet hose to heater
+9. Heat exchanger
 
 ---
 
-## Cooling System Maintenance
+## Related Values From the Service Manual
 
-### Regular Inspection Items
-
-1. **Visual Inspections**
-   - Check hose condition and connections
-   - Inspect radiator for debris/blockage
-   - Check coolant level in reservoir (cold engine)
-   - Look for coolant leaks at connections
-
-2. **Coolant Checks**
-   - Verify coolant type (usually ethylene glycol based)
-   - Check concentration/freeze protection
-   - Change coolant per maintenance schedule
-   - Never mix different coolant types
-
-3. **Component Verification**
-   - Test thermostat operation
-   - Verify electromagnetic fan engagement
-   - Check water pump operation (no noise/vibration)
-   - Inspect heat exchanger for blockage
-
-### Service Intervals
-
-| Item | Interval (KM) | Interval (Miles) | Interval (Months) |
-|---|---|---|---|
-| Water Radiator and Air Radiator (Intercooler) Inspection | 10,000 | 6,000 | 8 |
-
----
-
-## Coolant Specifications
-
-### Recommended Type
-- **Standard**: Ethylene glycol based antifreeze/coolant
-- **Protection Level**: From -30 °C to +110 °C
-
-### System Capacity
-- Varies depending on configuration
-- Refer to service manual for exact capacity
-- Flush system completely during coolant change
-
-### Thermal Fan Engagement
-
-The electromagnetic fan is thermostat controlled:
-- **Engagement Temperature**: 94 °C ± 2 °C
-- **Disengagement Temperature**: 80 °C ± 2 °C
-- **Fan Type**: Electromagnetic with integrated bushing
-
----
-
-## Thermostat Replacement Notes
-
-- Maximum opening temperature: 110 °C
-- Thermostat is three-way type with bypass function
-- Must be properly seated in housing
-- Always use new gaskets/seals when replacing
-- Bleed system of air after thermostat replacement
-- Verify proper coolant flow after installation
-
----
-
-## System Pressure Relief
-
-The radiator cap serves critical safety functions:
-
-1. **Maintains System Pressure** - Elevates coolant boiling point
-2. **Prevents Overpressure** - Relief valve opens if pressure exceeds limit
-3. **Allows Makeup Coolant** - Check valve permits refilling from reservoir
-
-**Critical Safety Note:** Never open radiator cap on hot engine to prevent:
-- Sudden pressure release
-- Boiling coolant spray
-- Severe burns
-
-Allow engine to cool before servicing the cooling system.
-
----
-
-## Troubleshooting Common Issues
-
-| Problem | Possible Cause | Action |
-|---|---|---|
-| Overheating | Thermostat stuck closed, fan failure, blockage | Inspect thermostat, test fan, flush radiator |
-| Coolant Leaks | Deteriorated hoses, loose connections, pump seal | Inspect and replace hoses, tighten fittings |
-| Low Coolant Level | Leaks, evaporation | Check for leaks, refill with correct coolant |
-| Cold Engine | Thermostat stuck open, sensor failure | Replace thermostat, test temperature sensor |
-| Fan Always On | Thermostat stuck open, sensor malfunction | Diagnose sensor/thermostat |
-| Noise/Vibration | Water pump bearing wear | Replace water pump |
-
----
-
-## Safety Precautions
-
-1. **Never remove radiator cap on a hot engine**
-2. **Check coolant level only when engine is cold**
-3. **Use proper type of coolant for this engine**
-4. **Do not overfill the reservoir tank**
-5. **Ensure proper air bleeding after service**
-6. **Dispose of old coolant properly** - It is toxic
-
+- Coolant: 50 % demineralised water / 50 % Dinagel 9103 (Dinamic), Santana ref. 791008; total circuit capacity 12 litres (0B-9).
+- Severe-conditions inspection of water radiator and intercooler: every 10,000 km / 6,000 miles / 8 months (0B-3). Normal schedule: see 0B-2.
+- Thermostat cover fixing: 1.8 kg-m (18 Nm) (6B-7, 6B-11).

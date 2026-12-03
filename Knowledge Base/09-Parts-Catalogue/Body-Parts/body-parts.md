@@ -1,340 +1,255 @@
-# Body & Trim Parts Catalogue - Santana PS-10
+# Body Parts, 1st REM Figures (Parts Catalogue)
 
-**Section 6: Body Components**
-**Catalogue Number:** 790960-02I & 791124I
-**Edition:** 1st Revised & Original
+Source: Parts Catalogue (`002  ZF equipped Parts catalogue (updated parts info).pdf`), 1st REM supplement 791124I, section 6 BODY (PDF p.17-29). The supplement lists only the items that differ from the basic catalogue (790960-02I); for anything not listed here, use the basic-catalogue figure of the same number (PDF pages in `../Figure-Index/figure-index.md`). Fig. 91A (front bumper and grille) and Fig. 94A (instrument panel) appear in the supplement's index but their lists are in the main part of the PDF (p.188 and p.192) and are not extracted here.
 
----
+Notation (catalogue General Information, PDF p.40): a leading period on a description (`.SCREW`) marks a part that is a separately available component of the assembly listed above it; two periods mark a sub-component of that component. `AR` = as required, `D` = diameter, `T` = thickness, `L` = length, `STD` = standard, `N/` = no (without), `W/` = with, `EXC.` is not in the catalogue's abbreviation list; the remarks use it in the sense of "except". Type 1 = mechanical injection, Type 2 = common rail (PDF p.39). This vehicle is Type 2.
 
-## Overview
+## Fig. 80: Chassis Frame
 
-This comprehensive section covers all vehicle body, interior trim, and exterior components including:
-- Chassis frame and body structure
-- Doors, panels, and hinges
-- Interior seating and trim
-- Ventilation and heating systems
-- Electrical and mechanical accessories
+Source: PDF p.17
 
----
-
-## Body Section Figures (Pages 25-40)
-
-The body section encompasses the following major assemblies:
-
-### Chassis & Frame (Figures 80-90)
-- **Fig 80:** Chassis frame
-- **Fig 81:** Front frame
-- **Fig 82:** Front hood
-- **Fig 83:** Front fenders
-- **Fig 84:** Windshield glass
-- **Fig 85:** Front body panel
-- **Fig 86:** Door panel
-- **Fig 90A:** Rear body (from 1st REM pages 28-30)
-
-### Bumpers & Exterior (Figures 91-102)
-- **Fig 91A:** Front bumper & grille
-- **Fig 92:** Adjustment & RR bumper
-- **Fig 93:** Jack and tools
-- **Fig 94A:** Instrument panel
-- **Fig 101A:** Garnish/splash guard
-- **Fig 102:** Spare tire
-
-### Interior Systems (Figures 95-99)
-- **Fig 95B/95C:** Ventilator/heater (front & rear)
-- **Fig 96:** Heater control
-- **Fig 97A:** Anti-squeak sheets
-- **Fig 98A:** Floor carpet
-- **Fig 99A:** Interior trim
-
-### Seating & Comfort (Figures 112-114)
-- **Fig 112:** Front seat
-- **Fig 113:** Center seat
-- **Fig 114:** Side rear seat
-
-### Door & Window Hardware (Figures 103-110)
-- **Fig 103:** Door stopper
-- **Fig 104:** Front door lock
-- **Fig 105:** Rear door lock
-- **Fig 106:** Side door lock
-- **Fig 107:** Door regulator
-- **Fig 108:** Weatherstrip
-- **Fig 109:** Window glass
-- **Fig 110:** Mirror/sunroof
-
----
-
-## Detailed Component Reference
-
-### Figure 80: Chassis Frame
+Changed items only; full list PDF p.174-175. Service bulletin PS-009/04-I2 (PDF p.279-282) also modifies Fig. 80 frame and engine bracket references by VIN; read it before ordering frame parts.
 
 | Ref | Part No. | Description | Qty | Remarks |
 |-----|----------|-------------|-----|---------|
-| 1-2 | PS-401090 | FRAME ASSY | 1 | N/ AUX. HEATER,EXC. W/ FR; RR AIR CON |
-| 1-3 | PS-401091 | FRAME ASSY | 1 | N/ AUX. HEATER,W/ FR; RR AIR CON |
+| 1-2 | PS-401090 | FRAME ASSY | 1 | N/ AUX. HEATER: EXC. W/ FR+ RR AIR CON |
+| 1-3 | PS-401091 | FRAME ASSY | 1 | N/ AUX. HEATER: W/ FR+ RR AIR CON |
 | 1-4 | PS-401091 | FRAME ASSY | 1 | W/ AUX. HEATER |
-| 1-7 | PS-401088 | CROSSMEMBER ASSY, 6TH | 1 | - |
-| 3-8 | PS-410190 | HOOK, RR TOWING | 1 | - |
+| 37-2 | PS-401088 | .CROSSMEMBER ASSY, 6TH | 1 |  |
+| 38-2 | PS-410190 | ..HOOK, RR TOWING | 1 |  |
 
----
+## Fig. 83: Front Fender
 
-### Figure 83: Front Fender
+Source: PDF p.18
 
-| Ref | Part No. | Description | Qty | Remarks |
-|-----|----------|-------------|-----|---------|
-| 1-3 | PS-902066 | PANEL ASSY, FENDER RH | 1 | - |
-| 2-3 | PS-902064 | PANEL, FR RH | 1 | - |
-| 3-4 | PS-902065 | PANEL ASSY, FENDER LH | 1 | - |
-| 4-3 | PS-902063 | PANEL, FR LH | 1 | - |
-
----
-
-### Figure 90A: Rear Body (1st REM - Pages 28-29)
+Changed items only; full list PDF p.178.
 
 | Ref | Part No. | Description | Qty | Remarks |
 |-----|----------|-------------|-----|---------|
-| 1-1 | PS-901987 | RR BODY ASSY | 1 | TYPE 1N/AUX.HEATER, W/ FR; RR AIR CON |
-| 1-2 | PS-901983 | RR BODY ASSY | 1 | TYPE 1N/AUX.HEATER, EXC. W/ FR; RR AIR CON |
-| 1-3 | PS-902355 | RR BODY ASSY | 1 | TYPE 1.07/AUX.HEATER, N/ AUX.HEATER; W/ FR; RR AIR CON |
-| 1-4 | PS-902357 | RR BODY ASSY | 1 | TYPE 2.7 SEATS, N/AUX.HEATER; EXC. W/ FR; RR AIR CON |
-| 1-5 | PS-901985 | RR BODY ASSY | 1 | TYPE 2,EXC. 7 SEATS, N/AUX.HEATER; W/ FR; RR AIR CON |
-| 1-6 | PS-901991 | RR BODY ASSY | 1 | TYPE 2,EXC. 7 SEATS, N/AUX.HEATER; EXC. W/ FR; RR AIR CON |
-| 2-1 | PS-901981 | SIDE PANEL ASSY, LH | 1 | N/AUX.HEATER; W/ FR; RR AIR CON |
-| 2-2 | PS-901976 | SIDE PANEL ASSY, LH | 1 | EXC. W/ FR; RR AIR CON; W/ AUX.HEATER |
-| 3 | PS-901941 | SIDE PANEL, LH | 1 | - |
-| 4 | PS-901969 | RR PANEL, LH | 1 | - |
-| 5 | PS-901977 | SIDE PANEL ASSY, RH | 1 | - |
-| 6 | PS-901942 | SIDE PANEL, RH | 1 | - |
+| 1-3 | PS-902066 | PANEL ASSY, FENDER RH | 1 |  |
+| 2-3 | PS-902064 | .PANEL, FR RH | 1 |  |
+| 3-4 | PS-902065 | PANEL ASSY, FENDER LH | 1 |  |
+| 4-3 | PS-902063 | .PANEL, FR LH | 1 |  |
 
-*Continuation with items 7-33 showing crossmembers, brackets, fasteners, bands, rivets, and reinforcement components*
+## Fig. 88A: Rear Body
 
----
+Source: PDF p.19-21
 
-### Figure 91A: Front Bumper & Grille
+Replaces Fig. 88 (PDF p.183-184). Where a remark gives two conditions separated by a semicolon, either condition applies.
 
 | Ref | Part No. | Description | Qty | Remarks |
 |-----|----------|-------------|-----|---------|
-| TBD | - | BUMPER ASSY, FRONT | 1 | - |
-| TBD | - | GRILLE, RADIATOR | 1 | - |
-| TBD | - | BRACKETS & SUPPORTS | - | - |
-| TBD | - | FASTENERS | - | - |
+| 1-1 | PS-901987 | RR BODY ASSY | 1 | TYPE 1: N/ AUX. HEATER: W/ FR+ RR AIR CON |
+| 1-2 | PS-901983 | RR BODY ASSY | 1 | TYPE 1: N/ AUX. HEATER: EXC. W/ FR+ RR AIR CON; TYPE 1: W/ AUX. HEATER |
+| 1-3 | PS-902255 | RR BODY ASSY | 1 | TYPE 2: 7 SEATS: N/ AUX. HEATER: W/ FR+ RR AIR CON |
+| 1-4 | PS-902257 | RR BODY ASSY | 1 | TYPE 2: 7 SEATS: N/ AUX. HEATER: EXC. W/ FR+ RR AIR CON; TYPE 2: 7 SEATS: W/ AUX. HEATER |
+| 1-5 | PS-901985 | RR BODY ASSY | 1 | TYPE 2: EXC. 7 SEATS: N/ AUX. HEATER: W/ FR+ RR AIR CON |
+| 1-6 | PS-901991 | RR BODY ASSY | 1 | TYPE 2: EXC. 7 SEATS: N/ AUX. HEATER: EXC. W/ FR+ RR AIR CON; TYPE 2: EXC. 7 SEATS: W/ AUX. HEATER |
+| 2-1 | PS-901981 | .SIDE PANEL ASSY, LH | 1 | N/ AUX. HEATER: W/ FR+ RR AIR CON |
+| 2-2 | PS-901976 | .SIDE PANEL ASSY, LH | 1 | N/ AUX. HEATER: EXC. W/ FR+ RR AIR CON; W/ AUX. HEATER |
+| 3 | PS-901941 | ..SIDE PANEL, LH | 1 |  |
+| 4 | PS-901969 | ..RR PANEL, LH | 1 |  |
+| 5 | PS-901977 | .SIDE PANEL ASSY, RH | 1 |  |
+| 6 | PS-901942 | ..SIDE PANEL, RH | 1 |  |
+| 7 | PS-901970 | ..RR PANEL, RH | 1 |  |
+| 8 | PS-901677 | .SIDE PANEL EXTENSION ASSY, LH | 1 |  |
+| 9 | PS-901678 | .SIDE PANEL EXTENSION ASSY, RH | 1 |  |
+| 10 | 09125-84C00 | .BOLT | 2 |  |
+| 11-1 | PS-902195 | .CROSSMEMBER ASSY, NO. 2 | 1 | EXC. 7 SEATS |
+| 11-2 | PS-902203 | .CROSSMEMBER ASSY, NO. 2 | 1 | 7 SEATS |
+| 12 | PS-902195 | .CROSSMEMBER ASSY, NO. 3 | 1 |  |
+| 13 | PS-901951 | .TOP CAPPING ASSY, LH | 1 |  |
+| 14 | PS-901952 | .TOP CAPPING ASSY, RH | 1 |  |
+| 15 | PS-911515 | .BRACKET, RR CORNER LH | 1 |  |
+| 16 | PS-911516 | .BRACKET, RR CORNER RH | 1 |  |
+| 17 | PS-901590 | .PILLAR ASSY, RR LH | 1 |  |
+| 18 | PS-901591 | .PILLAR ASSY, RR RH | 1 |  |
+| 19 | PS-901544 | .CROSSMEMBER ASSY, RR | 1 |  |
+| 20 | 03141-04083 | .BOLT | 9 |  |
+| 21 | PS-902191 | .CROSSMEMBER ASSY, NO. 1 | 1 |  |
+| 22-1 | PS-902194 | .CROSSMEMBER ASSY, BELT | 1 | TYPE 1 |
+| 22-2 | PS-902192 | .CROSSMEMBER ASSY, BELT | 1 | TYPE 2 |
+| 23-1 | PS-901539 | .BAND ASSY | 2 | EXC. 7 SEATS |
+| 23-2 | PS-902204 | .BAND ASSY | 2 | 7 SEATS |
+| 24 | 03141-04083 | .BOLT | 4 |  |
+| 25 | 08310-00063 | .NUT, BAND | 2 | 7 SEATS (M6) |
+| 26 | PS-901279 | .CROSSMEMBER ASSY, FR | 1 |  |
+| 27 | 06006-84C00 | .POP RIVET | 16 |  |
+| 28 | RA608177 | .POP RIVET | 18 |  |
+| 29 | PS-901944 | .PANEL ASSY, RR FLOOR | 1 |  |
+| 30 | PS-901979 | .REINF ASSY, WHEEL HOUSING INNER | 2 |  |
+| 31 | PS-902252 | .BRACKET ASSY, RR SIDE SEAT BELT LH | 1 | 7 SEATS |
+| 32 | PS-902253 | .BRACKET ASSY, RR SIDE SEAT BELT RH | 1 | 7 SEATS |
+| 33 | 189475 | .RIVET | 16 | N/ AUX. HEATER: EXC. W/ FR+RR AIR CON; W/ AUX. HEATER |
+| 34 | PS-910577 | BAND | 1 |  |
+| 35 | 153976 | CLIP | 2 |  |
+| 36 | 03142-05123 | SCREW | 2 |  |
 
----
+## Fig. 93: Jack and Tool
 
-### Figure 93: Jack and Tools
+Source: PDF p.22
 
-| Ref | Part No. | Description | Qty | Remarks |
-|-----|----------|-------------|-----|---------|
-| 5-2 | PS-902219 | TOOL ASSY | 1 | - |
-| 6-2 | PS-901465 | TOOLBAG | 1 | - |
-
----
-
-### Figure 94A: Instrument Panel
-
-| Ref | Part No. | Description | Qty | Remarks |
-|-----|----------|-------------|-----|---------|
-| TBD | - | INSTRUMENT PANEL ASSY | 1 | - |
-| TBD | - | GAUGES & SWITCHES | - | - |
-| TBD | - | VENTS & CONTROLS | - | - |
-| TBD | - | TRIM & BEZELS | - | - |
-
----
-
-### Figure 95B: Front Ventilator/Heater
-
-| Ref | Part No. | Description | Qty | Remarks |
-|-----|----------|-------------|-----|---------|
-| TBD | - | HEATER CORE ASSY | 1 | - |
-| TBD | - | BLOWER MOTOR | 1 | - |
-| TBD | - | AIR CONTROL FLAPPER | - | - |
-| TBD | - | DUCTS & HOSE | - | - |
-
----
-
-### Figure 95C: Rear Ventilator/Heater
-
-| Ref | Part No. | Description | Qty | Remarks |
-|-----|----------|-------------|-----|---------|
-| TBD | - | REAR HEATER ASSY | 1 | Optional |
-| TBD | - | BLOWER MOTOR | 1 | - |
-| TBD | - | HOSE & DUCTING | - | - |
-| TBD | - | CONTROL ASSEMBLY | - | - |
-
----
-
-### Figure 97A: Anti-Squeak Sheets
-
-| Ref | Part No. | Description | Qty | Remarks |
-|-----|----------|-------------|-----|---------|
-| 1 | PS-916558 | ANTI-SQUEAK SHEET, NO.1 | 4 | - |
-| 2 | PS-916559 | ANTI-SQUEAK SHEET, NO.2 | 1 | - |
-| 3 | PS-916560 | ANTI-SQUEAK SHEET, NO.3 | 2 | - |
-| 4 | PS-916908 | ANTI-SQUEAK SHEET, NO.4 | 2 | - |
-| 5 | PS-916997 | ANTI-SQUEAK SHEET, NO.6 | 2 | - |
-| 6 | PS-916991 | ANTI-SQUEAK SHEET, PARKING BRAKE | 1 | - |
-| 7 | PS-916992 | ANTI-SQUEAK SHEET, SIDE GEAR BOX LH | 1 | - |
-| 8 | PS-916993 | ANTI-SQUEAK SHEET, SIDE GEAR BOX RH | 1 | - |
-| 9 | PS-916996 | ANTI-SQUEAK SHEET, WHEEL HOUSING | 34 | - |
-| 10 | PS-911004 | ANTI-SQUEAK SHEET, FENDER | 10 | - |
-| 11 | PS-916990 | ANTI-SQUEAK SHEET, UPPER GEAR BOX | 1 | - |
-| 12 | PS-911206 | ANTI-SQUEAK SHEET, FR DOOR | 4 | - |
-| 13 | PS-911205 | ANTI-SQUEAK SHEET, RR SIDE DOOR | 4 | - |
-
----
-
-### Figure 98A: Floor Carpet
+Changed items only; full list PDF p.190.
 
 | Ref | Part No. | Description | Qty | Remarks |
 |-----|----------|-------------|-----|---------|
-| 1 | PS-911768 | MAT, FRONT FLOOR LH | 1 | - |
-| 2 | PS-911769 | MAT, FRONT FLOOR RH | 1 | - |
-| 3 | PS-901863 | PAD ASSY, FLOOR TUNNEL | 1 | - |
-| 4 | PS-911772 | MAT, REAR BODY | 1 | - |
-| 5 | PS-910513 | SCUFF, SIDE SILL FR LH | 1 | - |
-| 6 | PS-910514 | SCUFF, SIDE SILL FR RH | 1 | - |
-| 7 | PS-910515 | SCUFF, SIDE SILL RR LH | 1 | - |
-| 8 | PS-910516 | SCUFF, SIDE SILL RR RH | 1 | - |
-| 9 | PS-910909 | SCUFF, BACK DOOR | 1 | - |
-| 10 | 03142-05123 | BOLT | 8 | - |
-| 11 | 00063-85C00 | BOLT | 14 | - |
+| 5-2 | PS-902219 | TOOL ASSY | 1 |  |
+| 6-2 | PS-901465 | .TOOLBAG | 1 |  |
+
+## Fig. 95B: Front Ventilator / Heater
+
+Source: PDF p.23
+
+Original Fig. 95 is on PDF p.193.
+
+| Ref | Part No. | Description | Qty | Remarks |
+|-----|----------|-------------|-----|---------|
+| 1 | PS-901481 | FAN & PROTECTOR ASSY | 1 |  |
+| 2 | PS-910690 | GASKET | 1 |  |
+| 3 | 08316-10083 | NUT | 4 |  |
+| 4 | PS-911767 | LOUVER, SIDE VENTILATION | 4 |  |
+| 5-1 | PS-601046 | HEATER & DUCTS VENTILATOR ASSY | 1 | N/ AIR CON |
+| 5-2 | PS-601045 | HEATER & DUCTS VENTILATOR ASSY | 1 | W/ AIR CON |
+| 6 | PS-710027 | FRONT COVER | 2 |  |
+| 7 | 08310-00083 | NUT | 2 |  |
+| 8 | 01550-06163 | BOLT | 1 |  |
+| 9 | 74812-82010 | PROTECTOR | 1 | W/ AIR CON |
+
+## Fig. 95C: Rear Ventilator / Heater
+
+Source: PDF p.24
+
+| Ref | Part No. | Description | Qty | Remarks |
+|-----|----------|-------------|-----|---------|
+| 1-1 | PS-610222 | REAR HEATER ASSY | 1 | N/ AIR CON |
+| 1-2 | PS-601005 | REAR HEATER ASSY | 1 | W/ RR AIR CON |
+| 2 | PS-610234 | REINFORCEMENT PANEL | 1 |  |
+| 3 | 08316-10083 | NUT | 4 |  |
+| 4 | 09160T08075 | PLAIN WASHER | 4 |  |
+| 5 | PS-610175 | VENTILATION GRID | 2 |  |
+| 6 | PS-710039 | PROTECTOR, FRONT HEATER | 1 |  |
+| 7 | 06006-84C00 | POP RIVET | 9 |  |
+| 8 | PS-610161 | HOSE, WATER INLET | 1 |  |
+| 9 | PS-610162 | HOSE, WATER OUTLET | 1 |  |
+| 10 | PS-610165 | CLAMP, HOSES AND A/C | 20 |  |
+| 11 | PS-000087 | BOLT | 18 |  |
+| 12 | 04007-86C00 | NUT | 8 |  |
+| 13 | PS-610168 | BRACKET, REAR CLAMP | 1 |  |
+| 14 | PS-610316 | PANEL, HEAT PROTECTOR | 1 |  |
+| 15 | 08002-86CA0 | CLAMP, HOSE | 2 |  |
+| 16 | 36990-85C10 | CLAMP | 1 |  |
+| 17 | PS-710040 | LOWER PROTECTOR, HEATER | 1 |  |
+| 18 | 02142-06353 | BOLT | 4 |  |
+| 19 | 08316-20063 | NUT | 2 |  |
+| 20 | PS-610157 | AIR CON WIRING HARNESS NO.1 | 1 |  |
+| 21 | PS-610255 | AIR CON WIRING HARNESS NO.2 | 1 |  |
+| 22 | PS-610156 | FLOOR WIRING HARNESS | 1 |  |
+| 23 | 01500-06553 | BOLT | 2 |  |
+| 24 | 09160-84C00 | PLAIN WASHER | 2 |  |
+
+## Fig. 97A: Anti-Squeak
+
+Source: PDF p.25
+
+Original Fig. 97 is on PDF p.195.
+
+| Ref | Part No. | Description | Qty | Remarks |
+|-----|----------|-------------|-----|---------|
+| 1 | PS-910558 | ANTI-SQUEAK SHEET, NO. 1 | 4 |  |
+| 2 | PS-910559 | ANTI-SQUEAK SHEET, NO. 2 | 1 |  |
+| 3 | PS-910560 | ANTI-SQUEAK SHEET, NO. 3 | 2 |  |
+| 4 | PS-910908 | ANTI-SQUEAK SHEET, NO. 4 | 2 |  |
+| 5 | PS-910907 | ANTI-SQUEAK SHEET, NO. 6 | 2 |  |
+| 6 | PS-910991 | ANTI-SQUEAK SHEET, PARKING BRAKE | 1 |  |
+| 7 | PS-910992 | ANTI-SQUEAK SHEET, SIDE GEAR BOX LH | 1 |  |
+| 8 | PS-910993 | ANTI-SQUEAK SHEET, SIDE GEAR BOX RH | 1 |  |
+| 9 | PS-910996 | ANTI-SQUEAK SHEET, WHEEL HOUSING | 34 |  |
+| 10 | PS-911004 | ANTI-SQUEAK SHEET, FENDER | 10 |  |
+| 11 | PS-910990 | ANTI-SQUEAK SHEET, UPPER GEAR BOX | 1 |  |
+| 12 | PS-911206 | ANTI-SQUEAK SHEET, FR DOOR | 4 |  |
+| 13 | PS-911205 | ANTI-SQUEAK SHEET, RR SIDE DOOR | 4 |  |
+
+## Fig. 98A: Floor Carpet
+
+Source: PDF p.26
+
+Original Fig. 98 is on PDF p.196.
+
+| Ref | Part No. | Description | Qty | Remarks |
+|-----|----------|-------------|-----|---------|
+| 1 | PS-911768 | MAT, FRONT FLOOR LH | 1 |  |
+| 2 | PS-911769 | MAT, FRONT FLOOR RH | 1 |  |
+| 3 | PS-901863 | PAD ASSY, FLOOR TUNEL | 1 |  |
+| 4 | PS-911772 | MAT, REAR BODY | 1 |  |
+| 5 | PS-910513 | SCUFF, SIDE SILL FR LH | 1 |  |
+| 6 | PS-910514 | SCUFF, SIDE SILL FR RH | 1 |  |
+| 7 | PS-910515 | SCUFF, SIDE SILL RR LH | 1 |  |
+| 8 | PS-910516 | SCUFF, SIDE SILL RR RH | 1 |  |
+| 9 | PS-910909 | SCUFF, BACK DOOR | 1 |  |
+| 10 | 03142-05123 | BOLT | 4 |  |
+| 11 | 00063-85C00 | BOLT | 14 |  |
 | 12 | PS-911084 | SATIN CARDBOARD | 1 | NOT ILLUSTRATED |
 
----
+## Fig. 99A: Interior Trim
 
-### Figure 99A: Interior Trim
+Source: PDF p.27
 
-| Ref | Part No. | Description | Qty | Remarks |
-|-----|----------|-------------|-----|---------|
-| 1 | PS-911691 | TRIM, FR DOOR RH | 1 | - |
-| 2 | PS-911690 | TRIM, FR DOOR LH | 1 | - |
-| 3 | 09409-07318-T01 | CLIP, TRIM (GRAY) | 30 | - |
-| 4 | PS-911693 | TRIM, CENTER DOOR RH | 1 | - |
-| 5 | PS-911692 | TRIM, CENTER DOOR LH | 1 | - |
-| 6 | 09409-07318-T01 | CLIP, TRIM (GRAY) | 26 | - |
-| 7 | PS-911781 | TRIM, RR DOOR | 1 | - |
-| 8 | 09409-07318-T01 | CLIP, TRIM (GRAY) | 15 | - |
-| 9 | PS-916574 | PLASTIC PANEL, FR DOOR | 2 | - |
-| 10 | PS-916576 | PLASTIC PANEL, CENTER DOOR | 2 | - |
-| 11 | PS-911535 | TRIM, INR SIDE UPPER LH | 1 | - |
-| 12 | PS-911536 | TRIM, INR SIDE UPPER RH | 1 | - |
-| 13 | 09409A19303 | CLIP, RR BELT TRIM | 8 | - |
-| 14 | 55934-85C00-SES | CLIP HANDLE | 2 | - |
-| 15 | PS-911332 | TRIM, INR CENTER WINDSHIELD | 1 | - |
-| 16 | PS-911333 | TRIM, INR CENTER WINDSHIELD LH | 1 | - |
-| 17 | PS-911334 | TRIM, INR CENTER WINDSHIELD RH | 1 | - |
-| 18 | PS-911337 | TRIM, INR COLUMN LH | 1 | - |
-| 19 | PS-911338 | TRIM, INR COLUMN RH | 1 | - |
-| 20 | PS-911709 | TRIM, RR BELT LH | 1 | - |
-| 21 | PS-911708 | TRIM, RR BELT RH | 1 | - |
-| 22 | PS-910702 | HANDLE, FR & CENTER DOOR | 1 | - |
-| 23 | 02112-05163 | SCREW, HANDLE | 8 | - |
-| 24 | PS-006067 | SCREW | 1 | - |
-| 25 | MUCH402 | HANDLE, RR DOOR | 1 | - |
-| 26 | 02112-08203 | SCREW | 1 | - |
-| 27 | 08321-31063 | SPRING WASHER | 2 | - |
-
----
-
-### Figure 101A: Garnish/Splash Guard
+Fig. 99 in the main part of the PDF is on p.197.
 
 | Ref | Part No. | Description | Qty | Remarks |
 |-----|----------|-------------|-----|---------|
-| 1 | PS-916294 | WIDE, FRONT LH | 1 | - |
-| 2 | PS-916295 | WIDE, FRONT RH | 1 | - |
-| 3 | 02142-06163 | BOLT | 49 | M6 |
-| 4 | PS-911794 | MOLDING, SIDE LH | 1 | - |
-| 5 | PS-911795 | MOLDING, SIDE RH | 1 | - |
+| 1 | PS-911691 | TRIM, FR DOOR RH | 1 |  |
+| 2 | PS-911690 | TRIM, FR DOOR LH | 1 |  |
+| 3 | 09409-07318-T01 | CLIP, TRIM (GRAY) | 30 |  |
+| 4 | PS-911693 | TRIM, CENTER DOOR RH | 1 |  |
+| 5 | PS-911692 | TRIM, CENTER DOOR LH | 1 |  |
+| 6 | 09409-07318-T01 | CLIP, TRIM (GRAY) | 26 |  |
+| 7 | PS-911781 | TRIM, RR DOOR | 1 |  |
+| 8 | 09409-07318-T01 | CLIP, TRIM (GRAY) | 15 |  |
+| 9 | PS-910574 | PLASTIC PANEL, FR DOOR | 2 |  |
+| 10 | PS-910576 | PLASTIC PANEL, CENTER DOOR | 2 |  |
+| 11 | PS-911335 | TRIM, INR SIDE UPPER LH | 1 |  |
+| 12 | PS-911336 | TRIM, INR SIDE UPPER RH | 1 |  |
+| 13 | 09409A10303 | CLIP, RR BELT TRIM | 8 |  |
+| 14 | 59934-85C00-5ES | CLIP, HANDLE | 2 |  |
+| 15 | PS-911332 | TRIM, INR CENTER WINDSHIELD | 1 |  |
+| 16 | PS-911333 | TRIM, INR CENTER WINDSHIELD LH | 1 |  |
+| 17 | PS-911334 | TRIM, INR CENTER WINDSHIELD RH | 1 |  |
+| 18 | PS-911337 | TRIM, INR COLUMN LH | 1 |  |
+| 19 | PS-911338 | TRIM, INR COLUMN RH | 1 |  |
+| 20 | PS-911709 | TRIM, RR BELT LH | 1 |  |
+| 21 | PS-911708 | TRIM, RR BELT RH | 1 |  |
+| 22 | PS-910702 | HANDLE, FR & CENTER DOOR | 7 |  |
+| 23 | 02112-05163 | SCREW, HANDLE | 8 |  |
+| 24 | PS-000067 | SCREW | 6 |  |
+| 25 | MUC1402 | HANDLE, RR DOOR | 1 |  |
+| 26 | 02112-06203 | SCREW | 2 |  |
+| 27 | 08321-31063 | SPRING WASHER | 2 |  |
+
+## Fig. 101A: Garnish / Splash Guard
+
+Source: PDF p.28
+
+Original Fig. 101 is on PDF p.199. "WIDE" is the catalogue's wording.
+
+| Ref | Part No. | Description | Qty | Remarks |
+|-----|----------|-------------|-----|---------|
+| 1 | PS-910294 | WIDE, FRONT LH | 1 |  |
+| 2 | PS-910295 | WIDE, FRONT RH | 1 |  |
+| 3 | 02142-06163 | BOLT | 39 | M6 |
+| 4 | PS-911794 | MOLDING, SIDE LH | 1 |  |
+| 5 | PS-911795 | MOLDING, SIDE RH | 1 |  |
 | 6 | 02112-06305 | BOLT | 1 | M6 |
-| 7 | PS-911429 | WIDE, REAR LH | 1 | - |
-| 8 | PS-911428 | WIDE, REAR RH | 1 | - |
+| 7 | PS-911429 | WIDE, REAR LH | 1 |  |
+| 8 | PS-911428 | WIDE, REAR RH | 1 |  |
 
----
+## Fig. 112: Front Seat
 
-### Figure 112: Front Seat
+Source: PDF p.29
+
+Changed items only; full list PDF p.210.
 
 | Ref | Part No. | Description | Qty | Remarks |
 |-----|----------|-------------|-----|---------|
-| 14-2 | PS-911778 | COVER, SEAT OUTER LH | 1 | - |
-| 15-2 | PS-911777 | COVER, SEAT OUTER RH | 1 | - |
-
----
-
-### Figure 113: Center Seat
-
-*To be extracted from 1st edition original catalogue*
-
----
-
-### Figure 114: Side Rear Seat
-
-*To be extracted from 1st edition original catalogue*
-
----
-
-## Door & Window Hardware
-
-### Figure 103: Door Stopper
-- Door opening limiters
-- Pivot hinges and stops
-
-### Figure 104: Front Door Lock
-- Door latch mechanisms
-- Lock cylinders
-- Operating rods
-
-### Figure 105: Rear Door Lock
-- Rear door latch
-- Child safety locks
-- Connectors
-
-### Figure 106: Side Door Lock
-- Side door security
-- Latch variations
-
-### Figure 107: Door Regulator
-- Window regulators (manual or power)
-- Guide channels
-- Motor assemblies (if electric)
-
-### Figure 108: Weatherstrip
-- Door seals
-- Glass seals
-- Adhesive strips
-
-### Figure 109: Window Glass
-- Tempered glass panels
-- Rubber seals
-- Adhesive components
-
-### Figure 110: Mirror/Sunroof
-- Side mirrors (manual or power)
-- Mounting brackets
-- Optional sunroof components
-
----
-
-## Body System Variants
-
-**TYPE 1 / TYPE 2 Differences:**
-- Slightly different engine bay layouts
-- Air conditioning system variations
-- Interior trim options
-- Seating configurations
-
----
-
-## Notes for Assembly
-
-1. **Frame Selection:** Verify auxiliary heater and air conditioning options
-2. **Rear Body:** Multiple configurations based on seating (5-7 seats)
-3. **Interior Trim:** Many clips and fasteners; refer to trim diagram for placement
-4. **Anti-Squeak:** Application specific; consult assembly manual
-5. **Door Panels:** Type-specific for proper fit and hardware compatibility
-
----
-
-*To be completed with additional detailed extractions from Pages 25-40 of the 1st edition*
-
-*References:*
-- Pages 26-30: Main body panels and frame
-- Pages 31-40: Interior components and hardware
+| 14-2 | PS-911778 | COVER, SEAT OUTER LH | 1 |  |
+| 15-2 | PS-911777 | COVER, SEAT OUTER RH | 1 |  |

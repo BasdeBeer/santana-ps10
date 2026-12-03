@@ -1,84 +1,115 @@
-# Santana PS10 EIII - Transfer Case Training Manual
+# Transfer Box (Service Manual Section 7D)
 
-**Vehicle:** Santana PS10 EIII
-**Engine:** Iveco 8140.43P (2.8 TD, Euro III)
-**Source:** Dealer Training Manual - Transfer Case Section
+Source: Service Manual PS10, Section 7D (7D-1 to 7D-36) and Section 0B (0B-2, 0B-3, 0B-16, 0B-33); Owner's Manual 11-3 where stated.
+Not extracted here (PDF only): exploded views (7D-3, 7D-4), rear seal replacement, 4WD switch replacement, transmission parking brake repair, speedometer gear box repair, removal/refitting of the transfer box (7D-15), speedometer cable replacement (7D-16) and the full transfer box overhaul (7D-17 to 7D-34).
 
----
+## General Description (7D-2)
 
-## Transfer Case Overview
+- The transfer box provides two speed ranges, "high" and "low". The change between them is not synchronised; it uses constant-mesh gears with a sliding sleeve.
+- Available modes: rear axle drive in high, four-wheel drive in high, four-wheel drive in low. (Owner's Manual 11-3: "High: 4x2/4x4; Low: 4x4".)
+- The transfer box is extended along its right side to carry the speedometer casing, the transmission (parking) brake and the front axle drive housing.
 
-The Santana PS10 features a transfer case system for all-wheel drive capability. This document provides training information on the transfer case.
+### Ratios
 
-### Transfer Case Maintenance Schedule
+| Range | Gear pairs (driven/drive) | Total reduction | Source |
+|-------|---------------------------|-----------------|--------|
+| High | 41/26 and 31/41 | 1.192 : 1 | Owner's Manual 11-3 (ratio); Service Manual 7D-2 (gear pairs) |
+| Low | 41/26 and 40/19 | 3.320 : 1 (Owner's Manual); 3.319 (Service Manual) | Owner's Manual 11-3; Service Manual 7D-2 |
 
-From the maintenance manual, the following service intervals apply:
+Caution about the source: the table on Service Manual 7D-2 prints these two columns under swapped headings (it shows 41/26 + 40/19 = 3.319 under "HIGH" and 41/26 + 31/41 = 1.192 under "LOW"). The Owner's Manual assignment (high 1.192, low 3.320) is used above.
 
-| Maintenance Item | Interval (KM) | Interval (Miles) | Interval (Months) | Operation |
-|---|---|---|---|---|
-| Transfer Box Oil | 30,000 | 18,000 | 24 | Replace or Change (R) |
+## Transfer Box Oil (0B-2, 0B-3, 0B-16, 0B-33)
 
-### Service Operations
+| Item | Value | Source |
+|------|-------|--------|
+| Oil grade | SAE 75W-90, API GL-4 | 0B-16 |
+| Oil grade as listed in the fluids table | SAE 75W-90, API-GL-5, Santana ref. 791004 | 0B-33 |
+| Quantity | 2,800 c.c. (2.8 L) | 0B-16 |
+| Plug thread sealant | TB 1215 / QUIMILOCK, ref. 791000 | 0B-16, 0B-33 |
+| Drain plug ("oil bleeder screw - transfer box") torque | 2.3 Kg-m (23 Nm) | 7D-35, 7A-8 |
 
-**Operation Code Meanings:**
-- **R** - Replace or Change oil
-- **I** - Inspect, correct, lubricate, clean as necessary
+The Service Manual contradicts itself on the API class: the procedure page (0B-16) says GL-4, the recommended fluids table (0B-33) says GL-5. The manuals do not resolve this.
 
-### Oil Specification
+**Schedule, normal driving (0B-2):** inspect (I) at 15,000 km, 45,000 km and 90,000 km. No scheduled replacement is listed under normal conditions. The schedule repeats after 120,000 km.
 
-The transfer case requires specialized all-wheel drive transmission fluid. The specific type and capacity should be verified in the OEM service documentation.
+**Schedule, severe driving (0B-3):** replace every 30,000 km / 18,000 miles / 24 months (severe codes B, E, H, I: muddy paths, short frequent trips in cold weather, towing, hired vehicles).
 
----
+**Level check (0B-16):**
+1. Vehicle on flat even ground, pit or lift. Check for leaks.
+2. Remove the level/filler plug (1). A small amount of oil should come out of the hole; if not, top up with the recommended oil.
+3. Clean plug and casing threads, apply the recommended sealant to the plug thread and tighten moderately.
 
-## Key Service Areas
+**Oil change (0B-16):**
+1. Remove the level/filler plug (1) and the drain plug (2). Let the oil drain, refit the drain plug with a new joint (washer) and tighten moderately.
+2. Fill and level with the recommended oil.
 
-1. **Fluid Service** - Oil change every 30,000 km
-2. **Fluid Type** - Check OEM specification for exact grade
-3. **Fluid Capacity** - Confirm in complete service manual
-4. **Drain/Fill Plugs** - Locate in service documentation
-5. **Seal Inspection** - Visual check for leaks
+## Diagnosis (7D-5)
 
----
+| State | Possible cause | Correction |
+|-------|----------------|------------|
+| Gear slips before engaging | Worn shift fork shaft | Replace |
+| | Worn shift fork | Replace |
+| | Weak or damaged locating springs | Replace |
+| | Worn bearings on input shaft or counter shaft | Replace |
+| | Worn chamfered tooth on sleeve and gears | Replace sleeve and gears |
+| Gears do not disengage | Shift fork shaft or shift fork deformed | Replace |
+| Hard shifting | Lubrication inadequate or insufficient | Replenish |
+| | Worn chamfered tooth on sleeve and gears | Replace sleeve or gear |
+| | Distorted shift shaft | Replace |
+| Noise | Lubrication inadequate or insufficient | Replenish |
+| | Damaged or worn bearing(s) | Replace |
+| | Damaged or worn gears | Replace |
+| | Worm damaged | Replace |
 
-## Torque Specifications
+## Torque (7D-35)
 
-Transfer case fasteners require specific torque values. These will be detailed in the complete service manual section covering transfer case removal and installation.
+"÷" in the manual denotes a range.
 
----
+| Element | Kg-m | Nm |
+|---------|------|-----|
+| Retaining screw - main shaft gear assembly | 6 ÷ 8 | 60 ÷ 80 |
+| Setscrews - speedometer casing | 4 ÷ 5 | 40 ÷ 50 |
+| Setscrews - double traction casing | 2.2 ÷ 2.8 | 22 ÷ 28 |
+| Fixing nut - front clamp (flange) | 14.6 ÷ 19.7 | 146 ÷ 197 |
+| Setscrews - spacer selector lever | 2.2 ÷ 2.8 | 22 ÷ 28 |
+| Setscrews - side cover | 1.5 ÷ 2 | 15 ÷ 20 |
+| Setscrews - brake plate for triple intermediate gear | 2.2 ÷ 2.8 | 22 ÷ 28 |
+| Setscrews - lower cover | 1.5 ÷ 2 | 15 ÷ 20 |
+| Setscrews - rear cover | 4 ÷ 5 | 40 ÷ 50 |
+| 4WD switch | 2 | 20 |
+| Fixing nuts and screws of constant velocity (joint) | 2.8 ÷ 3.5 | 28 ÷ 35 |
+| Fixing nuts - shoe-holder plate | 2 ÷ 2.5 | 20 ÷ 25 |
+| Oil bleeder screw - transfer box | 2.3 | 23 |
+| Setscrews - transfer box support | 7 ÷ 10 | 70 ÷ 100 |
+| Fixing nuts - transfer box silentblock support | 7 ÷ 10 | 70 ÷ 100 |
+| Fixing nuts - brake drum and clamp | 11.75 | 117.5 |
 
-## Important Maintenance Notes
+From the gearbox table (7A-38): set screws, transfer box to gear box: 5 Kg-m (50 Nm); setscrew, speedometer case to transfer box: 3.5 ÷ 4 Kg-m (35 ÷ 40 Nm).
 
-- Change transfer case fluid at regular intervals to maintain proper operation
-- Inspect for oil leaks at each service
-- Replace fluid and filter if contaminated
-- Do not overfill - follow capacity specifications
-- Use only OEM-approved transmission fluid
+## Installation Data and Tolerance (7D-36)
 
----
+The manual gives no units in this table.
 
-## Additional Documentation Required
+| Denomination | Data |
+|--------------|------|
+| Longitudinal play - main shaft gears | 0.05 ÷ 0.15 |
+| Play - triple intermediate gear | 0.00 ÷ 0.40 |
+| Applicable thickness to obtain pre-tighten (preload) for the main shaft bearings | 0.025 ÷ 0.076 |
+| Applicable thickness to obtain pre-tighten (preload) for the transfer drive gears | 0.025 ÷ 0.076 |
+| Parking brake maximum efficiency | Point 7 on the ratchet |
 
-Complete transfer case documentation would include:
+## Required Service Materials (7D-36)
 
-- Transfer case identification and specifications
-- Complete torque specifications table
-- Oil capacity in liters
-- Step-by-step removal/installation procedures
-- Seal replacement procedures
-- Special tools required
-- Electrical connector diagrams (if equipped with electronic controls)
-- Troubleshooting and diagnostic information
-- Four-wheel drive system operation overview
+| Application point | Product type | Ref. |
+|-------------------|--------------|------|
+| Joint surfaces - casings and covers | TB 1215 | 790997 |
+| Setscrews | LOCTITE 573 | 790998 |
+| Filling and oil bleeder screws | TB 1215 / QUIMILOCK | 791000 |
+| Axial washers and closing lip seals | AGUILA 95 | 790999 |
 
----
+## Special Tools (7D-36)
 
-## System Integration
-
-The transfer case integrates with:
-- Manual transmission (primary power input)
-- Front and rear differential systems
-- All-wheel drive control mechanisms
-- Vehicle electrical system (if electronically controlled)
-
-*For detailed procedures, torque specifications, and complete service information, refer to the complete Santana PS10 Service Manual*
-
+| Tool | Ref. |
+|------|------|
+| Girling levers | 191661 |
+| Seal fitter | 494688 |

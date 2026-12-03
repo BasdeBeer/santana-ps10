@@ -1,254 +1,105 @@
-# Santana PS10 EIII - Front and Rear Differential System Training Manual
+# Front and Rear Differentials (Service Manual Section 7E)
 
-**Vehicle:** Santana PS10 EIII
-**Engine:** Iveco 8140.43P (2.8 TD, Euro III)
-**Source:** Dealer Training Manual - Differential Systems
+Source: Service Manual PS10, Section 7E (7E-1 to 7E-18), Section 0B (0B-2, 0B-3, 0B-17, 0B-33) and Sections 4A/4B for on-vehicle removal; Owner's Manual 11-3 where stated.
+Not extracted here (PDF only): exploded views (7E-3, 7E-4) and the full strip-down, pinion height / preload / backlash adjustment procedures (7E-6 to 7E-16).
 
----
-
-## Differential System Overview
-
-The Santana PS10 features both front and rear differential systems for all-wheel drive capability. This document provides training information on differential maintenance and service.
-
----
-
-## Maintenance Schedule - Differential Groups
-
-### Regular Service Intervals
-
-| Maintenance Item | Interval (KM) | Interval (Miles) | Interval (Months) | Operation |
-|---|---|---|---|---|
-| **Gear Box Oil, Transfer Box, Differential Groups and Rotating Pivots** | 30,000 | 18,000 | 24 | Replace or Change (R) |
-
-### Maintenance Operation Codes
-
-- **R** - Replace or Change
-- **I** - Inspect, correct, lubricate, clean, purge or tighten if necessary
-
----
-
-## Differential Oil Specifications
-
-### Oil Type Requirements
-
-Differential oils must provide:
-- High film strength for gear protection
-- Proper viscosity for differential operation
-- Anti-wear and anti-corrosion additives
-- Compatibility with limited-slip friction additives (if equipped)
-
-### Oil Capacity
-
-Verify exact oil capacity in complete service documentation:
-- Front differential - [capacity TBD]
-- Rear differential - [capacity TBD]
-
----
-
-## Service Procedures Overview
-
-### Oil Change Procedure
-
-1. **Raise Vehicle** - Secure on jack stands
-2. **Locate Drain Plug** - Typically on bottom of differential housing
-3. **Drain Old Oil** - Allow complete drainage
-4. **Replace Drain Plug** - Clean and reinstall with new washer
-5. **Refill with Specified Oil** - Use OEM-approved differential oil
-6. **Check Level** - Verify on sight glass (if equipped) or by filler plug
-7. **Road Test** - Ensure smooth operation
-
-### Inspection Points
-
-During service, inspect for:
-- Leaks at housing seams
-- Worn or damaged seals
-- Proper fluid level
-- Fluid condition (color, smell, contamination)
-- Ring and pinion condition
-- Bearing operation (noise/vibration)
-
----
-
-## Differential Specifications
-
-### General Specifications
-
-| Component | Specification | Notes |
-|---|---|---|
-| Front Differential | Standard open type | Torque-sensitive locking optional |
-| Rear Differential | Standard open type | Limited-slip available |
-| Housing Material | Steel | Aluminum on some variants |
-| Sealing System | Multiple seals | Prevent oil loss and contamination |
-
-### Torque Specifications
-
-Specific torque values for:
-- Differential cover bolts
-- Pinion nut
-- Bearing cap bolts
-- Drain/fill plugs
-
-*Refer to complete service manual for exact values*
-
----
-
-## Common Differential Issues
-
-| Problem | Possible Cause | Action |
-|---|---|---|
-| Oil Leaks | Worn seals, loose bolts, cracks | Replace seals, tighten fasteners |
-| Noise | Low fluid, bearing wear, gear damage | Check fluid level, inspect gears |
-| Poor Traction | Limited-slip failure, worn clutches | Replace limited-slip unit if equipped |
-| Vibration | Imbalance, worn bearings, damaged gears | Inspect and replace as needed |
-| Grinding Sound | Gear damage, metal in oil | Complete fluid change, inspect gears |
-
----
-
-## Front Differential Service
-
-### Location and Access
-
-- Located at front axle assembly
-- Accessible from below vehicle
-- Requires axles to be partially removed for seal replacement
-
-### Service Highlights
-
-- Oil changes every 30,000 km
-- Seal inspection at each service
-- Bearing condition monitoring
-- Axle shaft seal replacement if leaking
-
----
-
-## Rear Differential Service
-
-### Location and Access
-
-- Located in rear axle housing
-- Accessible from below vehicle
-- Direct drain and fill access
-
-### Service Highlights
-
-- Oil change frequency: 30,000 km
-- Monitoring for leaks at axle seals
-- Limited-slip clutch inspection (if equipped)
-- Ring and pinion condition assessment
-
----
-
-## Rotating Pivots Lubrication
-
-The maintenance schedule includes "rotating pivots" service. This refers to:
-
-1. **Universal Joints** - Propeller shaft connections
-2. **CV Joints** - Constant velocity joints (front drive)
-3. **Differential Bearings** - Integral to differential operation
-
-All of these require:
-- Regular inspection for leaks
-- Proper lubrication
-- Boot condition checks (CV joints)
-- Grease replenishment if equipped with grease fittings
-
----
-
-## Limited-Slip Differential (if equipped)
-
-### Function
-
-- Automatically limits speed differential between wheels
-- Improves traction on slippery surfaces
-- Maintains standard differential function on firm surfaces
-
-### Maintenance Considerations
-
-- Requires special limited-slip differential oil
-- Friction modifier additives necessary
-- Complete fluid change per schedule
-- Do not use standard differential oil
-
-### Service Procedure Differences
-
-- Use exact OEM-specified fluid
-- May require special mixing procedures
-- Follow manufacturer's break-in procedures
-- Monitor for chatter (normal but audible)
-
----
-
-## All-Wheel Drive System Integration
-
-The differentials are part of the complete all-wheel drive system:
-
-**System Components:**
-- Manual transmission primary drive
-- Transfer case power distribution
-- Front differential assembly
-- Rear differential assembly
-- Propeller shafts connecting components
-- Axle shafts to wheels
-
-**Maintenance Philosophy:**
-- All components must be serviced on schedule
-- Proper fluid types critical for system longevity
-- Differential function affects overall vehicle handling
-
----
-
-## Safety and Best Practices
-
-### During Service
-
-1. Secure vehicle with proper jacks and stands
-2. Use drip pan to catch spilled oil
-3. Allow hot fluid to cool before handling
-4. Never work under unsupported vehicle
-5. Proper personal protective equipment (PPE)
-
-### Fluid Disposal
-
-- Used differential oil is hazardous waste
-- Dispose per environmental regulations
-- Never pour into drains or soil
-- Use certified recycling facilities
-
-### Torque Procedures
-
-- Always use calibrated torque wrench
-- Apply torque in recommended sequence (if multi-bolt)
-- Recheck critical fasteners after test drive
-- Use new gaskets/seals (do not reuse)
-
----
-
-## Additional Documentation Required
-
-Complete differential documentation would include:
-
-- Detailed identification procedures
-- Complete torque specification tables (all fasteners)
-- Ring and pinion removal/installation
-- Bearing replacement procedures
-- Seal replacement procedures
-- Backlash adjustment procedures
-- Carrier preload specifications
-- Special tools required
-- Troubleshooting diagnostic procedures
-- Electrical diagrams (if locking differentials equipped)
-- Propeller shaft balancing procedures
-
----
-
-## References and Related Sections
-
-See also:
-- Transfer Case Training Manual
-- Maintenance Schedule Documentation
-- Special Tools Reference
-- Torque Specification Appendix
-- Fluid and Lubricant Specifications
-
-*For detailed procedures and specifications, refer to the complete Santana PS10 Service Manual and OEM differential service literature*
-
+## General Description (7E-2)
+
+- The differentials use hypoid bevel pinion and crown wheel sets, fitted in the front and rear axles and bolted to each axle housing.
+- Front and rear differentials are dimensionally different and their components are not interchangeable, but the pinion/crown ratio is the same for both: **43:11** as standard (Owner's Manual 11-3: 43/11 = 3.909).
+- The manual requires genuine parts, the specified tightening torques and the recommended products.
+- The repair procedure described for the front differential also applies to the rear differential unless stated otherwise.
+
+The manuals reviewed for this file describe no differential lock and no limited-slip differential.
+
+## Differential Oil (0B-2, 0B-3, 0B-17, 0B-33)
+
+| Item | Value | Source |
+|------|-------|--------|
+| Oil grade (both differentials) | SAE 80W-90, API GL-5, hypoid gear oil; Santana ref. 791006 | 0B-17, 0B-33 |
+| Quantity, front differential group | 1,750 c.c. (1.75 L) | 0B-17 |
+| Quantity, rear differential group | 2,500 c.c. (2.5 L) | 0B-17 |
+| Plug thread sealant | TB 1215 / QUIMILOCK, ref. 791000 | 0B-17, 0B-33 |
+
+**Schedule, normal driving (0B-2):** at 15,000 km "R or I" (replace only after the first 15,000 km, otherwise inspect); inspect (I) at 45,000 km and 90,000 km. No further scheduled replacement is listed under normal conditions. The schedule repeats after 120,000 km.
+
+**Schedule, severe driving (0B-3):** gearbox oil, transfer box oil, differential groups oil and rotating pivots (items 3-1, 3-2, 3-3, 4-5): replace every 30,000 km / 18,000 miles / 24 months (severe codes B, E, H, I: muddy paths, short frequent trips in cold weather, towing, hired vehicles).
+
+The fluids table on 0B-33 lists the turning pivot oil as VALVULINA 140, ref. 791005.
+
+**Level check (0B-17):**
+1. Vehicle on flat even ground, pit or lift. Check for leaks.
+2. Remove the level/filler plug (1). A small quantity of oil should come out of the hole; if not, top up with the recommended oil.
+3. Clean plug and housing threads, apply the recommended sealant to the plug thread and tighten moderately.
+
+**Oil change (0B-17):**
+1. Remove the level/filler plug (1) and the drain plug (2). Let the oil drain, refit the drain plug with a new joint (washer) and tighten moderately.
+2. Fill and level with the recommended oil.
+
+## Diagnostic (7E-5)
+
+| Symptom | Probable reason | Action |
+|---------|-----------------|--------|
+| Gear noises | Lubricant spoiled or mixed with water | Replace |
+| | Lubricant unsuitable or insufficient | Replace or refill |
+| | Bad clearance between crown teeth and pinion | Adjust if necessary |
+| | Inadequate tooth contact between pinion and crown | Adjust or replace |
+| | Looseness of crown fixing bolts | Replace or tighten again |
+| | Planetary or spider gears damaged | Replace |
+| Bearing noises | Constant noise: lubricant spoiled or mixed with water | Replace |
+| | Constant noise: inadequate or insufficient lubricant | Replace or add |
+| | Noise when coasting: damaged pinion bearing(s) | Replace |
+| | Noise when turning: differential bearing damaged | Replace |
+
+## Removal and Installation on the Vehicle
+
+- Front differential group: Service Manual 4A-5 (see `../../06-Propeller-Shafts/propeller-shafts.md`).
+- Rear differential group: Service Manual 4B-3 (same file).
+- Nuts fixing the differential group to the axle housing, front and rear: 3.5 ÷ 4.25 Kg-m (35 ÷ 42.5 Nm); install new self-locking nuts (4A-5, 4B-4).
+- Pinion flange oil seal replacement: 4B-7 (rear; the front follows the same steps per 4A-8).
+
+## Tightening Torque Specification (7E-17)
+
+"÷" in the manual denotes a range.
+
+| Element | Differential | Kg-m | Nm |
+|---------|--------------|------|-----|
+| Nut fixing pinion flange | Front | 11.75 | 117.5 |
+| Nut fixing pinion flange | Rear | 14 ÷ 20 | 140 ÷ 200 |
+| Screws fixing crown wheel | Front | 5.5 ÷ 6.5 | 55 ÷ 65 |
+| Screws fixing crown wheel | Rear | 12 ÷ 14 | 120 ÷ 140 |
+| Screws fixing bearing caps ("rolling element lid") | Front | 8 ÷ 8.5 | 80 ÷ 85 |
+| Screws fixing bearing caps ("rolling element lid") | Rear | 12 ÷ 14 | 120 ÷ 140 |
+| Screws fixing half casings ("half sumps") on reinforced groups | | 5 ÷ 6 | 50 ÷ 60 |
+
+Notes:
+- Front pinion flange nut: 7E-10, the 7E-17 table, 4A-8 and 4A-22 all give 11.75 Kg-m (117.5 Nm). Step 13 on 7E-12 prints 11.24 Kg-m (112.4 Nm), which disagrees with the tables.
+- The pinion flange nut is locked with a new cotter pin (7E-12, 4B-7).
+- 7E-16 (rear differential): screws fixing the half casings of the differential box 5 ÷ 6 Kg-m (50 ÷ 60 Nm).
+
+## Data and Assembly Tolerances (7E-17)
+
+| Denomination | Front | Rear |
+|--------------|-------|------|
+| Resistance to pinion turning, measured without oil seal | 13 ÷ 15.2 Kg | 12.3 ÷ 14.3 Kg |
+| Maximum run-out ("alabeo") of crown wheel | 0.1 mm | 0.1 mm |
+| Play (backlash) between crown teeth and pinion | 0.2 ÷ 0.25 mm | 0.2 ÷ 0.25 mm |
+
+Unit note: the 7E-17 table gives the pinion turning resistance in "Kg", while the procedure text prints the same numbers as "13 ÷ 15,2 Kg-m (130 ÷ 152 Nm)" (front, 7E-11) and "12.3 ÷ 14.3 Kg-m (123 ÷ 143 Nm)" (rear, 7E-16). The manual is inconsistent; read the procedure in the PDF before setting pinion preload.
+
+## Required Service Material (7E-17)
+
+| Application point | Product type | Ref. |
+|-------------------|--------------|------|
+| Oil seals | AGUILA 95 | 790999 |
+| Screw threads | LOCTITE 573 | 790998 |
+
+## Special Tools (7E-18, 7E-9, 7E-11, 7E-12)
+
+| Tool | Ref. |
+|------|------|
+| Pinion adjusting (calibrating) gauge, front | 193349 |
+| Pinion adjusting (calibrating) gauge, rear | 262761 |
+| Bearing race ("trail") extractor / assembly tools | 262757 (and 262758 per 7E-9) |
+| Special key for the lateral adjusting nuts, front | 530105 |
+| Key for the lateral adjusting nuts, rear | 437100 (7E-12) |

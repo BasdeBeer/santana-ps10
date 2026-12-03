@@ -1,158 +1,197 @@
-# Complete Figure Index - Santana PS-10 Parts Catalogue
+# Figure Index (Parts Catalogue)
 
-## Engine Section (Section 2)
+Source: `002  ZF equipped Parts catalogue (updated parts info).pdf` (283 PDF pages). Page numbers below are PDF page numbers, not the numbers printed on the catalogue pages. Titles are as printed; pages printed in French have an English gloss added.
 
-| Figure | Title | Description | Page |
-|--------|-------|-------------|------|
-| 1 | Motor Assy | Complete engine assembly (Type 1 & 2 variants) | 28 |
-| 2 | Cylinder Block | Engine block components, fasteners, gaskets | 29 |
-| 3 | Oil Pan | Sump assembly, drain plug, gaskets, fasteners | 30 |
-| 4 | Engine Covers | Front cover, gaskets, brackets, protective components | 31-32 |
-| 5 | Engine Breather | Crankcase breather, hoses, clamps, fasteners | 33 |
-| 6 | Culasse (Cylinder Head) | Head assembly, gaskets, studs, fasteners (French designation) | 34 |
-| 7 | Cylinder Head Cover | Head cover assembly, gaskets, fasteners (Type-specific) | 35 |
-| 8 | Intake Manifold | Air intake elbow, gaskets, studs, sensors | 36 |
-| 9 | Exhaust Manifold | Exhaust manifold assembly, gaskets, studs, retainers, brackets | 37 |
-| 10 | Crankshaft & Connecting Rods | Crankshaft assembly, connecting rod assembly, fasteners | 38 |
-| 11 | Main & Rod Bearing | Main bearing sets, connecting rod bearings (various clearances) | 39 |
-| 12 | Piston Assy | Piston rings, piston pins, circlips | 40 |
-| 13 | Engine Flywheel | Flywheel assembly, ring gear, bolts, fasteners | 41 |
-| 14 | Gear Drive | Timing belt/drive, gears, cams, pulleys, tensioners | 42-43 |
-| 15 | Timing Parts | Camshaft, shims (extensive list T:3.25 through T:4.35) | 44-45 |
-| 16 | Injection Pump | Type 1 mechanical pump, Type 2 high pressure pump | 46 |
-| 17 | Injection Pump Drive | Injection pump spindle, hubs, fasteners | 47 |
-| 18 | Injector | Nozzle assembly, retainers, washers, bolts | 48 |
-| 19 | Injector Holder (Type 1) | Injector holder with extensive shim range (T:0.80 to T:1.84) | 49-50 |
+Lookup order given on the PDF's contents page (p.2): look for the figure in the 1st REM supplement first; if it was not updated, use the basic catalogue; for pick-up specific parts use the pick-up supplement.
 
-## Additional Engine Notes
+## Layout of the PDF
 
-- **Type 1:** Mechanical injection system
-- **Type 2:** Common rail diesel system with high-pressure pump
-- Multiple variants per component based on engine configuration
-- Shims available in precise increments for timing/valve clearance adjustment
-- Bearing sets with standard, -0.254mm, and -0.508mm clearances for main and connecting rod bearings
+| PDF pages | Content |
+|---|---|
+| 2 | Contents page (French) |
+| 3-34 | 1st REM supplement, catalogue No. 791124I (station wagon Type 1 / Type 2), published October 2004. Figure thumbnails p.8-10, parts lists p.12-29, part number index p.31-32 |
+| 35-231 | Basic catalogue, No. 790960-02I, 2nd edition, printed January 2003. General information p.39-41, figure thumbnails p.42-56, parts lists p.58-217, part number index p.219-228 |
+| 232-269 | Pick-up supplement, catalogue No. 791134I, published December 2004. Figure thumbnails p.236-238, parts lists p.240-266 |
+| 270-278 | Spanish "TRANSMISION" plates marked "ANIBAL MILITAR" (Fig. 46, 47, 48 of that section: transfer gears, selector forks, transfer case), described on the contents page as the plates for vehicles with the ZF gearbox |
+| 279-282 | Service bulletin PS-009/04-I2 (18-05-2004): new frame assembly and front engine brackets, modifications to Fig. 36 and Fig. 80, with VIN break points |
 
----
+## 1st REM supplement (check first)
 
-## Electrical Section (Section 4)
+| Fig. | Title | PDF page | Note |
+|---|---|---|---|
+| 40 | Label | 12 | Changed items only |
+| 60A | Rear Lamps | 14 |  |
+| 61 | Wiring Harness | 15 | Changed items only |
+| 80 | Chassis Frame | 17 | Changed items only |
+| 83 | Front Fender | 18 | Changed items only |
+| 88A | Rear Body | 19-21 |  |
+| 93 | Jack and Tool | 22 | Changed items only |
+| 95B | FR Ventilator / Heater | 23 |  |
+| 95C | RR Ventilator / Heater | 24 |  |
+| 97A | Anti-Squeak | 25 |  |
+| 98A | Floor Carpet | 26 |  |
+| 99A | Interior Trim | 27 |  |
+| 101A | Garnish / Splash Guard | 28 |  |
+| 112 | Front Seat | 29 | Changed items only |
 
-*To be extracted from pages 15-24 of the 1st edition catalogue*
+The supplement's thumbnail index also shows Fig. 35A, 56, 59, 69, 72, 91A and 94A, marked as integrated or updated in the main catalogue; their lists are at the basic-catalogue pages below.
 
----
+## Basic catalogue
 
-## Suspension & Brake Section (Section 5)
+### Section 2: Engine
 
-*To be extracted from pages 20-25 of the 1st edition catalogue*
+| Fig. | Title | PDF page |
+|---|---|---|
+| 1 | Motor Assy | 58 |
+| 2 | Cylinder Block | 59 |
+| 3 | Oil Pan | 60 |
+| 4 | Engine Covers | 61-62 |
+| 5 | Engine Breather | 63 |
+| 6 | Culasse (cylinder head; French page) | 64 |
+| 7 | Cylinder Head Cover | 65 |
+| 8 | Intake Manifold | 66 |
+| 9 | Exhaust Manifold | 67 |
+| 10 | Crankshaft / Connecting Rods | 68 |
+| 11 | Main & Rod Bearing | 69 |
+| 12 | Piston Assy | 70 |
+| 13 | Engine Flywheel | 71 |
+| 14 | Gear Drive | 72-73 |
+| 15 | Timing Parts | 74-75 |
+| 16 | Injection Pump | 76 |
+| 17 | Injection Pump Drive | 77 |
+| 18 | Injector | 78 |
+| 19 | Injector Holder (Type 1) | 79-81 |
+| 20 | Injection Piping (Type 1) | 82 |
+| 20A | Injection Piping (Type 2) | 83 |
+| 21 | Turbocharger | 84 |
+| 22 | Supercharging Lines | 85 |
+| 23 | Oil Dipstick | 86 |
+| 24 | Oil Pump | 87 |
+| 25 | Oil Piping (scanned page, no text layer) | 88 |
+| 26 | Oil Pressure Valve | 89 |
+| 27 | Water Pump | 90 |
+| 28 | Water Piping | 91 |
+| 29 | Thermostat | 92 |
+| 30 | Pre-Heating System | 93 |
+| 31 | Engine Elevation Mounting | 94 |
+| 32 | Flywheel Housing | 95 |
+| 33 | Air Cleaner | 96 |
+| 34 | Control Cable & Pedal | 97 |
+| 35 | Muffler | 98 |
+| 35A | Muffler (scanned page; carries a French note about compatibility with Fig. 35, read it before ordering exhaust parts) | 99 |
+| 36 | Engine Mounting (scanned page; see also bulletin PS-009/04-I2, PDF p.279-282) | 100 |
+| 37 | Delivery Pipe (Type 1) | 101 |
+| 37A | Delivery Pipe (Type 2; French page) | 102-103 |
+| 38 | Water Hose | 104 |
+| 39 | Radiator | 105 |
+| 40 | Label | 106 |
 
----
+### Section 3: Transmission
 
-## Body Section (Section 6)
+| Fig. | Title | PDF page |
+|---|---|---|
+| 41 | Embrayage / clutch (LT-85 gearbox; French page) | 109 |
+| 41A | Embrayage / clutch (ZF gearbox; French page) | 110 |
+| 42 | Transmission (LT-85 gearbox) | 111-113 |
+| 43 | Transmission Case (LT-85 gearbox; scanned pages) | 114-115 |
+| 43A | Carter de boîte de vitesse / gearbox housing (ZF; French page) | 116 |
+| 44 | Gear Shift Fork (LT-85 gearbox) | 117-118 |
+| 45 | Gear Shift Control (LT-85, straight lever, very first vehicles) | 119-120 |
+| 45A | Levier de boîte de vitesse / gear lever (LT-85, curved lever; up to chassis VSFPSW20V00101807) | 121 |
+| 45B | Levier de boîte de vitesse / gear lever (ZF, straight lever; from chassis VSFPSW20V00101808) | 122 |
+| 46 | Propeller Shafts (scanned page) | 123 |
+| 47 | Front Differential Gear | 124-126 |
+| 48 | Rear Differential Gear | 127-128 |
+| 49 | Transfer Gear (LT-85 gearbox) | 129-132 |
+| 50 | Transfer Gear Shifting (LT-85 gearbox) | 133 |
+| 51 | Transfer Case (LT-85 gearbox) | 134-135 |
+| 52 | Levier de boîte de transfert / transfer lever (French page) | 136 |
 
-*To be extracted from pages 25-40 of the 1st edition catalogue*
+### Section 4: Electrical
 
----
+| Fig. | Title | PDF page |
+|---|---|---|
+| 53 | Starting Motor | 138 |
+| 54 | Generator | 139-140 |
+| 55 | Battery | 141 |
+| 56 | Contrôles électriques / electrical control (French page) | 142 |
+| 57 | Combiné d'instruments / instrument cluster (French page) | 143 |
+| 58 | Phares avant / head lamps (French page) | 144 |
+| 59 | Lampes avant et d'habitacle / front & room lamps (French page) | 145 |
+| 60 | Rear Lamps (superseded by Fig. 60A, PDF p.14) | 146 |
+| 61 | Wiring Harness (1st REM changes on PDF p.15) | 147-148 |
+| 62 | Front Windshield Wiper | 149 |
+| 63 | Cylindres de serrures / lock set (French page) | 150 |
 
-## Complete Catalogue Cross-Reference
+### Section 5: Suspension / Brake
 
-### 1st Edition (Updated) - Pages 3-43
-- Station wagon Type 1 & Type 2 (updated figures)
-- Figure thumbnails: Pages 8-10
-- Detailed exploded diagrams and parts lists
+| Fig. | Title | PDF page |
+|---|---|---|
+| 64 | Essieu avant / front axle, up to VSFPSW20V00101209 (French pages) | 152-153 |
+| 64-1 | Essieu avant / front axle, from VSFPSW20V00101210 (French pages) | 154-155 |
+| 65 | Front Axle Housing | 156 |
+| 66 | Front Suspension (scanned page) | 157 |
+| 67 | Rear Axle | 158 |
+| 68 | Rear Suspension (scanned page) | 159 |
+| 69 | Roues / road wheels (French page) | 160 |
+| 70 | Steering Wheel | 161 |
+| 71 | Steering Column | 162 |
+| 72 | Barres et boîtier de direction / steering link & gear box (French page) | 163 |
+| 73 | Steering Pump | 164 |
+| 74 | Maître cylindre de frein / brake master cylinder (French page) | 165 |
+| 75 | Clutch Pedal | 166 |
+| 76 | Brake Piping | 167-168 |
+| 77 | Freins avant / front brakes (French page) | 169 |
+| 78 | Rear Wheel Brake | 170 |
+| 79 | Frein à main / handbrake (LT-85 gearbox, Z lever; up to chassis VSFPSW20V00101807) | 171 |
+| 79A | Frein à main / handbrake (ZF gearbox, straight lever; from chassis VSFPSW20V00101808) | 172 |
 
-### 1st Edition (Original) - Pages 44-235
-- Station wagon Type 1 & Type 2 (first version)
-- Original figure thumbnails: Pages 52-66
-- Complete parts specifications
+### Section 6: Body
 
-### Pickup Section - Pages 236-272
-- Pick-up Type 1 & Type 2 variants
-- Pickup-specific components
+| Fig. | Title | PDF page |
+|---|---|---|
+| 80 | Chassis Frame (1st REM changes on PDF p.17; bulletin PS-009/04-I2 on PDF p.279-282) | 174-175 |
+| 81 | Front Frame | 176 |
+| 82 | Front Hood | 177 |
+| 83 | Front Fenders (1st REM changes on PDF p.18) | 178 |
+| 84 | Windshield Glass | 179 |
+| 85 | Front Body | 180 |
+| 86 | Door Panel | 181 |
+| 87 | Hinges | 182 |
+| 88 | Rear Body (superseded by Fig. 88A, PDF p.19-21) | 183-184 |
+| 89 | Side Rear Body | 185 |
+| 90 | Body Mounting | 186 |
+| 91 | Pare-choc et calandre avant / front bumper & grille, 1st version (French page) | 187 |
+| 91A | Pare-choc et calandre avant / front bumper & grille, 2nd version (French page) | 188 |
+| 92 | Abutment & Rear Bumper | 189 |
+| 93 | Jack and Tools (1st REM changes on PDF p.22) | 190 |
+| 94 | Tableau de bord / instrument panel, rectangular air vents (French page) | 191 |
+| 94A | Tableau de bord / instrument panel, round air vents (French page) | 192 |
+| 95 | Ventilator / Heater (see also Fig. 95B, 95C, PDF p.23-24) | 193 |
+| 96 | Commandes de chauffage / heater control (French page) | 194 |
+| 97 | Anti-Squeak (see Fig. 97A, PDF p.25) | 195 |
+| 98 | Floor Carpet (see Fig. 98A, PDF p.26) | 196 |
+| 99 | Garnitures intérieures / interior trim (French page; see Fig. 99A, PDF p.27) | 197 |
+| 100 | Roof Panel | 198 |
+| 101 | Garnish / Splash Guard (see Fig. 101A, PDF p.28) | 199 |
+| 102 | Spare Tire | 200 |
+| 103 | Door Stopper | 201 |
+| 104 | Serrures de portes avant / front door lock (French page) | 202 |
+| 105 | Rear Door Lock | 203 |
+| 106 | Side Door Lock | 204 |
+| 107 | Door Regulator | 205 |
+| 108 | Weather Strip (scanned page) | 206 |
+| 109 | Window Glass | 207 |
+| 110 | Mirror / Sunvisor | 208 |
+| 111 | Réservoir à carburant / fuel tank (French page) | 209 |
+| 112 | Front Seat (1st REM changes on PDF p.29) | 210 |
+| 113 | Banquette centrale / center seat (French page) | 211 |
+| 114 | Side Rear Seat | 212 |
+| 115 | Ceintures de sécurité / seat belts (French page) | 213 |
+| 116 | Door Glass Run | 214-215 |
+| 117 | Silencer | 216 |
+| 118 | Mayor Units | 217 |
 
-### ZF Gearbox Section - Pages 273+
-- ZF transmission specific parts
-- Spanish language designation
-- Transmission-specific fasteners and components
+## Pick-up supplement (PDF p.240-266)
 
----
-
-## Index Organization by System
-
-### Engine (Figures 1-19)
-- Assembly level components (Fig. 1)
-- Block and cylinder head (Figs. 2, 6, 7)
-- Lubrication (Fig. 3)
-- Breathing (Fig. 5)
-- Air intake (Fig. 8)
-- Exhaust (Fig. 9)
-- Crankshaft and bearings (Figs. 10, 11)
-- Pistons (Fig. 12)
-- Flywheel (Fig. 13)
-- Camshaft and timing (Figs. 14, 15)
-- Fuel injection (Figs. 16, 17, 18, 19)
-
-### Electrical (Figures 55-62)
-- Battery and connections
-- Electrical control modules
-- Speedometer assembly
-- Rear lamps
-- Front and room lamps
-- Rear lamps
-- Wiring harness
-- Windshield wipers
-
-### Suspension & Brake (Figures 63-78)
-- Lock set and security
-- Front axle assembly
-- Front suspension
-- Rear axle
-- Rear suspension
-- Steering components
-- Brake system components
-
-### Body (Figures 80-119)
-- Chassis frame
-- Doors and panels
-- Bumpers and grille
-- Seats (front, center, rear)
-- Interior trim
-- Ventilation
-- Heater systems
-- Window mechanisms
-
-### Miscellaneous (Figures 102+)
-- Door stoppers
-- Door locks
-- Door regulators
-- Window glass mechanisms
-- Mirrors and trim
-- Fuel tank
-- Spare tire holder
-
----
-
-## Parts Number Format Guide
-
-**Santana Parts:** PS-XXXXXX
-- Example: PS-791519 (Emblem "PS-10" RR)
-
-**OEM Supplier Parts:** Alphanumeric with standard notation
-- Example: A840815-040 (Cylinder block assy Type 1)
-- Example: A60017-014 (Culasse assy complete Type 1)
-
-**Cross-reference notation in remarks:**
-- TYPE 1 / TYPE 2: Engine variant specification
-- D:..., T:...: Dimensional specifications (Diameter, Thickness)
-- AR: Adjustment required (commonly for shimming)
-- STD: Standard specification
-- EXC.: Excluding/Exclusive variant
-
----
-
-## How to Use This Index
-
-1. **Find component:** Locate the figure number from this index
-2. **Go to page:** Turn to the specified page number in the catalogue
-3. **Match item number:** Cross-reference item numbers shown in the exploded diagram
-4. **Get part number:** Find the corresponding part number in the table on that page
-5. **Check remarks:** Note any configuration notes (Type 1/2, dimensional requirements, etc.)
-6. **Cross-check:** Use Parts Number Index (Section 7) for alternative lookup if needed
+Fig. 40, 59, 61, 68, 80, 85A, 86A, 87A, 88B, 89A, 90A, 92, 94B, 97B, 98B, 99B, 100A, 101B, 102A, 103A, 108A, 109A, 115, 116. Pick-up only; not applicable to the station wagon.

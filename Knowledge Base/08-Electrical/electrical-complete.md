@@ -16,7 +16,7 @@ The manuals contain no electrical specifications (output, capacity, current draw
 - Part: PS-610004 "BATTERY ASSY, VB 88 AH" (Parts Catalogue FIG.55, PDF p.141). Positive cable PS-610015, ground cable PS-610016.
 - Maintenance-free (no caps) batteries need no water. Conventional batteries: keep the level above the lower limit line, top up with distilled water (Owner's Manual 5-24).
 - Check battery, terminals and holder periodically for corrosion; grease the terminals. Disconnect the negative cable if the vehicle is unused for a month or more, and before any work on the battery (Owner's Manual 5-24).
-- Jump starting: use a 12 V battery only (Owner's Manual, section 6).
+- Jump starting: use a 12 V battery only (Owner's Manual 6-2).
 
 ## Alternator and starter motor
 
@@ -68,10 +68,10 @@ Fuse box in the charging harness (large fuses):
 
 | Rating | Feeds |
 |---|---|
+| 80 A | Generator (power) |
 | 80 A | Starting heater relay; via a 10 A main-harness cassette fuse, the starting heater valve relay |
-| 60 A | Ignition switch |
+| 60 A | Ignition switch; No. 11 relay contact (ECM supply), fuel pump relay fuse, cooling fan clutch relay, diagnosis (battery +) fuse |
 | 50 A | Instrument panel fuse box (permanent feed, WY wire); fuel heater relay via 15 A cassette fuse |
-| (top position, rating not legible on the scan) | Generator (power) |
 
 Separate "fuse cable" on the battery + cable: 50 A, feeding the headlight relay and the headlight/sidelight fuses.
 
@@ -125,7 +125,7 @@ The two ECM supply fuses are fed through "No. 11 relay (main harness relay box)"
 
 ## Relays
 
-The manuals have no relay table. Relays appear only on the individual wiring diagrams (relay box and micro-relay box drawn on Electrical Diagrams-5, -7, -9, -11; No. 11 main relay on Diagrams-2). Read the diagram for the circuit concerned.
+The manuals have no relay table. Relays appear only on the individual wiring diagrams (relay box and micro-relay box are drawn on several of the common-rail diagrams, Electrical Diagrams-5 to -11; No. 11 main relay on Diagrams-2). Read the diagram for the circuit concerned.
 
 ---
 

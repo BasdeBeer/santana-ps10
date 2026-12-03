@@ -1,86 +1,55 @@
-# Vehicle Cleanliness and Care
+# Vehicle Cleaning and Care
 
-## Keeping Your Vehicle Clean and Protected
+Source: Owner's Manual section 7 (pages 7-1 to 7-3; PDF pages 87-90).
 
-7. VEHICLE CLEANING AND CARE
-CORROSION PREVENTION
-It is important to look after your vehicle
-adequately to protect it from corrosion. In
-the following information you will find
-instructions on how to avoid corrosion.
+## Interior cleaning (7-1)
 
-Common corrosion causes
-1.-Salt, dirt or humidity accumulation in
-inaccessible places of the bottom part
-of the body..
-2.-Dents, scratches and any other damage
-on metallic or painted surfaces.
+- **Vinyl upholstery:** soapy solution or neutral detergent in warm water, applied with a sponge or soft cloth; wait a few minutes for the dirt to soften, then wipe off with a clean wet cloth. Repeat if necessary.
+- **Safety belts:** neutral soap and water. Do not use bleach or dyes; they could weaken the belt material.
+- **Vinyl floor mats:** water and neutral soap, with a brush to loosen dirt; rinse with plenty of water and dry in the shade.
+- **Carpet mats:** vacuum, then rub stains with a clean cloth and soapy water; remove the soap with a cloth wet only with water. Repeat, or use a carpet cleaner for persistent stains, following its manufacturer's instructions.
 
-Environmental conditions that
-accelerate corrosion
-1.-High salt concentration at seaside
-zones.
-2.-High humidity when temperature is
-above freezing point.
-3.-High temperatures accelerate corrosion
-in those parts of the vehicle which are
-not sufficiently ventilated.
-4.-Humidity presence in parts of the vehicle
-for a long period of time.
-This information shows us the importance
-of keeping your vehicle ( specially the
-under part of the body), as clean and as
-dry as possible, it is also important to repair
-paint damage quickly.
+## Exterior cleaning (7-1, 7-2)
 
-7-3
+CAUTION: always keep the vehicle clean; otherwise body parts could corrode or the paint could fade.
 
-How to help avoid corrosion
-Wash your vehicle frequently.
-The best way to keep your vehicle and
-avoid corrosion is by keeping it clean
-frequently. If your vehicle is used under
-severe driving conditions then the washing
-frequency should increase.
-Eliminate strange object deposits.
-Eliminate the deposits as soon as possible,
-they could damage the finishing of your
-vehicle. If they are difficult to eliminate, you
-could use some sort of additional cleaner.
+WARNING: stop the engine when washing or polishing. Wear gloves when cleaning sharp edges. After washing and before driving, press the brake pedal several times to check the brakes work properly.
 
-Use mud shields and gravel guards.
-The use of mud shields and gravel guards
-will help protect your vehicle, above all if
-you usually travel on saline and gravel
-tracks. The iron fittings must be anticorrosive.
-Keep your vehicle in a dry ventilated
-place.
-Do not park your vehicle in wet and badly
-ventilated places. Do not leave it wet in a
-hot garage when ventilation is insufficient.
+Washing:
 
-Damage to vehicle finishing
-If you discover scratches or other damage
-to the paintwork, repair it immediately to
-prevent from corrosion. If the scratches
-leave the metallic part visible, get a
-trustworthy workshop to repair it.
-Keep passenger and loading
-compartments clean.
-Humidity and dirt under the rush mats
-could cause corrosion. Every now and
-then, check under the mats to check for
-cleanliness and dryness.
-If you carry corrosive substances, do so
-in sealed containers.
+1. Wash the underside of the body and the wheels with pressurised water and plenty of it, to remove all mud and dirt.
+2. Rinse dirt and mud off the bodywork with running water. A soft brush or sponge may be used; avoid hard materials that could damage the paint.
+3. Wash the exterior with a mild detergent or soap, using a sponge or cloth wetted frequently in the solution.
+4. Rinse with water once the dirt is gone.
+5. After rinsing, go over the body with a wet cloth and let it dry in the shade.
+6. Check for paint damage and touch it up: clean the damaged points and let them dry; mix the paint and touch up with a small brush; let the paint dry completely.
 
-## Maintenance Benefits
+CAUTION:
 
-Regular cleaning and care:
-- Protects paint and body from corrosion
-- Preserves interior trim and upholstery
-- Maintains visibility through windows
-- Extends overall vehicle life
+- Do not use steam or water hotter than 80 °C on plastic parts.
+- Do not use strong household soaps or detergents; use a car cleaning product and follow its manufacturer's recommendations.
 
----
-*Santana PS10 Owner's Manual - Section 7: Vehicle Cleanliness and Care*
+Polishing: recommended after washing to protect the paintwork. Use only good quality wax or polish.
+
+## Corrosion prevention (7-3)
+
+Common causes:
+
+1. Salt, dirt or moisture collecting in inaccessible places of the underbody.
+2. Dents, scratches and other damage to metal or painted surfaces.
+
+Conditions that accelerate corrosion:
+
+1. High salt concentration in coastal areas.
+2. High humidity at temperatures above freezing.
+3. High temperatures, in parts of the vehicle that are not sufficiently ventilated.
+4. Moisture remaining in parts of the vehicle for a long time.
+
+How to help avoid corrosion:
+
+- Wash the vehicle frequently, more often under severe driving conditions. Keep the vehicle, especially the underbody, as clean and dry as possible.
+- Remove foreign deposits as soon as possible.
+- Repair scratches and paint damage immediately. If bare metal is visible, have a workshop repair it.
+- Keep the passenger and load compartments clean. Moisture and dirt under the mats can cause corrosion; check under the mats from time to time. Carry corrosive substances in sealed containers.
+- Use mud flaps and stone guards, especially on salty and gravel tracks. Their fittings must be corrosion-resistant.
+- Keep the vehicle in a dry, ventilated place. Do not leave it wet in a heated garage with insufficient ventilation.
