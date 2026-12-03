@@ -1,5 +1,7 @@
 # Clutch (Service Manual Section 7C)
 
+> **Applicability - LT-85 content.** The Service Manual (7A-2) and Owner's Manual (11-3) describe only the **LT-85** gearbox; neither contains any ZF-specific text. LT-85 and ZF are two different gearboxes: the Parts Catalogue (PDF p.121-122, 171-172) lists LT-85 up to chassis VSFPSW20V00101807 (some pre-series vehicles excepted) and ZF from chassis VSFPSW20V00101808. Section 7C is written around the LT-85 installation. The Parts Catalogue has separate clutch figures for LT-85 (Fig. 41, PDF p.109) and ZF (Fig. 41A, PDF p.110). Both figures list the same clutch mechanism (PS-110075), disc (PS-110076) and slave cylinder (PS-101042), but the release bearing (LT-85: FRC9568; ZF: PS-201050), release fork (LT-85: 127607; ZF: 121368), push rod and pipes differ. The applicability of the content below to a ZF-equipped vehicle is **not confirmed by the manuals**. The manuals give no oil grade, oil capacity, ratios, torques or procedures for the ZF gearbox.
+
 Source: Service Manual PS10, Section 7C (7C-1 to 7C-15) and Section 0B (0B-2, 0B-19, 0B-20, 0B-33). Numbers in brackets refer to the figures on the cited pages; see the PDF for the figures.
 
 ## General Description (7C-2)

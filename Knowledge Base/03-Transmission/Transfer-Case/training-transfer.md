@@ -1,5 +1,7 @@
 # Transfer Box (Service Manual Section 7D)
 
+> **Applicability - LT-85 content.** The Service Manual (7A-2) and Owner's Manual (11-3) describe only the **LT-85** gearbox; neither contains any ZF-specific text. LT-85 and ZF are two different gearboxes: the Parts Catalogue (PDF p.121-122, 171-172) lists LT-85 up to chassis VSFPSW20V00101807 (some pre-series vehicles excepted) and ZF from chassis VSFPSW20V00101808. Section 7D describes the transfer box fitted with the LT-85 (Parts Catalogue Fig. 49-51 are titled "BOITE LT85"). The Parts Catalogue has separate transfer box figures for ZF-equipped vehicles (Spanish plates Fig. 46 Transferencia, Fig. 47 Horquillas selectoras, Fig. 48 Carter transferencia, PDF p.273 onward), so at least some transfer box parts differ. The applicability of the content below to a ZF-equipped vehicle is **not confirmed by the manuals**. The manuals give no oil grade, oil capacity, ratios, torques or procedures for the ZF gearbox.
+
 Source: Service Manual PS10, Section 7D (7D-1 to 7D-36) and Section 0B (0B-2, 0B-3, 0B-16, 0B-33); Owner's Manual 11-3 where stated.
 Not extracted here (PDF only): exploded views (7D-3, 7D-4), rear seal replacement, 4WD switch replacement, transmission parking brake repair, speedometer gear box repair, removal/refitting of the transfer box (7D-15), speedometer cable replacement (7D-16) and the full transfer box overhaul (7D-17 to 7D-34).
 

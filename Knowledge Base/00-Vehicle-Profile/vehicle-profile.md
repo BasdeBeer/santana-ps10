@@ -1,54 +1,37 @@
 # Santana PS10 - Vehicle Profile
 
 ## Identity
-- **Make:** Santana Motor S.A. (Linares, Spain)
-- **Model:** PS-10 (Station Wagon)
-- **Year:** 2006 (approximately)
-- **Variant:** Updated model with ZF gearbox, Euro III emissions
-- **Body Numbers:** VSFPSW10V00100001~ / VSFPSW20V00100009~
-- **Type:** Type 1 / Type 2 station wagon
-- **Registration (NL):** 24-BX-HS
+
+| | | Source |
+|---|---|---|
+| Make / model | Santana PS-10 station wagon, Type 2 | VIN prefix VSFPSW20 (Parts Catalogue PDF p.39-40) |
+| VIN | VSFPSW20V00102375 | Truckland invoice 1000003811 |
+| Registration (NL) | 24-BX-HS | |
+| Date of first registration | 18-03-2006 | Truckland invoice |
 
 ## Engine
-- **Motor Code:** 8140.43P (Iveco)
-- **Type:** 2.8 Turbo Diesel (2.8 TD), direct injection
-- **Emissions Standard:** Euro III (EIII)
-- **ECU/Injection:** EDC (Electronic Diesel Control) with blink-code diagnostics
-- **Recommended Oil:** Shell Super Plus 10W/40 API SJ/CF
-- **Oil Change Interval:** Every 30,000 km or 24 months (normal conditions)
-  - For short yearly mileage or < 30,000 km: change every 12 months
+
+- Iveco 2.8 turbo diesel, common rail, Bosch EDC MS 6.3. The engine plate reads 8140.43P; the Service Manual calls the common rail engine 8140.43S.
+- Turbocharger: Mitsubishi TD04L, 49377-07000, Iveco 500372214 (read from the plate on the vehicle).
+- Fault codes: blink codes through the diagnosis button (Service Manual 6C-45, 6C-46). Round Iveco diagnostic connector, no OBD-II socket.
+- Oil in use: Kroon-Oil Armado Synth LSP Ultra 10W-40 (see `Knowledge Base/Owner/engine-oil.md`). The manual specifies SAE 10W/40 API SJ/CF (0B-2).
 
 ## Transmission
-- **Gearbox:** ZF manual transmission (updated spec, replacing earlier gearbox)
-- **Transfer Case:** Part-time 4WD with transfer box
-- **Differentials:** Front and rear
 
-## Current Status
-- **Odometer:** ~120,000 km
-- **Note:** At 120,000 km the vehicle has completed a full maintenance cycle per the training manual schedule (which covers 15k-120k km intervals)
+- **ZF gearbox.** The Parts Catalogue applies the ZF figures from chassis VSFPSW20V00101808; this vehicle is 102375.
+- The Service Manual gearbox section (7A) describes the earlier LT-85 gearbox. Its procedures, ratios, capacities and torques are not confirmed for the ZF gearbox.
+- Part-time 4WD with transfer box, front and rear differentials.
 
-## Key Maintenance Milestones at 120,000 km
-Per the training manual schedule, the following should have been done or are due:
-- Timing belt: Should have been replaced at 90,000 km
-- Accessory drive belt: Replace at 90,000 km
-- Engine oil + filter: Replace (R)
-- Air filter: Replace (R)
-- Fuel filter: Replace (R)
-- Fuel prefilter (common rail): Replace (R)
-- Engine coolant: Replace (R)
-- Brake fluid: Replace (R)
-- Servo-steering hydraulic oil filter: Replace (R)
-- Brake discs and blocks: Inspect (I)
-- All transmission oils: Inspect (I)
-- Clutch liquid/pedal: Inspect (I)
+## Odometer
 
-## Documentation Available
-1. **Service Manual PS10** (791044-C1I) - ~627 pages, full workshop manual
-2. **ZF Equipped Parts Catalogue** (791124I) - Illustrated parts with part numbers, updated for ZF variant
-3. **Owner's Manual** (791160-2L) - English/French, driver's handbook
-4. **Technical Training Seminar** (PS10 EIII) - Dealer training manual by IR Consultores
-5. **Rear Brakes 5-29** - Single-page brake disc substitution procedure (community/aftermarket guide)
-6. **EDC Blink Code Screenshot** - Procedure for reading and clearing EDC error codes
+126,553 km on 17-10-2026 (fuel log). Service history, fuel log summary and what is due next: `Knowledge Base/01-Maintenance-and-Lubrication/maintenance-history.md`.
 
-## Insurance
-- Dutch insurance documents in `/Verzekering/` folder
+## Source Documents
+
+1. Service Manual PS10, 627 pages
+2. Parts Catalogue 791124I, ZF-equipped, with updated "1st REM" figures
+3. Owner's Manual 791160-2L, English and French
+4. Technical Training Seminar PS10 EIII (scanned, no text layer)
+5. Rear Brakes 5-29: Service Manual page 5-29 with a previous owner's typed notes
+
+Insurance documents are in `/Verzekering/` (not in git).
