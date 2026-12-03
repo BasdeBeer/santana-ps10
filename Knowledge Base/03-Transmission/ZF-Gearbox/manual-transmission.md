@@ -1,5 +1,7 @@
 # Manual Transmission LT-85 (Service Manual Section 7A)
 
+> **Applicability - LT-85 content.** The Service Manual (7A-2) and Owner's Manual (11-3) describe only the **LT-85** gearbox; neither contains any ZF-specific text. LT-85 and ZF are two different gearboxes: the Parts Catalogue (PDF p.121-122, 171-172) lists LT-85 up to chassis VSFPSW20V00101807 (some pre-series vehicles excepted) and ZF from chassis VSFPSW20V00101808. Everything in this file (ratios, oil quantity, procedures, torques, tolerances, tools) is LT-85 content. The applicability of the content below to a ZF-equipped vehicle is **not confirmed by the manuals**. The manuals give no oil grade, oil capacity, ratios, torques or procedures for the ZF gearbox.
+
 Source: Service Manual PS10, Section 7A (7A-1 to 7A-40) and Section 0B (0B-2, 0B-3, 0B-15, 0B-33). Owner's Manual 11-3 where stated.
 Not extracted here (PDF only): exploded views with part lists (7A-3, 7A-4) and the full gearbox strip-down and rebuild (7A-12 to 7A-37).
 
