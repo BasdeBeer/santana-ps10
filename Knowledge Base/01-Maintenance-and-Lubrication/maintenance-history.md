@@ -88,6 +88,6 @@
 | Fuel notes | HVO20 / HVO30 blends used on three fills in 2025 |
 
 ## Notes
-- This vehicle has the ZF gearbox (VIN ...102375). The gearbox and transfer box oil grades and capacities in the Service Manual (3,120 c.c. and 2,800 c.c., SAE 75W-90) are LT-85 figures and are not confirmed for the ZF gearbox. Fill to the level plug instead of by quantity. Owner's experience: the ZF gearbox takes a small quantity of its own specified oil, and the transfer case holds more than the gearbox.
+- This vehicle has the ZF gearbox (VIN ...102375). The gearbox and transfer box oil grades and capacities in the Service Manual (3,120 c.c. and 2,800 c.c., SAE 75W-90) are LT-85 figures and are not confirmed for the ZF gearbox. Fill to the level plug instead of by quantity. Owner's experience: the ZF gearbox takes a small quantity of its own specified oil, and the transfer case holds more than the gearbox. ZF told the owner the gearbox oil never needs replacing (lifetime fill); owners in the PS10 Facebook group recommend changing it anyway, and it was changed on 18-08-2024. No interval is set.
 - Santana part numbers often differ from the underlying Iveco/OEM brand part numbers for the same component. When searching for parts, cross-reference both Santana and Iveco/aftermarket numbers.
 - The Service Manual schedule (0B-2) runs to 120,000 km and then repeats at the same intervals.
