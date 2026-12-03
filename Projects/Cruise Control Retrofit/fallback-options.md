@@ -27,24 +27,30 @@ Cruise only engages above ~30 km/h. Test at 50+ km/h on a straight road.
 ## The Diagnostic Situation
 
 ### Connector and pins
-The PS10 has a **38-pin round Iveco diagnostic connector**, not an OBD-II socket. The MS 6.3 communicates over a K-Line, not CAN (web-sourced).
+The PS10 has a round Iveco diagnostic connector, not an OBD-II socket. The MS 6.3 communicates over a K-Line, not CAN (web-sourced).
 
-Verified in the Service Manual (6C-39, PDF page 421):
+**Pin count is open.** Earlier notes and the web sources for the Iveco Daily say 38 pins. The PS10 Service Manual drawing (Electrical Diagrams-10, PDF page 610) shows a round connector with positions numbered 1 to 30. Count the pins on the vehicle's socket before buying or trusting an adapter.
 
-| ECU connector B pin | Signal | Diagnosis connector pin |
+From the Service Manual (6C-39 text and Electrical Diagrams-10 / Diagrams-2 drawings):
+
+| Diagnosis connector pin | Signal | Comes from |
 |---|---|---|
-| 7 | K line | 2 |
-| 19 | L line | 1 |
-| 28 | Phase signal | 23 |
+| 1 | L line (wire L) | ECU connector B pin 19 |
+| 2 | K line (wire OW) | ECU connector B pin 7 |
+| 11 | Ignition + (wire P) | Fuse 15, shared with ECU B20 |
+| 27 | Battery + (wire WG) | Fuse 17 |
+| 28 (drawing) or 23 (6C-39 text) | Phase / rpm signal (wire GrY) | ECU connector B pin 28, shared with the rpm indicator |
 
-Web-sourced, not in the Service Manual text and partly contradictory between sources: pin 27 = +12V, pin 30 = ground (some sources add 4/5 ground and 16 +12V). Measure before relying on it.
+The drawing shows no ground wire on the connector. Web sources for the Daily 38-pin connector give pin 30 as ground; that is not confirmed for the PS10. If the socket has no ground, take it from the chassis.
 
-### The 38-pin to OBD adapter
-The owner has a 38-pin to 16-pin OBD adapter. Seller and forum descriptions put 38-pin pin 2 on OBD pin 7 (the standard K-Line position), which matches the Service Manual, so the adapter is probably wired correctly. Check with a multimeter:
+### The round-to-OBD adapter
+The owner has a round-to-16-pin OBD adapter. Seller and forum descriptions of the 38-pin Daily adapter put pin 2 on OBD pin 7 (the standard K-Line position), which matches the Service Manual K line on pin 2. Check with a multimeter:
 
-1. Continuity 38-pin pin 2 to OBD pin 7.
-2. Continuity pin 30 to OBD pin 4 or 5, and pin 27 to OBD pin 16.
-3. On the car, ignition on: about 12V between socket pins 27 and 30.
+1. The adapter physically matches the socket (30 or 38 positions).
+2. Continuity from adapter pin 2 to OBD pin 7.
+3. Continuity from adapter pin 27 to OBD pin 16 (battery +).
+4. Which adapter pin goes to OBD pins 4/5 (ground), and whether that socket pin has continuity to chassis on the car. If not, the scan tool has no ground and will not communicate.
+5. On the car: about 12V between socket pin 27 and chassis.
 
 The more likely reason a scan tool fails is the tool: generic OBD-II readers are widely reported not to talk to the MS 6.3 (research 12-2026, from search summaries only; the forum pages themselves could not be opened).
 
@@ -106,7 +112,7 @@ If another Iveco Daily III with the same 8140.43 engine had factory cruise, its 
 
 ## Path 4: Iveco EASY Clone (~EUR 50-100)
 
-Try a cheap clone of the Iveco EASY diagnostic software. It communicates over K-Line via the 38-pin connector, so the existing 38-pin to OBD adapter should be usable with it. One forum user saw cruise parameters in EASY, though options were limited. Worth trying before more expensive options.
+Try a cheap clone of the Iveco EASY diagnostic software. It communicates over K-Line via the round diagnostic connector, so the existing round-to-OBD adapter should be usable with it. One forum user saw cruise parameters in EASY, though options were limited. Worth trying before more expensive options.
 
 ## What the Evidence Suggests
 

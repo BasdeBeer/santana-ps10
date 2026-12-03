@@ -82,8 +82,6 @@ The specification section gives a transversal (side) slope limit of 30°, "depen
 1. Increase tyre pressure.
 2. Select low range.
 3. Advance cautiously to avoid stones damaging the underside of the vehicle.
-4. Move the steering wheel gently, looking for the best path.
-5. Item 5 on 8-4 is unclear in the English text ("Bite the wheel tract to improve adherence"); see the PDF.
 
 WARNING: do not hold the steering wheel with the thumbs inside the rim; a sudden movement could injure them seriously. Always hold the wheel by the outside of the rim.
 
@@ -99,11 +97,13 @@ WARNING: do not hold the steering wheel with the thumbs inside the rim; a sudden
 1. Tyre pressure must be low.
 2. Second gear in low range is recommended.
 3. Try not to stop, to avoid getting stuck.
+4. Move the steering wheel gently, looking for the best path.
+5. Bite into the ruts to improve grip (English text: "Bite the wheel tract"; French text: "Mordre les ornieres").
 
 **Snow**
 
 1. Low gears are recommended.
-2. On hard snow chains are unnecessary. On soft snow fit chains, on the front axle.
+2. On hard snow chains are unnecessary. On soft snow fit chains, on the front axle (French text: at least on the front axle).
 3. Watch for ice patches and irregularities hidden by the snow.
 4. Below zero, the vehicle needs adequate antifreeze.
 

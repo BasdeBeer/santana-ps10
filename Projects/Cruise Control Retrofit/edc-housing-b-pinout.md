@@ -46,7 +46,7 @@ Row 3: [43] [42] [41] [40] [39] [38] [37] [36] [35] [34] [33] [32]
 | **25** | **Au Cruise Control (RES)** | **8155** | **54032** |
 | 26 | Supply with stop lights on | 8153 | 25006 |
 | 27 | To load sensor on accelerator for EDC | 0150 | 85152 |
-| 28 | To diagnostic socket (phase signal, diagnosis connector pin 23) | 9932 | 72027 |
+| 28 | To diagnostic socket (phase signal, diagnosis connector pin 23 or 28) | 9932 | 72027 |
 | 29 | To load sensor on accelerator for EDC | 0159 | 85152 |
 | 30 | Spare | — | — |
 | 31 | Supply when brake pedal is pressed | 8158 | 53565 |
@@ -84,10 +84,12 @@ Row 3: [43] [42] [41] [40] [39] [38] [37] [36] [35] [34] [33] [32]
 
 Pin 26 (stop light signal) and pin 31 (brake switch) together provide redundant brake detection. The EDC sees both and will cancel cruise on either signal.
 
-## Diagnostic Lines (Service Manual 6C-39, PDF page 421)
+## Diagnostic Lines (Service Manual 6C-39 and Electrical Diagrams-10, PDF pages 421 and 610)
 
-| ECU connector B pin | Signal | 38-pin diagnosis connector pin |
+| ECU connector B pin | Signal | Round diagnosis connector pin |
 |---|---|---|
 | 7 | K line | 2 |
 | 19 | L line | 1 |
-| 28 | Phase signal | 23 |
+| 28 | Phase / rpm signal | 23 per the 6C-39 text, 28 per the drawing |
+
+The drawing numbers the diagnosis connector 1 to 30. See [fallback-options.md](fallback-options.md) for power pins and the adapter check.

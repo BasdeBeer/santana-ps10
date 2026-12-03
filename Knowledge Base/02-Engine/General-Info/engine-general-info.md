@@ -1,352 +1,146 @@
-# Santana PS10 Engine General Information
+# Engine General Information
 
-**Engine:** Iveco 8140.43P, 2.8 Turbo Diesel (Euro III)
-**Source:** Service Manual PS10 - Section 6-2
-**Last Updated:** 2026-03-26
+**Sources:** Service Manual Section 6-2 "Engine General Information" (6-2-2, PDF page 211) and the "General characteristics" tables in Section 6A (6A-13 to 6A-15, PDF pages 224-226). Other pages are cited next to the values taken from them.
 
----
+**Engine designation:** The Service Manual covers two variants of the 2.8 litre engine and labels them **8140.43C.3** (mechanical injection, rotary pump) and **8140.43S.4** (common rail, Bosch EDC MS6.3). This vehicle has the common rail engine (referred to elsewhere in this project as Iveco 8140.43P). Values for the mechanical injection variant are kept only where the manual prints them side by side, and are labelled.
 
-## Engine Specifications
-
-### Basic Engine Data
-
-**Engine Type:** 4-cylinder, in-line, turbocharged diesel with intercooler
-
-**Physical Dimensions:**
-- **Bore:** 94.4 mm
-- **Stroke:** 100 mm
-- **Total Displacement:** 2,800 cc (2.8 liters)
-- **Number of Cylinders:** 4
-- **Valve Configuration:** In-line
-
-**Compression and Performance:**
-- **Compression Ratio:** 18.5:1
-- **Engine Code (Mechanical Injection):** 8140.43C.3
-- **Engine Code (Common Rail):** 8140.43S.4
-
-### Engine Block Specifications
-
-**Material:** Cast iron
-**Bore Tolerance:** Specified in detailed technical drawings
-**Main Bearing Journals:** Four main bearings supporting the crankshaft
+Service Manual Section 6 is divided into: 6-2 general information, 6A engine repair, 6B cooling system, 6C fuel supply system and exhaust control, 6K exhaust system, 6L lubrication system.
 
 ---
 
-## Crankshaft Specifications and Tolerances
+## Repair Instructions and Care (6-2-2)
 
-### Crankshaft Journal Measurements
+- Cylinder injection (firing) sequence: **1-3-4-2**. Cylinder no. 1 is at the front of the engine, next to the timing drive; cylinder no. 4 is at the rear, next to the flywheel.
+- Before any general repair, diagnose the engine (compression, leaks, timing, turbocharger operation, etc.) so that a general repair is done only when justified. On common rail engines, check the injection system.
+- As a general rule, disconnect the battery negative terminal before any repair.
+- All work on the fuel system must be done in ventilated places with appropriate safety precautions.
+- During removal/installation or storage of assemblies, cap the openings of the cylinder head, cylinder block, injection pump, turbocharger, etc. to keep out dirt and foreign bodies. Store assemblies in sealed plastic bags.
+- Lay removed parts out in order so they can be refitted easily.
+- **Common rail engine: high pressure pipes should be replaced after dismantling.** The flow limiter and the pressure limiter valve fitted on the rail can stand 5 fittings, after which they must be replaced.
+- The following components cannot be repaired and must be replaced as an assembly: turbocharger, water pump, flow limiter, pressure limiter valve, electro-injectors, high pressure pump, MS 6.3 control unit and sensors.
+- On installation, lubricate friction surfaces generously with new engine oil to protect the engine during initial running.
+- When the turbocharger is refitted, or a new one fitted, fill it with new engine oil to help initial lubrication.
+- When disconnecting electrical connectors, do not pull on the cables; release the locking devices first and pull on the connectors.
+- Always use original spare parts.
+- Apply the specified tightening torques and repair data and use the recommended products.
 
-The crankshaft includes the following critical journals that must be maintained within precise tolerances:
+## Engine Identification (6-2-2)
 
-**Main Bearing Journals:**
-- Number of journals: 4
-- Proper rectification required for journal wear
-- Tolerance control critical for engine performance
-
-**Connecting Rod Journals:**
-- Number of journals: 4
-- Size and tolerance specifications must be verified
-- Run-out limits and straightness critical
-
-### Crankshaft Rectification Procedures
-
-When mechanical rectification is required:
-
-1. Journal surfaces must be rectified perpendicular to crankshaft axis
-2. Compression force specifications apply during rectification
-3. Multiple passes may be required for surface finish
-4. Final journal diameter tolerance must be verified with precision calipers
-5. Journals must be concentric to the crankshaft centerline
+The engine data are displayed on the right side at the front of the engine (see the figure on 6-2-2).
 
 ---
 
-## Piston and Connecting Rod Assembly
+## General Characteristics (6A-13)
 
-### Piston Specifications
-
-**Piston Design:** T-slot design for improved oil cooling
-
-**Ring Groove Clearances:**
-- **Compression Ring 1:** 0.05 to 0.11 mm
-- **Compression Ring 2:** 0.03 to 0.09 mm
-- **Oil Control Ring:** 0.15 to 0.35 mm
-
-**Piston Pin (Gudgeon Pin):**
-- **Type:** Fully floating
-- **Diameter:** Specified on individual component
-- **Length:** Critical for connecting rod fit
-- **Material:** High-strength steel
-
-### Connecting Rod
-
-**Type:** I-beam design
-**Material:** Forged steel
-**Bearing Type:** Bushed at gudgeon pin end, precision insert bearing at crankshaft end
-
-**Connecting Rod Bushings:**
-- **Type:** Phosphor bronze or sintered iron
-- **Interference fit required**
-- **Reaming required after installation**
-- **Clearance with pin:** 0.02-0.04 mm
-
-### Clearance Specifications
-
-**Piston-to-Bore Clearance:**
-- Varies by bore position
-- Must be measured at specified locations
-- Cold (20°C) and hot (80°C) clearances differ
-
-**Connecting Rod Side Clearance:**
-- Measured at the crankshaft journal
-- Proper clearance prevents rod binding
-- Excessive clearance indicates wear
-
-**Connecting Rod Length:**
-- Factory specification: Verified on assembly
-- Rod length affects piston position and compression
-- Replacement rods must match original specification
-
----
-
-## Valve Specifications
-
-### Valve Dimensions
-
-**Intake Valves:**
-- **Stem Diameter:** 7 mm
-- **Head Diameter:** Approximately 37 mm
-- **Length:** To be verified from detailed drawings
-
-**Exhaust Valves:**
-- **Stem Diameter:** 7 mm
-- **Head Diameter:** Approximately 31 mm
-- **Length:** To be verified from detailed drawings
-
-### Valve Guide Specifications
-
-**Type:** Cast iron or bronze inserts
-**Installation:** Press fit into cylinder head
-**Inside Diameter:** 7.00 to 7.025 mm
-
-**Valve Stem Clearance:**
-- Intake: 0.02-0.05 mm
-- Exhaust: 0.04-0.07 mm
-
-**Valve Guide Substitution:**
-- Remove old guides with press or puller tool
-- New guides must be pressed to correct depth
-- Ream inside diameter after installation
-- Proper seating essential for leak-free operation
-
-### Valve Seat Specifications
-
-**Valve Seat Angles:**
-- **Intake:** 45 degrees
-- **Exhaust:** 45 degrees
-
-**Valve Seat Inserts:**
-- Hardened steel composition
-- Press-fit into cylinder head
-- Can be rebored if damaged
-
-**Valve Seat Reboring:**
-- Special carbide cutters required
-- Concentric to valve guide
-- Face angle: 45 degrees for both intake and exhaust
-- Width specification: 1.5-2.0 mm
-
-### Valve Spring Specifications
-
-**Number of Springs:** Two per valve (dual spring design)
-**Spring Type:** Coil springs with retainers and keepers
-
-**Spring Pressure Specifications:**
-- **Closed Height:** Measured at specific length
-- **Open Height:** Measured at maximum valve lift
-- Free length and installed load critical for proper operation
-
-**Valve Seat and Face Angle:**
-- **Seat Angle:** 45 degrees
-- **Face Angle:** 45 degrees
-- Proper angle ensures efficient sealing
-
----
-
-## Timing System Specifications
-
-### Timing Belt
-
-**Type:** Toothed belt drive
-**Material:** Reinforced rubber with teeth
-**Number of Teeth:** Specified for synchronization accuracy
-
-**Timing Marks:**
-- Camshaft gear alignment mark (A)
-- Crankshaft/flywheel alignment mark (B)
-- Plunger cover reference mark (C)
-
-**Belt Tension Specification (HSN High Strength Nitrile belt):**
-- Measured at point (D) with frequency meter
-- **Tension Range:** 88 to 112 Hz
-- Tool reference: 00000A01484
-
-**Timing Belt Replacement Interval:**
-- Every 30,000 km (or more frequently if oil leaks detected)
-- Replace if front crankshaft oil seal leaks
-- Critical for engine timing accuracy
-
-### Timing Belt Tensioner
-
-**Tensioner Roller:** Spring-loaded, adjustable
-
-**Tensioning Procedure:**
-1. Apply 2.8 ± 3.0 Kg/m torque to crankshaft to pre-tension belt
-2. Install tensioner nut and washers
-3. Apply specified tightening torque (see Torque Specifications section)
-4. Verify final tension at point (D)
-
----
-
-## Cylinder Head Specifications
-
-### Cylinder Head Assembly
-
-**Type:** 4-valve per cylinder (2 intake, 2 exhaust)
-**Material:** Aluminum alloy
-**Gasket Type:** Multi-layer steel gasket (MLS)
-
-**Cylinder Head Fasteners:**
-- **Bolt Type:** High-strength steel
-- **Tightening Sequence:** Specified in repair procedures
-- **Torque Value:** See Torque Specifications section
-
-### Camshaft Support Specifications
-
-The cylinder head contains precision machined surfaces for camshaft support.
-
-**Camshaft Support Diameter:**
-- Critical measurement for bearing clearance
-- Must be measured before installation
-- Wear tolerance limits specified
-
-**Camshaft Run-out Limits:**
-- Total run-out: Not to exceed specification
-- Measured on precision V-blocks
-- Worn camshafts require replacement
-
-### Valve Play (Tappet Clearance)
-
-**Specifications:**
-- **Inlet:** 0.5 ± 0.05 mm
-- **Outlet:** 0.5 ± 0.05 mm
-
-**Measurement Procedure:**
-1. Engine cold or hot (specification applies to both conditions)
-2. Rotate crankshaft until valve to be measured is closed
-3. Measure clearance between rocker arm and valve stem
-4. Record each valve measurement for reference
-
-**Adjustment:**
-- Adjusting shims (plates) available in various thicknesses
-- Select appropriate shim thickness based on measured clearance
-- Install shim with thickness engraved face toward rocker arm
-- Re-measure after adjustment
-
----
-
-## Engine Oil and Coolant Specifications
-
-### Engine Oil
-
-**Type:** Diesel engine oil meeting appropriate standards
-**Viscosity Grade:** To be verified from detailed specifications
-**Capacity:** Approximately 6-7 liters (verify with dipstick)
-
-**Oil Change Interval:**
-- Specified by manufacturer
-- Varies by operating conditions
-- Severe service intervals may be shorter
-
-### Coolant
-
-**Type:** Long-life ethylene glycol antifreeze
-**Concentration:** 50/50 with distilled water
-
-**Thermostat Opening Specification:**
-- **Begins to open:** 79°C ± 2°C
-- **Fully open:** 82°C ± 2°C
-- **Maximum operating temperature:** 110°C
-
----
-
-## Gasket and Seal Specifications
-
-### Cylinder Head Gasket
-
-**Type:** Multi-layer steel (MLS) with fire ring
-**Material Composition:** Steel layers with coating
-**Replacement:** Must replace with new gasket each removal
-
-### Timing Cover Gasket
-
-**Type:** Composition gasket or rubber seal
-**Sealant:** Specified sealant required for installation
-**Thickness:** Specified to ensure proper fit
-
-### Oil Seals
-
-**Front Crankshaft Oil Seal:**
-- Type: Nitrile rubber with spring
-- Replacement required if leaking
-- Installation depth critical
-
-**Rear Crankshaft Oil Seal:**
-- Type: Nitrile rubber
-- Located at flywheel flange
-- Replace if oil seepage detected
-
----
-
-## Service Materials and Sealants
-
-**Recommended Sealants:**
-- Use manufacturer-approved sealants only
-- Apply specified thickness
-- Allow proper cure time before operation
-
-**Special Gasket Materials:**
-- Some applications require specific gasket materials
-- Do not substitute standard gaskets for specialized applications
-- Verify gasket specification with parts diagram
-
----
-
-## Torque Specifications Summary
-
-**Common Engine Fastener Torques:**
-
-| Component | Torque Value | Notes |
+| | Mechanical injection 8140.43C.3 (not this vehicle) | Common rail 8140.43S.4 |
 |---|---|---|
-| Cylinder head bolts (sequence) | Refer to repair section | Multi-step procedure |
-| Crankshaft pulley screw | 20 Kg-m (200 Nm) | High torque specification |
-| Timing belt tensioner nut | 4 Kg-m (40 Nm) | Angular tightening required |
-| Timing cover screws | 0.75 Kg-m (7.5 Nm) | Low torque |
-| Water pump fixing screws | 5 Kg-m (50 Nm) | Sequence tightening |
-| Oil pressure plug | Specified per location | Verify with manual |
+| Cycle | Four-stroke diesel | Four-stroke diesel |
+| Supply | Turbocharged with intercooler (ID/TCA) | Turbocharged with intercooler (ID/TCA) |
+| Injection | Direct | Direct |
+| Cylinders | 4 in line | 4 in line |
+| Bore | 94.4 mm | 94.4 mm |
+| Stroke | 100 mm | 100 mm |
+| Total displacement | 2800 cm³ | 2800 cm³ |
+| Compression ratio | 18.5 | 18.5 |
+| Maximum power | 75.5 ÷ 80.5 kW (102.7 ÷ 109.5 CV) | 88.8 ÷ 95.2 kW (120.8 ÷ 129.5 CV) |
+| at | 3600 rpm | 3600 rpm |
+| Maximum torque | 250 Nm (25.5 kgm) | 275.5 ÷ 304.7 Nm (28.1 ÷ 31.1 kgm) |
+| at | 1800 rpm | 1800 rpm |
+| Minimum (idle) rpm, no load | 750 ± 25 | 800 ± 25 |
+| Maximum rpm, no load | 4200 ± 50 | 4200 ± 50 |
+| Compression pressure at T.D.C. (*) | 20 ± 2.6 bar | 20 ± 2.6 bar |
+| Minimum allowed compression pressure at T.D.C. (*) | 16 bar | 16 bar |
 
----
+(*) Pressure read while cranking the engine with the starter motor, oil temperature between 40 and 50 °C (and, on the mechanical injection engine, pump set to stop).
 
-## Clearance and Tolerance Summary
+Valve arrangement in the cylinder head, front to rear: E A - E A - E A - E A (E = exhaust, A = admission/inlet); two valves per cylinder.
 
-| Item | Specification | Method |
+## Timing and Valve Play (6A-14, 6A-49, 6A-50)
+
+| | |
+|---|---|
+| Inlet opens before T.D.C. | 8° |
+| Inlet closes after B.D.C. | 37° |
+| Exhaust opens before B.D.C. | 48° |
+| Exhaust closes after T.D.C. | 8° |
+| Valve play, inlet and exhaust | **0.5 ± 0.05 mm** (value applies with the engine hot or cold, 6A-49) |
+
+Valve play is adjusted with adjusting plates; checking procedure 6A-49, adjustment 6A-50.
+
+## Fuel Supply (6A-14)
+
+| | Mechanical injection (not this vehicle) | Common rail |
 |---|---|---|
-| Piston-to-bore | Varies by position | Measure with calipers |
-| Connecting rod side play | Specified range | Feeler gauge at crankshaft |
-| Valve stem clearance | Intake: 0.02-0.05 mm; Exhaust: 0.04-0.07 mm | Depth gauge |
-| Valve play | 0.5 ± 0.05 mm | Feeler gauge, engine hot or cold |
-| Timing belt tension | 88-112 Hz | Frequency meter ref. 00000A01484 |
-| Camshaft run-out | Specified limit | V-block measurement |
+| Bosch injection pump type | Rotary | High pressure, EDC MS6.3 control unit |
+| Bosch injector/sprayer type | SACLESS DSLA 134 P 604 | Electro-injectors DSLA 136 P 804 |
+| Injector working pressure | 240 + 12 bar (calibrate at 230 + 8 bar for values under 200 bar during checks) | 1350 bar maximum (electro-injector) |
+| Injection sequence, engine | 1-3-4-2 | 1-3-4-2 |
+
+Details: Section 6C.
+
+## Turbocharging (6A-15)
+
+| | Mechanical injection (not this vehicle) | Common rail |
+|---|---|---|
+| Turbocharger type | MITSUBISHI TF0 HM 13 T-6 | MITSUBISHI TD04 |
+| Marked with colour | - | blue |
+| Turbocharger shaft radial play | - | 0.396 ÷ 0.602 |
+| Turbocharger shaft axial play | - | 0.034 ÷ 0.106 |
+| Pressure-limiter (wastegate) valve, minimum opening travel | 1 mm | 1 mm |
+| Pressure-limiter (wastegate) valve, maximum opening travel | 5 mm | 5 mm |
+| Pressure at minimum travel | 1.29 ± 0.019 bar | 1.29 ± 0.019 bar |
+| Pressure at maximum travel | 1.45 ± 0.039 bar | 1.45 ± 0.039 bar |
+
+(The manual prints no unit for the shaft play values.) Details: Sections 6A and 6K.
+
+## Lubrication (6A-15)
+
+Pressure lubrication by gear pump, pressure limiting valve, double-filtration oil filter.
+
+| | |
+|---|---|
+| Oil pressure, engine hot, idling | 0.8 bar |
+| Oil pressure, engine hot, at maximum power | 3.5 bar |
+| Total oil capacity, first filling | 7.2 litres |
+| Periodic replacement, oil pan | 5.9 litres |
+| Periodic replacement, oil pan + filter | 7 litres |
+
+(Service Manual 0B-6 gives 7.3 litres for the drained engine; see `02-Engine/Lubrication/training-lubrication.md`.)
+
+## Cooling (6A-15)
+
+By centrifugal pump, thermostat, fan with electromagnetic clutch, radiator, heat exchanger and intercooler. Water pump driven by Poly-V belt.
+
+| | Mechanical injection (not this vehicle) | Common rail |
+|---|---|---|
+| Thermostat, beginning of opening | 79 °C ± 2 °C | 82 °C ± 2 °C |
+| Thermostat, maximum opening | 110 °C | 110 °C |
+
+Details: Section 6B and `02-Engine/Cooling-System/training-cooling-system.md`.
 
 ---
 
-*For detailed repair procedures and installation torque specifications, refer to the Engine-Repair section. For cooling system specifications, refer to the Cooling-System section.*
+## Timing Belt - Key Values (6A-28, 6A-29)
+
+- Scheduled replacement: 90,000 km / 72 months under normal conditions, 60,000 km / 48 months under severe conditions (0B-2, 0B-3).
+- CAUTION (6A-28): when a belt that has exceeded 30,000 km is removed, always replace it regardless of its apparent condition. If the front crankshaft oil seal leaks, replace the oil seal and the timing belt.
+- Locking tool for flywheel and auxiliary organs drive gear: ref. 790965.
+- Belt tension check (6A-29): apply 2.8 ÷ 3.0 kg-m to the crankshaft in the direction of rotation to put the belt slightly under tension, fit the tensioning roller nut and washers and tighten to the specified torque, then check the tension at point (D): HSN (High Strength Nitrile) belt, measured with frequency meter ref. 00000A01484, **88 ÷ 112 Hz**.
+
+| Fastener (6A-29) | kg-m | Nm |
+|---|---|---|
+| Belt tensioning roller nut | 4 | 40 |
+| Timing cover screws (lower and upper) | 0.75 | 7.5 |
+| Crankshaft pulley screw | 20 | 200 |
+| Sound-proofing upper cover nuts | 0.5 | 5 |
+
+The full removal/installation procedure is on 6A-28 and 6A-29; follow the manual pages for the work itself.
+
+## Other Torques Referenced Here
+
+| Fastener | kg-m | Nm | Source |
+|---|---|---|---|
+| Water pump to block screws (apply thread sealant ref. 790961) | 5 | 50 | 6A-138, 6B-11 |
+| Thermostat box screws | 1.8 | 18 | 6A-138, 6B-11 |
+
+For all other engine tolerances and torques see the tables in Service Manual Section 6A (assembly data from 6A-17; tightening torques near the end of the section).
