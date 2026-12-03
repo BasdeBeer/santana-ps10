@@ -23,12 +23,13 @@
 | Brake fluid | 20-02-2026 / 121,388 km | DOT-4 |
 | Wastegate actuator diagnosed | 04-2026 / ~121,400 km | Rod stuck open; freed with MoS2, replacement actuator needed (49377-07000) |
 | Transfer case oil | 03-04-2026 / 121,700 km | Kroon-Oil SP Gear 1011 (75W-90 GL-5+), 2.8L |
+| Oil + oil filter | 30-07-2026 / 124,072 km | |
 
 ## Upcoming / Planned
 
 | Item | Status | Notes |
 |------|--------|-------|
-| Engine oil + filter | Due | Last done 20-02-2025 / 111,839 km — past 12-month interval |
+| Engine oil + filter | Done 30-07-2026 | Done at 124,072 km. Next due ~139,072 km or 07-2027 (15,000 km / 12 months) |
 | Transfer case oil | Done 03-04-2026 | Kroon-Oil SP Gear 1011. Next due ~151,700 km or 04-2028 |
 | Rear differential oil | Soon | Last done 08-08-2024 / 109,553 km — within 30k interval but approaching. Needs 2.5L SAE 80W-90 GL-5 |
 | Wastegate actuator replacement | Planned | Actuator 49377-07000 / 07010. Temporarily freed with MoS2 |
