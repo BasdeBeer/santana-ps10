@@ -1,80 +1,57 @@
-# Transmission System Overview - Section 7A
+# Transmission Overview (Service Manual Section 7)
 
-## Manual Transmission (ZF LT-85)
+Short summary only. Details, procedures and torque tables are in the files listed at the bottom.
 
-The Santana PS10 is equipped with a ZF LT-85 five-speed manual transmission, completely synchronized with one reverse gear. This section covers the transmission, clutch, transfer case, and differential systems.
+## Driveline Summary
 
-### General Description
+| Item | Value | Source |
+|------|-------|--------|
+| Gearbox | LT-85, manual, 5 forward speeds (all synchronised) + reverse | Service Manual 7A-2; Owner's Manual 11-3 |
+| Transfer box | Two ranges, "high" and "low" (not synchronised). High: rear-wheel drive or 4WD; low: 4WD only | Service Manual 7D-2; Owner's Manual 11-3 |
+| Differentials | Hypoid, front and rear, ratio 43:11 (3.909) | Service Manual 7E-2; Owner's Manual 11-3 |
+| Clutch | Dry single plate, diaphragm spring, hydraulic operation | Service Manual 7C-2 |
 
-**Transmission Type:** ZF LT-85 Five-Speed Manual
-**Synchronization:** Completely synchronized forward speeds with friction cones and ball retainers
-**Reverse Gear:** Straight-cut
-**Transmission Code:** LT-85
+## Ratios
 
-The transmission features five forward gears with optimized ratios for engine efficiency. All gears corresponding to forward speeds are permanent and helicidal construction. The reverse gear is straight-cut design.
+Gearbox (Service Manual 7A-2, total reduction ratio): R 3.820, 1st 3.647, 2nd 2.179, 3rd 1.435, 4th 1.000, 5th 0.795.
+The Owner's Manual (11-3) lists 1st 3.650, 2nd 2.181, 3rd 1.436, 4th 1, 5th 0.795, R 3.718.
 
-The synchronised couplings are grooved by electro-erosion, POCKET-type, to help avoid slipping in harsh working conditions.
+Transfer box: high range 1.192 : 1, low range 3.320 : 1 (Owner's Manual 11-3). The Service Manual table on 7D-2 gives the same two values (1.192 and 3.319) but prints them under swapped "HIGH"/"LOW" headings; see `Transfer-Case/training-transfer.md`.
 
-### Gear Ratios and Speed Relations
+## Oils and Capacities (Service Manual Section 0B)
 
-#### First Gear Ratio
-- **Value:** 29/21 or 29/21
+| Unit | Oil | Quantity | Source |
+|------|-----|----------|--------|
+| Gearbox | SAE 75W-90, API GL-4 (0B-15); fluids table 0B-33 says API-GL-5, ref. 791004 | 3,120 c.c. | 0B-15, 0B-33 |
+| Transfer box | SAE 75W-90, API GL-4 (0B-16); fluids table 0B-33 says API-GL-5, ref. 791004 | 2,800 c.c. | 0B-16, 0B-33 |
+| Front differential | SAE 80W-90, API GL-5, hypoid gear oil, ref. 791006 | 1,750 c.c. | 0B-17, 0B-33 |
+| Rear differential | SAE 80W-90, API GL-5, hypoid gear oil, ref. 791006 | 2,500 c.c. | 0B-17, 0B-33 |
+| Clutch hydraulic circuit | DOT-4, ref. 791007 | not given in the manual | 0B-19, 0B-33, 7C-15 |
 
-#### First Speed Ratio
-- **Value:** 1.380
+The GL-4 / GL-5 contradiction for gearbox and transfer box oil is in the Service Manual itself (procedure pages vs. fluids table).
 
-#### Gear Ratios by Speed
+## Maintenance Schedule, Transmission Items (Service Manual 0B-2)
 
-| Speed | Gear Ratio | Speed Ratio | Total Speed Reduction |
-|-------|-----------|------------|----------------------|
-| Reverse | - | - | - |
-| 1st | 36/13 or 37/14 | 2.768 | 3.820 |
-| 2nd | 30/19 or 26/25 | 2.643 | 3.647 |
-| 3rd | - | 1.519 | 2.179 |
-| 4th | - | 1.040 | 1.435 |
-| 5th | 19/33 | 0.576 | 0.795 |
+Normal driving conditions. I = inspect (correct, lubricate, clean, purge or tighten if necessary), R = replace. Intervals by km or months, whichever comes first (15,000 km = 12 months). The schedule repeats after 120,000 km.
 
-### Transmission Specifications
+| Item | 15 | 30 | 45 | 60 | 75 | 90 | 105 | 120 (x1000 km) |
+|------|----|----|----|----|----|----|-----|-----|
+| 3-1 Gearbox oil (I only after the first 15,000 km) | I | - | R | - | - | R | - | - |
+| 3-2 Transfer box oil | I | - | I | - | - | I | - | - |
+| 3-3 Differential groups oil (R only after the first 15,000 km) | R or I | - | I | - | - | I | - | - |
+| 3-4 Transmission (propeller) shafts | - | - | I | - | - | I | - | - |
+| 3-5 Clutch liquid | - | I | - | I | - | I | - | I |
+| 3-6 Clutch pedal | - | I | - | I | - | I | - | I |
+| 3-7 Visual control and operation | I | I | I | I | I | I | I | I |
 
-**Manual Transmission Type:** LT-85 ZF Five-Speed
-**First Gear Ratio:** 29/21 (driven/drive gears)
-**First Speed Ratio:** 1.380
-**Synchronisation:** Fully synchronized (all forward speeds)
-**Reverse Gear:** Straight-cut design
+Severe driving conditions (0B-3):
+- Gearbox oil, transfer box oil, differential groups oil and rotating pivots (items 3-1, 3-2, 3-3, 4-5): replace every 30,000 km / 18,000 miles / 24 months (severe codes B, E, H, I).
+- Propeller shafts (item 3-4): inspect every 15,000 km / 9,000 miles / 12 months (severe codes B, D, E, H, I).
 
-### Key Technical Characteristics
+## Detail Files
 
-- Helicidal gears for forward speeds provide smooth, quiet operation
-- Synchronised engagement prevents grinding during gear changes
-- POCKET-type synchroniser grooves prevent slipping under high load
-- Reverse gear is straight-cut for robust engagement
-- All gears optimized for progressive speed steps allowing optimum engine use
-
-### Components and Assembly
-
-The transmission assembly consists of:
-- Primary shaft with input gears
-- Main shaft with output gears
-- Counter shaft (auxiliary shaft)
-- Reverse shaft assembly
-- Selector forks and synchroniser mechanisms
-- Clutch housing interface
-
-### PDF References
-
-- Manual Transmission - General Description: Page 7A-2
-- Gear Ratios Table: Page 7A-2
-- Assembly Diagrams: Pages 7A-3 through 7A-40
-
----
-
-## Next Sections
-
-- **Section 7C:** Clutch System and Operation
-- **Section 7D:** Transfer Case
-- **Section 7E:** Differential Systems
-
----
-
-*Service Manual Reference: Santana PS10 Service Manual, Section 7A*
-*Last Updated: March 2026*
+- Gearbox, Section 7A: `ZF-Gearbox/manual-transmission.md`
+- Clutch, Section 7C: `Clutch/clutch.md`
+- Transfer box, Section 7D: `Transfer-Case/training-transfer.md`
+- Differentials, Section 7E: `Differentials/training-differentials.md`
+- Front/rear axle shafts and propeller shafts, Section 4: `../06-Propeller-Shafts/propeller-shafts.md`
