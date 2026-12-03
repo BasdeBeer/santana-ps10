@@ -19,8 +19,9 @@
 | Accessory belts | 14-04-2023 / ~89,000 km | Gates 4PK855 and a 6PK1360 multi-V belt (same invoice) |
 | Fuel filter and pre-filter | 14-04-2023 / ~89,000 km | Owner-supplied filters, fitted by Truckland |
 | Turbo oil feed pipe support | 14-04-2023 / ~89,000 km | Secured by drilling and clamping (same invoice) |
+| Radiator | 2023, after 27-04 / ~90,000 km | Replaced by the owner. Autodoc article 51538, invoice 67517927 of 27-04-2023. Truckland had found a crack at the bleed connection on 14-04-2023. Exact fitting date not recorded |
 | Differential oil front & rear | 08-08-2024 / 109,553 km | |
-| Gearbox oil | 18-08-2024 / 110,620 km | |
+| Gearbox oil | 18-08-2024 / 110,620 km | ZF gearbox. Owner used the oil specified for the ZF box; product and quantity not recorded. It takes noticeably less than the transfer case |
 | Thermostat + ECU temp sensor | 10-10-2024 | |
 | Fuel filter and pre-filter | 25-01-2025 | |
 | Oil + oil filter | 20-02-2025 / 111,839 km | |
@@ -36,10 +37,18 @@
 | Engine oil + filter | Done 30-07-2026 | Done at 124,072 km. Next due 07-2027 (12 months, applies under 15,000 km/year) or 154,072 km, whichever comes first (Service Manual 0B-2) |
 | Timing belt | Done 14-04-2023 | Next due 04-2029 or ~179,000 km, whichever comes first (90,000 km / 72 months, Service Manual 0B-2). Under severe use: 04-2027 or ~149,000 km (60,000 km / 48 months, 0B-3) |
 | Accessory belts | Done 14-04-2023 | Schedule: inspect at 30,000 and 60,000 km, replace at 90,000 km (0B-2) |
-| Radiator | Check | Truckland noted on 14-04-2023: leak from a small crack at the bleed connection, radiator weathered at the rear and turning green from oxidation. No repair or replacement on record |
 | Transfer case oil | Done 03-04-2026 | Kroon-Oil SP Gear 1011. Next due ~151,700 km or 04-2028 |
 | Rear differential oil | Soon | Last done 08-08-2024 / 109,553 km — within 30k interval but approaching. Needs 2.5L SAE 80W-90 GL-5 |
 | Wastegate actuator replacement | Planned | Actuator 49377-07000 / 07010. Temporarily freed with MoS2 |
+
+## Parts Used (owner-supplied references, not from the manuals)
+
+| Part | Reference | Source |
+|------|-----------|--------|
+| Oil filter | W 940/62 (MANN-FILTER numbering) | Autodoc invoice 67517927, 27-04-2023 |
+| Oil drain plug sealing ring | Autodoc article 9.01003 | Same invoice |
+| Radiator | Autodoc article 51538 | Same invoice |
+| Accessory belts | Gates 4PK855, 6PK1360 | Truckland invoice 1000003811, 14-04-2023 |
 
 ## Oil Stock on Hand
 
@@ -79,6 +88,6 @@
 | Fuel notes | HVO20 / HVO30 blends used on three fills in 2025 |
 
 ## Notes
-- This vehicle has the ZF gearbox (VIN ...102375). The gearbox and transfer box oil grades and capacities in the Service Manual (3,120 c.c. and 2,800 c.c., SAE 75W-90) are LT-85 figures and are not confirmed for the ZF gearbox. Fill to the level plug instead of by quantity.
+- This vehicle has the ZF gearbox (VIN ...102375). The gearbox and transfer box oil grades and capacities in the Service Manual (3,120 c.c. and 2,800 c.c., SAE 75W-90) are LT-85 figures and are not confirmed for the ZF gearbox. Fill to the level plug instead of by quantity. Owner's experience: the ZF gearbox takes a small quantity of its own specified oil, and the transfer case holds more than the gearbox.
 - Santana part numbers often differ from the underlying Iveco/OEM brand part numbers for the same component. When searching for parts, cross-reference both Santana and Iveco/aftermarket numbers.
 - The Service Manual schedule (0B-2) runs to 120,000 km and then repeats at the same intervals.
