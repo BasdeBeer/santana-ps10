@@ -1,795 +1,518 @@
-# Complete Brake System Documentation
+# Brakes (Service Manual Section 5)
 
-**Source:** Service Manual PS10.pdf (pages 175-210) and Rear Brakes 5-29.pdf
+**Source:** Service Manual PS10.pdf, Section 5 BRAKES, pages 5-1 to 5-36 (PDF pages 172-207).
+Page references below use the manual's own notation (e.g. "5-14").
+Rear disc removal with hub strip-down: see `rear-brake-disc-replacement.md`.
 
----
+**Notation:** the manual writes torque ranges as "1 ÷ 1.6"; here they are written "1–1.6" (minimum–maximum).
 
-## System Overview
-
-### Brake System Architecture (Service Manual PS10, page 5-4)
-
-The brake system uses a **tandem master cylinder with two independent circuits**:
-- Primary chamber ("a") acts on rear wheels brakes
-- Secondary chamber ("b") acts on front wheels brakes
-
-The system includes:
-- Vacuum pump (for brake booster assistance)
-- Brake booster assembly
-- Load Sensing Pressure Valve (LSPV) - controls rear brake pressure based on vehicle loading
-- Front and rear brake calipers with disc brakes
-- Master cylinder with integrated check valves
-- Parking brake system (mechanical drum type in transfer box)
-
-### Brake Caliper Types (Service Manual PS10, page 5-4)
-
-**Front brake caliper:** Two pistons
-**Rear brake caliper:** Single piston
-
-Both operate via hydraulic pressure acting on pistons to force brake pads against discs.
+**General note (5-1):** All brake fasteners are important attaching parts. Replace only with the same part number or an equivalent part; do not use a part of lesser quality or substitute design. Use the specified torque values. No welding.
 
 ---
 
-## Brake Components - Detailed Descriptions
+## Quick Reference
 
-### Master Cylinder Assembly (Service Manual PS10, page 5-5)
+### Tightening torques (5-35)
 
-**Location:** Mounted on brake booster assembly
+| Element | Kg-m | Nm |
+|---------|------|-----|
+| Nuts fixing master cylinder | 1–1.6 | 10–16 |
+| Nuts fixing brake booster lung to support | 1.1–1.3 (see note 1) | 11–13 (see note 1) |
+| Counter nut adjusting stop light switch | 1–1.5 | 10–15 |
+| Wheel nuts | 11–17 | 110–170 |
+| Screws fixing brake caliper | 3.1–3.5 | 31–35 |
+| Nut fixing hose brake to caliper | 2–2.5 | 20–25 |
+| Screws fixing the LSPV assembly to framework | 1.8–2.8 | 18–28 |
+| Screws fixing LSPV support spring | 1.8–2.8 | 18–28 |
+| Screws fixing brake disc to hub | 3.5 | 35 |
+| LSPV valve purger | 1–1.3 | 10–13 |
+| Linkages fixing brake pipes to LSPV | 1.4–1.8 | 14–18 |
+| Nut fixing LSPV adjustment | 1.8–2.8 | 18–28 |
+| Linkages fixing brake pipes to master cylinder | 1.4–1.8 | 14–18 |
+| Screws fixing brake caliper support | 6.5–7.5 | 65–75 |
 
-**Construction:**
-- Two pistons and three oil-seals (leathers) in each master cylinder
-- Hydraulic pressure produced in primary chamber ("a") acts on rear wheels brakes
-- Hydraulic pressure in secondary chamber ("b") acts on front wheels brakes
-- Contains integral check valves and pressure regulation
+Note 1 (manual inconsistency): the table on 5-35 gives 1.1–1.3 Kg-m (11–13 Nm) for the booster-to-support nuts, but the procedures on 5-12 and 5-32 give 1–1.6 Kg-m (10–16 Nm) for the same nuts. The table range lies inside the procedure range.
 
-**Key Note (Service Manual PS10, page 5-5):**
-- Replace all components included in repair kits to service the master cylinder
-- Lubricate rubber parts with clean, fresh brake fluid only
-- Do not use shop air on brake parts (damage to rubber components)
-- If any hydraulic component is removed or line disconnected, bleed the brake system
-- All replacement pads in axle sets only
-- Torque values specified are for dry, unlubricated fasteners
+The manual gives no torque for the caliper bleed (purging) screws; 5-18 only says "tighten moderately". The 10–13 Nm purger value is for the LSPV purger.
 
-**Operation (Service Manual PS10, page 5-5):**
-When brake pedal is pressed, primary piston "A" moves toward the left, generating hydraulic pressure in chamber "a". Through pressure and springing return force, secondary piston "B" also moves left, creating hydraulic pressure in chamber "b".
+### Assembly data and tolerances (5-35, with 5-14 / 5-30)
 
-### Vacuum Pump (Service Manual PS10, page 5-6)
+| Concept | Data |
+|---------|------|
+| Brake pedal free height | ~105 mm |
+| Brake booster lung fork length (B) | 147.5 ±0.5 mm (see note 2) |
+| Stop light switch play | 0.5–1 mm |
+| Brake pedal height in braking position (approx. 30 kg load, engine running) | ~71 mm |
+| Parking brake maximum efficiency | Point 7 of ratchet |
+| Brake disc maximum deflection (runout) | 0.15 mm |
+| LSPV valve spring length (L) | 150 ±1 mm |
+| Vacuum pressure at 1000 rpm (5-20) | 850 mbar |
 
-**Location:** Auxiliary organs group
+| | Standard | Service limit |
+|---|----------|---------------|
+| Brake disc thickness, front (5-14, 5-30) | 20 mm | 18 mm (see note 3) |
+| Brake disc thickness, rear (5-14, 5-30) | 10 mm | 9 mm |
+| Brake pad thickness, front (5-14) | 15.30 mm | 8 mm |
+| Brake pad thickness, rear (5-14) | 15.60 mm | 8.2 mm |
 
-**Function:** Provides vacuum pressure continuously to brake booster, working as a tandem system to decrease physical effort required during braking. Vacuum pressure is transmitted to brake booster which converts it to linear motion applied to master cylinder rod.
+Note 2 (manual inconsistency): 5-12 and 5-35 print the fork length tolerance as ±0.5 mm; 5-32 prints ±0,05 mm.
 
-### Brake Booster Assembly (Service Manual PS10, page 5-7)
+Note 3 (manual misprint): the summary table on 5-35 lists the front brake disc service limit as "8 mm". The tables on 5-14 and 5-30 both give 18 mm (standard 20 mm). Use 18 mm; 8 mm is the front pad limit.
 
-**Operation:**
-- Vacuum pressure acts on chambers "A" and "B" of brake booster while brake pedal and control valve "C" stand still
-- This position allows communication between both chambers and avoids external air entrance to chamber "B"
-- When brake pedal is pressed, control valve "C" closes communication between chambers "A" and "B"
-- This allows entrance of external air to chamber "B"
-- All generated vacuum pressure by vacuum pump system gets into chamber "A" (at master cylinder side)
-- This leads to displacement towards this side of membrane "D"
-- Pushing rod "E" which drives brake master cylinder pistons, producing necessary hydraulic pressure
+### Required service materials (5-36)
 
-### Load Sensing Pressure Valve (LSPV) (Service Manual PS10, page 5-8)
+| Application point | Product type | Ref. |
+|-------------------|--------------|------|
+| LSPV valve spring connection | Grease AGUILA 95 | 790999 |
+| Brake circuit | Liquid DOT-4 | 791002 |
 
-**Function:** Controls hydraulic pressure applied to rear wheels brakes as a function of vehicle loading, avoiding rear wheels lock-up during braking. Frees previously described control on hydraulic pressure applied to rear wheels brakes if there is any failure in front wheel hydraulic braking circuit. Applies hydraulic pressure produced in master cylinder directly to activate rear wheels brakes.
-
-**Location:** Vehicle framework, with lever end connected to rear axle housing through sensing spring and support of LSPV.
-
-**Operation:**
-
-*Vacuum state:*
-Since sensor spring is attracted by relatively weak force, force applied to piston is weak and hydraulic characteristic curve lies low.
-
-*Loaded state:*
-Since sensor spring is attracted by relatively strong force, applied force to pistons is greater and hydraulic characteristic curve lies higher.
-
-**Installation Details (Service Manual PS10, page 5-33):**
-- LSPV assembly must not be disassembled; replace with new one if defective
-- Spring connections require recommended grease (Grease AGUILA 95, ref. 790999)
-
-**Adjustment (Service Manual PS10, page 5-34):**
-- Spring length (L): 150 ± 1 mm
-- Measured with finger pressing spring connect screw at finger contact of screw
-- If spring length differs from specification, adjust by turning adjustment screw eccentrically head of screw
-- Tighten adjustment nut to specified torque afterward
+Special tool: Girling hose clamp ref. 181661 (5-25).
 
 ---
 
-## On-Vehicle Service Procedures
+## General Description
 
-### Brake Pedal Free Height Adjustment (Service Manual PS10, page 5-12)
+### System (5-3)
 
-**Free height "A" of brake pedal:** approximately 105 mm
+- Pressing the pedal generates hydraulic pressure in the tandem master cylinder.
+- Three pipes are connected to the master cylinder, forming two independent circuits: one for the front brakes (right and left), one for the rear brakes (right and left).
+- A load sensing pressure valve (LSPV) is placed between the master cylinder and the rear brakes.
+- Disc brakes front and rear.
+- Parking brake is mechanical: a drum-type brake at the transfer box output, acting on the rear propeller shaft, operated by a cable and rods.
 
-**Procedure:**
-1. Check brake pedal free height
-2. If not within specification, adjust lunge fork length
+### Brake caliper (5-4)
 
-**Fork length adjustment (Service Manual PS10, page 5-12):**
-1. Remove nuts (2) fixing master cylinder (1) and take away master cylinder assembly and fluid tank
-2. Disconnect vacuum tube (3) from connection to lung (4)
-3. Remove rubber cap of brake pedal support and disconnect fork (5) from connection to pedal
-4. Withdraw lung (4) dismantling nuts (6) fixing to pedal support
-5. Check distance (B) of fork length which must be within specified values
+- The caliper is mounted on the caliper holder (support) with two fixing screws.
+- Front caliper: two pistons. Rear caliper: single piston. One cylinder per piston.
+- Fluid pressure pushes the piston-side pad against the disc; the same pressure slides the caliper so the opposite pad is pushed against the disc.
 
-**Fork adjustment length (B):** 147.5 ±0.5 mm
+Notes (5-4):
+- Lubricate parts as specified. Do not use lubricated shop air on brake parts (damage to rubber components).
+- If any component is removed or a line disconnected, bleed the brake system.
+- Replace pads in axle sets only.
+- Torque values are for dry, unlubricated fasteners.
 
-6. Adjust length acting on fork counter nut and fix position with counter nut
-7. Reverse lung and master cylinder procedures noting specified tightening torques
+### Master cylinder (5-5)
 
-**Tightening torques (Service Manual PS10, page 5-12):**
-- Nuts fixing lung to pedal support: 1 + 1.6 Kg-m (10 + 16 Nm)
-- Nuts fixing master cylinder to lung: 1 + 1.6 Kg-m (10 + 16 Nm)
+- Two pistons and three seals.
+- Primary chamber "a" acts on the rear wheel brakes; secondary chamber "b" acts on the front wheel brakes.
+- Pressing the pedal moves primary piston "A", generating pressure in chamber "a"; this pressure and the return spring force push secondary piston "B", generating pressure in chamber "b".
 
-### Stoplight Switch Adjustment (Service Manual PS10, page 5-13)
+Notes (5-5):
+- Lubricate rubber parts with clean, fresh brake fluid to ease assembly.
+- If any hydraulic component is removed or a brake line disconnected, bleed the brake system.
+- The note on 5-5 mentions repair kits, but 5-13 and 5-31 state that the master cylinder must not be repaired; it is replaced as an assembly.
 
-**Play (A) of stopping switch:** 0.5 ± 1 mm
+### Vacuum pump (5-6)
 
-**Procedure:**
-1. Push brake pedal towards you and keep it like that
-2. Adjust switch position such that play between thread end and brake pedal top lies between specified values
-3. Once play has been checked and adjusted, tighten counter nut to specified tightening torque
+Located in the auxiliary organs group. It generates vacuum continuously and supplies the brake booster, which converts it into linear force on the rod acting on the master cylinder piston.
 
-**Tightening torque for counter nut of stopping switch:** 1 + 1.5 Kg-m (10 + 15 Nm)
+### Brake booster (5-7)
 
-### Brake Pedal Path Revision (Service Manual PS10, page 5-13)
+- Pedal released: vacuum acts on both chambers "A" and "B"; control valve "C" keeps the chambers connected and keeps outside air out of chamber "B".
+- Pedal pressed: valve "C" closes the connection between "A" and "B" and admits outside air to chamber "B". Vacuum remains in chamber "A" (master cylinder side), membrane "D" moves towards that side and pushes rod "E", which drives the master cylinder pistons.
 
-**Play (A) of pedal in braking position:** approximately 71 mm
+### LSPV - load sensing pressure valve (5-8)
 
-**Procedure:**
-1. Start engine
-2. Depress brake pedal a few times
-3. Depress brake pedal with about 30 kg load and check play (A) between brake pedal and flooring
+- Part of the circuit between the master cylinder and the rear brakes. Controls the pressure applied to the rear brakes according to vehicle load, so the rear wheels do not lock too early.
+- If the front hydraulic circuit fails, the LSPV releases this control and master cylinder pressure is applied directly to the rear brakes.
+- Mounted on the vehicle frame; the lever end is connected to the rear axle housing through the sensing spring and its support.
+- Unladen: the spring pulls weakly on the lever, force on the LSPV piston is low, and the rear pressure curve is lower. Laden: the spring pulls more strongly, and the rear pressure curve is higher.
+- Parts (figure 5-8): 1 LSPV, 2 LSPV lever, 3 connecting spring, 4 spring support.
 
-**If play is less than specification (Service Manual PS10, page 5-13):**
-- Air may be present in brake system conductions - purge the circuit (see 5-17)
-- Maladjustment in brake pedal height - adjust acting on brake booster lung fork (see 5-12)
+---
 
-### Master Cylinder Inspection (Service Manual PS10, page 5-13)
+## Diagnostics (5-9 to 5-11)
 
-**Procedure:**
-1. Check for cracked master cylinder casting or brake fluid around master cylinder
-2. Estimate any leaks when there is even a drop of fluid - anything damp is thought abnormal
-3. If any type of leak is detected, substitute master cylinder (see 5-31)
+### Road testing brakes (5-9)
 
-**Important (Service Manual PS10, page 5-13):**
-Master cylinder should not be repaired. When working anomalies or fluid leaks are detected, it must be substituted.
+Test on a dry, clean, smooth, reasonably level road that is not crowned. Apply the brakes with light and heavy pedal forces at various speeds and check that the vehicle stops evenly and effectively. Also drive without braking to see whether the vehicle leads to one side; if it does, check tyre pressure, front end alignment and front suspension attachments for looseness.
 
-### Brake Discs Inspection (Service Manual PS10, page 5-14)
+### Brake fluid leaks (5-9)
 
-**Procedure:**
-1. Remove wheel (see 3F-4)
-2. Inspect brake disc surface for scratches in wearing parts
+Check the master cylinder fluid level. A slight drop results from normal lining wear; an abnormally low level indicates a leak. Check the entire system; if even slight evidence of leakage is found, correct the cause or replace defective parts. If the level is below the reservoir minimum, refill with the specified brake fluid.
 
-**Important (Service Manual PS10, page 5-14):**
-Scratches on disc surface are normal and disc is not defective unless they are very deep.
+### Substandard or contaminated brake fluid (5-9)
 
-3. If scratches or scratches all over disc surface, substitute the brake disc (see 5-29)
-4. When only one side is scratched, polis and correct that side without exceeding servicing limit
+- Improper brake fluid, mineral oil or water in the fluid may cause the fluid to boil or rubber components to deteriorate.
+- Swollen primary piston cups mean the rubber parts have deteriorated.
+- If rubber deterioration is evident: disassemble all hydraulic parts and wash with alcohol; dry with compressed air before assembly to keep alcohol out of the system; replace all rubber parts in the system, including hoses. Check for fluid on the linings; if excessive, replace the linings.
+- If the master cylinder piston seals are satisfactory, check for leakage or excessive heat conditions. If none found, drain the fluid, flush with brake fluid, refill and bleed.
+- Flush the system if there is any doubt about the grade of fluid in it.
 
-**Brake disc thickness specifications (Service Manual PS10, page 5-30):**
+### Diagnosis table (5-10, 5-11)
 
-| Type | Standard | Service limit |
+| Condition | Possible cause | Correction |
+|-----------|----------------|------------|
+| Not enough braking force | Brake oil leakage | Find the location of the leaks and repair |
+| | Discs or pads stained with oil | Clean or substitute |
+| | Overheated brakes | Find the reason and repair |
+| | Broken shoe linings, stained with oil or wet with water | Repair or substitute |
+| | Air in system | Purge the system |
+| | Badly adjusted LSPV connecting spring length | Revise or adjust |
+| | Broken LSPV connecting spring | Substitute |
+| | Faulty spring connectors | Substitute |
+| Brake pull (brakes not working in unison) | Uneven tyre pressure | Inflate uniformly |
+| | Wheel alignment inadequately adjusted | Correct as specified |
+| | Unequal tyres on same axle | Use tyres with tread as equal as possible on the same axle |
+| | Damaged pipes or brake hoses | Look for damaged hoses |
+| | Faulty running of the brake caliper assembly | Check for seized or faulty pistons and check the caliper sliding bushing lubrication |
+| | Loosened suspension pieces | Check all fixtures at suspension |
+| | Loosened brake caliper | Check and tighten fixing elements to specification |
+| Noises (free brakes screech) | Wear of brake pads | Substitute brake pads |
+| Rear wheel brakes blocking too early | Badly adjusted LSPV connecting spring length | Check or correct |
+| | Faulty LSPV assembly | Substitute the assembly |
+| Excessive pedal travel | Partial brake system failure | Check brake system and carry out necessary repairs |
+| | Not enough brake fluid in the tank | Fill with recommended brake fluid. Check for leaks and air in the system. Check warning light. If required, purge the system |
+| | Air in the system (soft/spongy pedal) | Purge the system |
+| Dragging brakes (light drag on all disc brakes after releasing the pedal) | Master cylinder pistons do not return correctly | "Repair master cylinder" (per 5-13/5-31 the master cylinder is replaced, not repaired) |
+| | Damaged or strangled pipes or hoses | Look for damaged hoses or tubes and replace with new hoses and/or steel tubes |
+| | Wheel cylinder or brake caliper piston sticking | Repair as required |
+| Brake pedal beats (when pedal is pressed) | Damaged or loose wheel bearing | Substitute wheel bearings |
+| | Excessive disc lateral run-out | "Read instructions" (disc inspection, 5-14) |
+| | Parallelism not within specifications | "Read instructions" (disc inspection, 5-14) |
+| Braking noises | Loose front wheel bearings | Substitute wheel bearings |
+| | Loosened fixing elements | Substitute or tighten fixing elements |
+
+---
+
+## On-Vehicle Service
+
+### Brake pedal free height adjustment (5-12)
+
+Free height "A" of brake pedal: ~105 mm.
+
+1. Check brake pedal free height.
+2. If out of specification, adjust the booster ("lung") fork length:
+3. Remove nuts (2) fixing master cylinder (1) and take away the master cylinder assembly and fluid tank.
+4. Disconnect vacuum tube (3) from the booster (4).
+5. Remove the rubber cap of the brake pedal support and disconnect fork (5) from the pedal.
+6. Withdraw booster (4) by removing nuts (6) fixing it to the pedal support.
+7. Check fork length (B): **147.5 ±0.5 mm**.
+8. Adjust the length at the fork and fix the position with the counter nut.
+9. Refit booster and master cylinder in reverse order.
+
+Torques (5-12):
+- Nuts fixing booster to pedal support: 1–1.6 Kg-m (10–16 Nm) (5-35 table: 11–13 Nm, see note 1)
+- Nuts fixing master cylinder to booster: 1–1.6 Kg-m (10–16 Nm)
+
+### Stop light switch adjustment (5-13)
+
+1. Pull the brake pedal towards you and hold it.
+2. Adjust the switch position so that play (A) between the thread end and the brake pedal is **0.5–1 mm**.
+3. Tighten counter nut (1): 1–1.5 Kg-m (10–15 Nm).
+
+### Brake pedal travel check (5-13)
+
+1. Start engine.
+2. Depress brake pedal a few times.
+3. Depress brake pedal with about 30 kg load and check distance (A) between the pedal and the floor: **~71 mm**.
+4. If the distance is less than specified:
+   - Air in the brake circuit: purge the circuit (5-17).
+   - Pedal height maladjusted: adjust at the booster fork (5-12).
+
+### Master cylinder inspection (5-13)
+
+1. Check for a cracked master cylinder casting or brake fluid around the master cylinder. Even a drop of fluid counts as a leak; anything damp is abnormal.
+2. If any leak is detected, replace the master cylinder (5-31).
+
+The master cylinder must not be repaired; replace it when a malfunction or leak is found.
+
+### Brake disc inspection (5-14)
+
+1. Remove wheel (see 3F-4).
+2. Inspect the disc surface for scratches in the wearing area. Scratches are normal; the disc is not defective unless they are seriously deep.
+3. If there are deep scratches all over the disc surface, replace the disc (5-29).
+4. When only one side is scratched, polish and correct that side without exceeding the servicing limit.
+
+| Brake disc thickness | Standard | Servicing limit |
 |------|----------|---------------|
 | Front | 20 mm | 18 mm |
 | Rear | 10 mm | 9 mm |
 
-**Deflection measurement (Service Manual PS10, page 5-14):**
-To measure brake disc deflection, take readings in two points located at border and at centre of brake disc with dial gauge fixed to housing and with tip measuring tip touching the disc.
+5. Measure disc deflection with a dial gauge fixed to the housing, measuring tip touching the disc; take readings at two points, at the border and at the centre of the disc. **Limit: 0.15 mm.** When measuring, check for looseness at the wheel bearing.
+6. Install wheel (see 3F-4).
 
-**Limit on brake disc deflection:** 0.15 mm
+### Pad inspection (5-14)
 
-**Important (Service Manual PS10, page 5-14):**
-When measuring, check for looseness at wheel bearing.
+Inspect pad thickness periodically per section 0B (0B-21) and every time a wheel is removed, looking through each end (or hole) of the caliper.
 
-6. Install wheel (see 3F-4)
-
-### Brake Pad Inspection (Service Manual PS10, page 5-14)
-
-**Procedure:**
-Inspect periodically thickness of pads according to 0B, MAINTENANCE AND LUBRICACION (0B-21), and every time wheel get removed, looking always through each end (or hole) of caliper.
-
-**Brake pad thickness specifications (Service Manual PS10, page 5-14):**
-
-| Type | Standard | Servicing limit |
+| Brake pad thickness | Standard | Servicing limit |
 |------|----------|-----------------|
 | Front | 15.30 mm | 8 mm |
 | Rear | 15.60 mm | 8.2 mm |
 
----
-
-## Service Procedures
-
-### Brake Disc Substitution (Service Manual PS10, page 5-29 and Rear Brakes 5-29.pdf)
-
-#### Removal
-
-1. Remove wheel (see section 3F-4 of Service Manual)
-2. Disconnect brake caliper (1) from its support, taking it away from hose and remove support (2)
-
-**Important (Service Manual PS10, page 5-29):**
-- Do not act on brake pedal till new brake caliper has been fully installed
-- While carrying out this task, brake caliper must be kept out-of-the-way adequately; do not allow it to stay hanging from brake hose
-
-3. Install dial gauge fixing it to axle housing and with measuring tip resting at about 2 mm from outer edge of disc
-4. Rotate disc and check deflection - there should be no deflection higher than indicated
-
-**Brake disc maximum deflection:** 0.15 mm (Service Manual PS10, page 5-29 and Rear Brakes 5-29.pdf)
-
-5. If deviation is higher, mechanically rectify the brake disc without exceeding service limit
-6. Remove driving flange (3)
-7. Loosen screws (4) joining brake disc to hub
-8. Strike brake disc and hub assembly (see section 4A-13)
-
-**Important (Service Manual PS10, page 5-29):**
-Hold disc tightly in a vice, use breaker bar. These are very tight with thread lock applied at factory. They need to be wound out completely.
-
-9. Draw to aligning mark (A) on disc and hub and separate them
-
-**Tip:** Use two pairs of 10 mm bolts (2nd pair longer than the first) to jack the disc off the hub
-
-#### Installation (Service Manual PS10, page 5-30)
-
-1. Align marks (A) you did under task 9 and fix brake disc to hub tightening screws to specified tightening torque
-
-**Tightening torque for nuts fixing brake disc:** 3.5 Kg-m (35 Nm) (Service Manual PS10, page 5-30)
-
-2. Proceed to install hub and to its adjustment (see 4A-13)
-3. Install support (2) of brake caliper and caliper (1) tightening screws at specified tightening torque
-
-**Tightening torques (Service Manual PS10, page 5-30):**
-- Screws fixing brake caliper support: 6.5 + 7.5 Kg-m (65 + 75 Nm)
-- Screws fixing brake caliper: 3.1 + 3.5 Kg-m (31 + 35 Nm)
-
-#### Rear Brake Disc Installation Notes (Rear Brakes 5-29.pdf)
-
-- Clean hub thoroughly of rust and debris with wire brush so new disc runs true with hub face
-- Recommended: set up hub in lathe, check with DTI (Dial Test Indicator), fit new disc, and re-check with DTI
-- Reverse removal procedure to install back on vehicle
-- Use of thread lock on Allen bolts is at owner's discretion
-
-#### Key Rear Brake Disc Specifications (Rear Brakes 5-29.pdf)
-
-- Hub nut size: 2" / approximately 50 mm AF
-- Disc-to-hub bolts: 6 Allen key bolts
-- Max disc deflection (runout): 0.15 mm
-
-### Brake Disc Assembly Repair and Inspection (Service Manual PS10, page 5-24)
-
-#### Pads Substitution (Service Manual PS10, page 5-24)
-
-1. Loosen wheel nuts
-2. Lift vehicle and remove wheel
-3. Remove brake caliper fixing screws (1) from connection to support (2) and pull them apart without forcing hose
-
-**Tightening torque for screws fixing clamp:** 3.1 + 3.5 Kg-m (31 + 35 Nm)
-
-4. Substitute pads (3) by new ones
-5. Install caliper (1) in support (2) and tighten screws to specified tightening torque
-6. Install wheel and fit tightening nuts
-7. Bring down vehicle and tighten wheel fixing nuts to specified tightening in sequence order shown
-
-**Tightening torque for wheel nuts:** 11 + 17 Kg-m (110 + 170 Nm) (Service Manual PS10, page 5-24)
-
-### Parking Brake Lever and Cable Substitution (Service Manual PS10, page 5-23)
-
-#### Lever Substitution
-
-1. Remove lower and central profiles from right door and central side respectively and lift partly flooring carpet to have access to parking brake lever
-2. Disconnect electric connector from parking brake activating switch
-3. Take away counter nut of parking brake cable
-4. Remove parking brake lever fixing screws
-5. Remove pin and remove pin fixing cable to lever
-6. Substitute lever for a new one
-7. Install other components reversing removal procedures
-8. Once lever is fitted, proceed to adjust parking brake (see 5-15)
-
-#### Cable Substitution
-
-1. As formerly done, lift flooring carpet to have access to parking brake lever and disconnect cable
-2. From lower part, take away retention clip and remove pin fixing cable to cam
-3. Substitute cable for new one
-4. Install components reversing removal procedures
-5. Once cable and lever have been fitted, proceed to adjust parking brake (see 5-15)
-
-### Parking Brake Inspection and Adjustment (Service Manual PS10, page 5-15)
-
-#### Inspection
-
-1. Pull slowly from parking brake lever and check maximum efficiency is found at ratchet number 7
-
-**Maximum handbrake efficiency:** Point 7 of the ratchet (Service Manual PS10, page 5-15)
-
-2. Check that both rear wheels are firmly blocked
-3. If ratchet number does not adjust to specified one, proceed to adjust parking brake cable
-
-#### Adjustment At the Drum
-
-1. Bring up brake drum shoes to transmission till they friction with brake drum acting on tensioning screw (1). Then unscrew one turn the screw to free brake drum
-
-2. Adjust parking brake cable acting on drum fork (2) and fix it with counter nut
-
-3. Install all components reversing removal procedures
-
-#### Adjustment In the Lever
-
-1. Remove right front seat (see 9-27)
-2. Remove protecting profiles from front (3) and rear doors (4) of right side of vehicle
-3. Lift partly front carpet to accede to parking brake cable tensioning mechanism located in parking brake lever
-4. Loosen or tighten tensioning nut from parking brake cable to achieve indicated maximum efficiency
-
-**Parking brake maximum efficiency:** Point 7 of the ratchet (Service Manual PS10, page 5-16)
-
-5. Install all components reversing removal procedures
-
-### Brake Caliper Assembly Substitution (Service Manual PS10, page 5-25)
-
-1. Remove wheel
-2. Install a Girling clamp (A) ref. 181661 in brake hose (1) to strangle brake fluid falling out
-3. Remove hose from connection to brake caliper
-
-4. Remove screws (2) fixing brake caliper to support and extract it
-5. Substitute brake pads if necessary
-6. Install new brake caliper and fix it with screws to specified tightening torque
-
-**Tightening torque for screws fixing brake clamp:** 3.1 + 3.5 Kg-m (31 + 35 Nm)
-
-7. Install brake hose, fixing it at specified tightening torque and withdraw strangulation Girling clamp
-
-**Tightening torque for fixing brake sleeve to brake clamp:** 2 + 2.5 Kg-m (20 + 25 Nm)
-
-8. Once brake caliper assembly has been installed, carry out purging of brakes system (see 5-17) and check there are no leaks
-9. Install wheel (see 3F-4) and check brakes on road
-
-### Brake Caliper Assembly Repair (Service Manual PS10, page 5-26)
-
-#### Removal
-
-1. Remove wheel (see 3F-4)
-2. Remove brake caliper (see 5-25)
-
-#### Repair - Disassembly
-
-1. Place rag cushion in front of pistons to avoid they get damaged
-2. Remove pistons using compressed air at moderate pressure
-
-**Important (Service Manual PS10, page 5-26):**
-Do not put your hands where pistons could damage them when coming out suddenly.
-
-3. Remove dust cover
-4. Remove oil-seals (1) from pistons, using thin blade like thickness gauge and paying attention not to damage cylinders
-
-#### Repair - Revision
-
-5. Verify dust covers in case there are any breakages, cracks or damages, and replace if necessary
-6. Verify oil-seals in case they show deformations, wear, decomposition, etc.
-
-**Important (Service Manual PS10, page 5-27):**
-Excessive wear on pads could be caused by faulty return of piston. In such case, change oil-seals.
-
-7. Verify worthiness of cylinders and pistons in case they show wears, scratches, corrosion, etc. Substitute them if necessary
-8. Ensure purge hose is not blocked
-
-**Important (Service Manual PS10, page 5-27):**
-To wash metallic parts, use a solution of hot water and neutral detergent.
-
-#### Repair - Assembly
-
-9. Lubricate cylinders, pistons and oil-seals with new brake fluid
-10. Install oil-seals in cylinders such a way they are perfectly fitted in channelings
-11. Place dust covers on pistons, ensuring they stay positioned correctly as shown in figure
-
-12. Install piston with their corresponding cylinders and fix dust cover clip in cylinder internal channeling
-13. Introduce thoroughly pistons and ensuring that dust cover clip is lodged in piston channeling
-
-#### Installation
-
-14. Reverse removal procedures, noting specified tightening torques in complementary tasks
-
-### Brake Hose and Pipe Substitution (Service Manual PS10, page 5-22)
-
-1. Place vehicle in appropriate working ground
-2. Clean dirt and accumulated impurities at end of pipes, brake hoses and surrounding
-3. Dismantle pipes or hoses plugging holes to pour out minimum possible amount of fluid
-
-**Important (Service Manual PS10, page 5-22):**
-Brake fluid is extremely damaging to paint. If fluid should accidentally touch painted surface, immediately wipe from paint and clean painted surface.
-
-4. Install new pipes or hose, noting following points:
-   - Place correctly clips or braces
-   - Be sure hose is not twisted neither trapped
-   - Be sure hose is no contact other parts which could lead to rubbing rubbings
-   - Check hose and pipes under steering maximum rotation condition, right and left. If there are contacts, remove and correct
-   - Supply and keep adequate level of brake fluid in tank
-
-5. Proceed to purge braking system (see 5-17)
-
-### Brake Fluid Substitution and Circuit Purging (Service Manual PS10, page 5-17 to 5-19)
-
-#### Fluid Substitution
-
-1. Attach vinyl tube (1) with end connected to brake caliper purger (2) (of one of four wheels) and other end introduced in empty container
-2. Press few times brake pedal and keeping it pressed, loose purging screw (2)
-3. Keep pressed brake pedal till circuit lose pressure
-
-4. Fill tank (3) with new recommended fluid and keep it half full substitution of fluid is carried out
-5. Remove fluid through wheel purger till new fluid comes out
-6. Do above task in other wheels
-7. When brake fluid has been replaced, proceed to purging circuit
-
-#### Circuit Purging
-
-1. Fill tank (3) with new brake fluid and keep it half full while purging
-
-2. Attach vinyl tube (1) with end connected to brake caliper purger (2) (one of four wheels) and other end introduced in appropriate empty to pour fluid
-
-3. Press few times brake pedal and keeping it pressed, loose purging screw (2) turning it between one third and full turn
-
-4. When fluid pressure is about nil, tighten purging screw (2)
-5. Repeat this task till air bubbles disappear from hydraulic pipes
-
-6. When bubbles stop coming, press brake pedal and keep it pressed, tighten moderately purging screw (2)
-
-7. Assemble purging protection cap (4)
-8. Install pressure in circuit and check for leaks
-9. Carry out purging task in rest of wheels
-
-10. Fill again tank with new recommended fluid till specified maximum level (MAX)
-
-**Important (Service Manual PS10, page 5-18):**
-- Do not use again replaced fluid neither the one used in air purging operation
-- Use always new recommended brake fluid
-
-11. Check if brake pedal feels soft; if this is so, repeat again brake fluid purging procedure
-
-### Master Cylinder Purging (Service Manual PS10, page 5-19)
-
-1. Fill brake fluid tank (1) with new recommended fluid and wait at least one minute
-2. Disconnect pipe (2) from primary side (of rear wheels)
-3. Press slowly brake pedal
-4. Block hole with finger and release gradually brake pedal, keeping it closed for about five seconds before pressing again brake pedal
-5. Repeat former procedure till fluid comes out through hole
-6. Repeat again procedure three times at least and connect pipe (2)
-
-7. Disconnect pipes (3) and (4) from secondary side (of front wheel)
-8. With holes blocked with fingers, carry out purging as described before (Task 4)
-9. Once purging is finished, connect again both pipes
-10. Proceed to purge brake system (see 5-17)
-
-### Vacuum Circuit Checking (Service Manual PS10, page 5-20 to 5-21)
-
-#### Circuit Checking
-
-1. Do trial on road and verify that help towards braking is enough
-2. If help towards braking not satisfactory, disconnect sleeve (2) from brake booster (3) connection and fix vacuum meter in series point (A)
-
-3. With engine at 1000 rpm, check if press vacuum reading is near to specified
-
-**Vacuum pressure:** 850 mbar (Service Manual PS10, page 5-20)
-
-**Otherwise, check (Service Manual PS10, page 5-20):**
-- Eventual leaks through vacuum sleeve (2)
-- Eventual blockage of depressor exit (1) or breakdown in it
-- Eventual leaks in brake booster (3)
-- Eventual leaks in vacuum tank (4)
-
-#### Locating Leaks and Breakdowns
-
-4. Connect vacuum meter to vacuum pump and carry out checking as explained in task 3
-
-5. If reading is not correct, depressor is faulty. If it is right then do as follows (Service Manual PS10, page 5-21):
-   - Connect sleeve (2) to depressor (1)
-   - Disconnect sleeve (2) from connection to brake booster (3) and fit vacuum meter at free end
-   - Carry out checking as explained in task 3
-
-6. If reading is right, tank is faulty; otherwise sleeve is faulty (Service Manual PS10, page 5-21)
-
-7. If reading is right, tank is faulty; otherwise sleeve is faulty (Service Manual PS10, page 5-21)
-
-8. One faulty component has been substituted, check again circuit; if reading not right, brake booster is faulty too
-
-**Important (Service Manual PS10, page 5-21):**
-In practice, to carry out brake booster checking, press slightly brake pedal till finding initial resistance (engine off). Keeping brake pedal in this position, start engine and check that with same pressure brake pedal goes down progressively; otherwise brake booster is faulty.
-
-### Brake Booster Assembly Inspection (Service Manual PS10, page 5-32)
-
-#### Brake Booster Vacuum Pump Substitution
-
-For removal and installation of vacuum pump or depressor, see 6A-65.
-
-#### Brake Booster Lung Substitution
-
-**Important (Service Manual PS10, page 5-32):**
-Brake booster lung allows no repair. When anomalous behaviour is detected, replace the whole ensemble.
-
-##### Removal
-
-1. Remove brake fluid from tank by using syringe or similar, disconnect three brake pipes (2) and remove nuts connecting master cylinder (1) to lung and withdraw master cylinder assembly and tank
-
-2. Disconnect vacuum pipe (2) from connection to lung (3)
-3. Remove rubber caps (4) from brake pedal support and disconnect fork (5)
-4. Withdraw lung (3) remove nuts (6) fixing to brake pedal support
-5. Substitute brake booster lung by a new one
-
-##### Installation
-
-1. On new lung (3), adjust distance (B) by using fork (5) and fix fork with their locknut. This distance must agree with one of removed lung
-
-**Fork adjusting distance (B):** 147.5±0.5 mm (Service Manual PS10, page 5-32)
-
-2. Continue installation reversing removal procedures the specified tightening torques
-
-**Tightening torques (Service Manual PS10, page 5-32):**
-- Screws fixing brake booster lung to support: 1+1.6 Kg-m (10+16 Nm)
-- Brake pipes linkages: 1.4+1.8 Kg-m (14+18 Nm)
-
-### LSPV Removal, Installation and Adjustment (Service Manual PS10, page 5-33 to 5-34)
-
-#### Removal
-
-1. Clean around brake fluid tank cap and remove fluid with syringe or similar
-2. Place vehicle in appropriate working ground
-3. Disconnect brake pipes from LSPV (1)
-4. Remove screws (2) fixing LSPV (1) and take support (4)
-5. Withdraw LSPV assembly (1), spring (3) and its support (4)
-6. Disconnect spring (3) from LSPV lever
-
-**Important (Service Manual PS10, page 5-33):**
-- Do not loosen any screws or nuts from LSPV assembly indicated in figure
-- LSPV assembly must not be disassembled; replace with new one if defective
-
-#### Installation
-
-1. Install LSPV reversing removal procedures noting following remarks and tightening torques
-
-**Apply recommended grease in upper and lower connections (5) of spring (3) - Grease AGUILA 95, ref. 790999 (Service Manual PS10, page 5-33)**
-
-**Tightening torques (Service Manual PS10, page 5-34):**
-- Screws fixing valve LSPV: 1.8 + 2.8 Kg-m (18 + 28 Nm)
-- Fixing screws of support: 1.8 + 2.8 Kg-m (18 + 28 Nm)
-- Purger: 1+1.3 Kg-m (10 + 13 Nm)
-- Linkages fixing brake pipes: 1.4+1.8 Kg-m (14 + 18 Nm)
-
-2. Fill tank with recommended fluid and purge air from brake system (see 5-17)
-
-**Important (Service Manual PS10, page 5-34):**
-Make sure to purge air form LSPV purger without fail
-
-3. Check, after purging, if LSPV is properly installed and adjusted
-
-#### Adjustments
-
-**Important (Service Manual PS10, page 5-34):**
-Before adjustment and inspection check before hand the following points:
-- Fuel tank is full
-- Spare wheel, tools, and jack and its crank are on vehicle
-- Vehicle has no other type of loading
-
-##### Spring Length Adjustment
-
-1. Place vehicle on levelled ground
-2. Push LSPV lever with finger till contact of screw and measure length (L) of helicoid spring (3) which must correspond with specified value
-
-**Spring length (L):** 150 ± 1 mm (Service Manual PS10, page 5-34)
-
-3. If spring length (L) is different than this value then adjust length (L) turning eccentrically head of screw (5); tighten afterwards nut (6) to specified tightening torque
-
-**Tightening torque for nut fixing adjustment:** 1.8 + 2.8 Kg-m (18 + 28 Nm) (Service Manual PS10, page 5-34)
-
-**Important (Service Manual PS10, page 5-34):**
-Check to make sure that LSPV body and brake pipes are free form fluid leakage. Replace defective parts, if any.
-
-### Master Cylinder Substitution (Service Manual PS10, page 5-31)
-
-**Important (Service Manual PS10, page 5-31):**
-The master cylinder does not allow any repairs. If abnormal behaviour or fluid leaks are found then substitute assembly.
-
-1. Disconnect master cylinder from brake three pipes (2) and plug them to avoid fluid leaks
-
-**Important (Service Manual PS10, page 5-31):**
-Brake fluid is extremely damaging to paint. Do not allow brake fluid to get on painted surfaces.
-
-2. Remove nuts fixing cylinder and take it away
-3. Clean coupling area and fit new master cylinder tightening nuts to specified tightening torque
-
-**Tightening torque for nuts fixing master cylinder:** 1 + 1.6 Kg-m (10 + 16 Nm) (Service Manual PS10, page 5-35)
-
-4. Proceed to install reversing removal procedure, carry out master cylinder purging (see 5-19)
-5. Connect brake tubes (2), tighten linkages to specified tightening torque and purge circuit (see 5-17)
-
-**Tightening torque for linkages fixing brake pipes to master cylinder:** 1.4 + 1.8 Kg-m (14 + 18 Nm) (Service Manual PS10, page 5-35)
+### Parking brake inspection and adjustment (5-15, 5-16)
+
+Inspection:
+1. Pull the parking brake lever slowly and check that maximum efficiency is reached at ratchet point 7.
+2. Check that both rear wheels are firmly blocked.
+3. If not at the specified ratchet point, adjust the parking brake cable.
+
+Adjustment at the drum (5-15):
+1. Using tensioning screw (1), bring the brake shoes out until they rub on the drum. Then unscrew the screw one turn to free the drum.
+2. Adjust the parking brake cable at the drum fork (2) and fix it with the counter nut.
+
+Adjustment at the lever (5-16):
+3. Remove the right front seat (see 9-27).
+4. Remove the sill protecting profiles of the front (3) and rear (4) doors on the right side.
+5. Partly lift the front carpet to reach the cable tensioning mechanism at the parking brake lever.
+6. Loosen or tighten the cable tensioning nut to obtain maximum efficiency at **point 7 of the ratchet**.
+7. Refit all components in reverse order.
+
+### Brake fluid replacement and circuit purging (bleeding) (5-17, 5-18)
+
+CAUTION: Brake fluid damages paint. Wipe any spill immediately and clean the painted surface.
+
+Fluid: DOT-4 (ref. 791002, 5-36). The manual does not specify a wheel order for replacing fluid or bleeding.
+
+Fluid replacement (5-17):
+1. Attach a vinyl tube (1) to the caliper bleed screw (2) of one of the four wheels, other end in an empty container.
+2. Press the brake pedal a few times and, keeping it pressed, loosen bleed screw (2).
+3. Keep the pedal pressed until the circuit loses pressure.
+4. Fill tank (3) with new recommended fluid and keep it half full while the fluid is being replaced.
+5. Remove fluid through the wheel bleed screw until new fluid comes out.
+6. Do the same at the other wheels.
+7. When the fluid has been replaced, purge the circuit.
+
+Circuit purging (5-17, 5-18):
+1. Fill tank (3) with new brake fluid and keep it half full while purging.
+2. Attach a vinyl tube (1) to the caliper bleed screw (2) of one wheel, other end in a suitable container.
+3. Press the brake pedal a few times and, keeping it pressed, loosen the bleed screw between one third and one full turn.
+4. When fluid pressure is about nil, tighten bleed screw (2).
+5. Repeat until air bubbles disappear.
+6. When bubbles stop coming, press the brake pedal, keep it pressed and tighten bleed screw (2) moderately.
+7. Fit the bleed screw protection cap (4).
+8. Build pressure in the circuit and check for leaks.
+9. Purge the remaining wheels.
+10. Refill the tank with new recommended fluid to the MAX level.
+11. Check whether the pedal feels soft; if so, repeat the purging procedure.
+
+Notes (5-18): Do not reuse the replaced fluid or the fluid used during purging. Always use new recommended brake fluid.
+
+### Master cylinder purging (5-19)
+
+1. Fill brake fluid tank (1) with new recommended fluid and wait at least one minute.
+2. Disconnect pipe (2) from the primary side (rear wheels).
+3. Press the brake pedal slowly.
+4. Block the hole with a finger and release the pedal gradually, keeping the hole closed for about five seconds before pressing the pedal again.
+5. Repeat until fluid comes out through the hole.
+6. Repeat the procedure at least three more times and connect pipe (2).
+7. Disconnect pipes (3) and (4) from the secondary side (front wheels).
+8. With the holes blocked with the fingers, purge as described in step 4.
+9. When finished, reconnect both pipes (pipe unions to master cylinder: 14–18 Nm, 5-31).
+10. Purge the brake system (5-17).
+
+### Vacuum circuit checking (5-20, 5-21)
+
+Figure items: 1 vacuum pump (depressor), 2 vacuum hose, 3 brake booster, 4 vacuum tank.
+
+1. Road test and verify that brake assistance is sufficient.
+2. If not, disconnect hose (2) from the brake booster (3) connection and fit a vacuum gauge in series at point (A).
+3. With engine at 1000 rpm, check that the vacuum reading is near **850 mbar**.
+
+   Otherwise check for: leaks in vacuum hose (2); blockage of the vacuum pump outlet (1) or pump failure; leaks in the brake booster (3); leaks in the vacuum tank (4).
+
+Locating leaks and faults:
+4. Connect a vacuum gauge directly to the vacuum pump and check as in step 3.
+5. If the reading is not correct, the vacuum pump is faulty. If it is correct:
+   - Connect vacuum hose (2) to the pump (1).
+   - Disconnect hose (2) from the brake booster (3) and fit the vacuum gauge at the free end.
+   - Check as in step 3.
+6. If the reading is right, the pump (1), vacuum tank (4) and hose (2) are sound and the brake booster (3) is faulty. If the reading is not right:
+   - Disconnect hose (2) from tank (4) and plug the hose.
+   - Check as in step 3.
+7. If the reading is now right, the tank is faulty; otherwise the hose is faulty.
+8. After replacing the faulty component, check the circuit again; if the reading is still not right, the brake booster is faulty too.
+
+Practical booster check (5-21): with engine off, press the brake pedal lightly until initial resistance is felt. Holding the pedal there, start the engine; with the same foot pressure the pedal should go down progressively. If not, the brake booster is faulty.
 
 ---
 
-## Complete Torque Specifications
+## Repair Procedures
 
-**Source:** Service Manual PS10.pdf, page 5-35
+### Brake pipes and hoses replacement (5-22)
 
-| Element | Kg-m | Nm |
-|---------|------|-----|
-| Nuts fixing master cylinder | 1 + 1.6 | 10 + 16 |
-| Nuts fixing brake booster lung to support | 1.1 + 1.3 | 11 + 13 |
-| Counter nut adjusting stop light switch | 1 + 1.5 | 10 + 15 |
-| Wheel nuts | 11 + 17 | 110 + 170 |
-| Screws fixing brake caliper | 3.1 + 3.5 | 31 + 35 |
-| Nut fixing hose brake to caliper | 2 + 2.5 | 20 + 25 |
-| Screws fixing LSPV assembly to framework | 1.8 + 2.8 | 18 + 28 |
-| Screws fixing LSPV support spring | 1.8 + 2.8 | 18 + 28 |
-| Screws fixing brake disc to hub | 3.5 | 35 |
-| LSPV valve purger | 1 + 1.3 | 10 + 13 |
-| Linkages fixing brake pipes to LSPV | 1.4 + 1.8 | 14 + 18 |
-| Nut fixing LSPV adjustment | 1.8 + 2.8 | 18 + 28 |
-| Linkages fixing brake pipes to master cylinder | 1.4 + 1.8 | 14 + 18 |
-| Screws fixing brake caliper support | 6.5 + 7.5 | 65 + 75 |
+1. Place vehicle on suitable working ground.
+2. Clean dirt at the ends of the pipes, hoses and surroundings.
+3. Remove pipes or hoses, plugging the openings to lose as little fluid as possible. (Brake fluid damages paint.)
+4. Install new pipes or hose, noting:
+   - Fit clips and braces correctly.
+   - The hose must not be twisted or trapped.
+   - The hose must not touch other parts that could chafe it.
+   - Check hoses and pipes at full steering lock, right and left. If there is any contact, correct it.
+   - Keep an adequate fluid level in the tank.
+5. Purge the braking system (5-17).
 
----
+Torques (5-35): hose to caliper 20–25 Nm; pipe unions to master cylinder and to LSPV 14–18 Nm.
 
-## Assembly Data and Tolerances
+### Parking brake lever replacement (5-23)
 
-**Source:** Service Manual PS10.pdf, page 5-35
+1. Remove the lower profile of the right door and the central profile, and partly lift the floor carpet to reach the parking brake lever.
+2. Disconnect the electrical connector from the parking brake switch.
+3. Remove the counter nut of the parking brake cable.
+4. Remove the lever fixing screws.
+5. Remove the pin fixing the cable to the lever.
+6. Fit a new lever.
+7. Refit the other components in reverse order.
+8. Adjust the parking brake (5-15).
 
-| Concept | Data |
-|---------|------|
-| Brake pedal free height | approximately 105 mm |
-| Brake booster lung fork length | 147.5 ±0.5 mm |
-| Stop light switch play | 0.5 + 1 mm |
-| Brake pedal height in braking position | approximately 71 mm |
-| Brake disc service limit | Front: 8 mm; Back: 9 mm |
-| Pads service limit | Front: 8 mm; Back: 8.2 mm |
-| Parking brake maximum efficiency | Point 7 ratchet |
-| Brake disc maximum deflection | 0.15 mm |
-| LSPV valve spring length | 150 ± 1 mm |
+### Parking brake cable replacement (5-23)
 
----
+1. As above, lift the floor carpet to reach the lever and disconnect the cable.
+2. From underneath, remove the retention clip and the pin fixing the cable to the cam.
+3. Fit a new cable.
+4. Refit components in reverse order.
+5. Adjust the parking brake (5-15).
 
-## Brake Fluid Specifications
+### Parking brake shoes and drum (5-25)
 
-**Source:** Service Manual PS10.pdf, page 5-36
+See Service Manual 7D-9.
 
-| Application Point | Product Type | Reference |
-|------------------|--------------|-----------|
-| LSPV valve spring connection | Grease AGUILA 95 | 790999 |
-| Brake circuit | Liquid DOT-4 | 791002 |
+### Pad replacement (5-24)
 
----
+1. Loosen wheel nuts.
+2. Lift the vehicle and remove the wheel.
+3. Remove the brake caliper fixing screws (1) from the support (2) and pull the caliper away without straining the hose.
+4. Replace pads (3) with new ones (axle sets only, 5-4).
+5. Fit the caliper to the support (2) and tighten the screws: **3.1–3.5 Kg-m (31–35 Nm)**.
+6. Fit the wheel and its nuts.
+7. Lower the vehicle and tighten the wheel nuts in the sequence shown in the figure on 5-24: **11–17 Kg-m (110–170 Nm)**.
 
-## Diagnostics and Troubleshooting
+### Brake caliper replacement (5-25)
 
-**Source:** Service Manual PS10.pdf, pages 5-9 to 5-11
+1. Remove wheel.
+2. Fit a Girling clamp (A) ref. 181661 on the brake hose (1) to stop fluid loss.
+3. Disconnect the hose from the caliper.
+4. Remove screws (2) fixing the caliper to the support and take it off.
+5. Replace brake pads if necessary.
+6. Fit the new caliper; fixing screws: **3.1–3.5 Kg-m (31–35 Nm)**.
+7. Fit the brake hose to the caliper: **2–2.5 Kg-m (20–25 Nm)**; remove the Girling clamp.
+8. Purge the brake system (5-17) and check for leaks.
+9. Install wheel (see 3F-4) and road test the brakes.
 
-### Road Testing Brakes (Service Manual PS10, page 5-9)
+### Brake caliper repair (5-26 to 5-28)
 
-Brakes should be tested on dry, clean, smooth and reasonably level roadway which is not crowned. Road test brakes by making brake applications with both light and heavy pedal forces at various speeds to determine if vehicle stops evenly and effectively. Also drive vehicle to see if it leads to one side or the without brake application. If it does, check tire pressure, front end alignment and front suspension attachments for looseness. See diagnosis table for other causes.
+Removal: remove wheel (3F-4) and caliper (5-25).
 
-### Brake Fluid Leaks (Service Manual PS10, page 5-9)
+Disassembly (5-26):
+1. Place a rag cushion in front of the pistons so they are not damaged.
+2. Remove the pistons with compressed air at moderate pressure. Keep hands clear of the pistons; they can come out suddenly.
+3. Remove the dust cover.
+4. Remove the seals (1) using a thin blade such as a feeler gauge, taking care not to damage the cylinders.
 
-Check master cylinder fluid levels. While a slight drop in reservoir level does result from normal lining wear, an abnormally low level indicates leak in system. In such case, check entire brake system for leakage. If even slight evidence of leakage is noted, cause should be corrected or defective parts should be replaced. If fluid level is lower than minimum level of reservoir, refilling is necessary. Fill reservoir with specified brake fluid.
+Inspection (5-27):
+5. Check dust covers for breaks, cracks or damage; replace if necessary.
+6. Check seals for deformation, wear, decomposition. Excessive pad wear can be caused by faulty piston return; in that case change the seals.
+7. Check cylinders and pistons for wear, scratches, corrosion; replace if necessary.
+8. Make sure the bleed passage is not blocked.
 
-### Substandard or Contaminated Brake Fluid (Service Manual PS10, page 5-9)
+To wash metallic parts, use hot water with neutral detergent.
 
-Improper brake fluid, mineral oil or water in fluid may cause brake fluid to boil or rubber components in hydraulic system to deteriorate.
+Assembly (5-28):
+9. Lubricate cylinders, pistons and seals with new brake fluid.
+10. Fit the seals in the cylinders so they are fully seated in their grooves.
+11. Fit the dust covers on the pistons, correctly positioned as shown in the figure on 5-28.
+12. Fit the pistons in their cylinders and locate the dust cover clip in the cylinder's internal groove.
+13. Push the pistons fully in, making sure the dust cover clip is seated in the piston groove.
 
-If primary piston cups are swollen, rubber parts have deteriorated. This deterioration may be evidenced by swollen wheel cylinder piston cups on drum brake wheels.
+Installation:
+14. Reverse of removal, with the specified torques (5-25).
 
-If deterioration of rubber is evident, desassemble all hydraulic parts and wash with alcohol. Dry these parts with compressed air before assembly to keep alcohol out of system. Replace all rubber parts in this system, including hoses. Also, when working on brake mechanisms, check for fluid on linings. If excessive fluid is found, replace linings.
+### Brake disc replacement (5-29, 5-30)
 
-If master cylinder piston seals are satisfactory, check for leakage or excessive heat conditions. If condition not found, drain fluid, flush with brake fluid, refill and bleed system.
+Removal (5-29):
+1. Remove wheel (see 3F-4).
+2. Disconnect brake caliper (1) from its support and remove support (2).
+   - Do not operate the brake pedal until the caliper has been fully installed.
+   - Do not let the caliper hang from the brake hose.
+3. Fix a dial gauge to the axle housing with the measuring tip about 2 mm from the outer edge of the disc.
+4. Rotate the disc and check deflection: **maximum 0.15 mm**.
+5. If higher, machine the disc without exceeding the service limit.
+6. Remove driving flange (3).
+7. Loosen screws (4) joining brake disc to hub.
+8. Take off the brake disc and hub assembly (see 4A-13). (Manual wording: "Strake brake disc and hub assembly"; 4A-13 is the hub removal/adjustment procedure.)
+9. Draw an aligning mark (A) on disc and hub and separate them.
 
-The system must be flushed if there is any doubt as to grade of fluid in system or if fluid has been used which contained parts that have been subjected to contaminated fluid.
+Inspection (5-30):
+1. Check the friction surface for deep scratches. If present, machine that face without exceeding the service limit (front 20 mm standard / 18 mm limit; rear 10 mm standard / 9 mm limit). If the limit would have to be exceeded to get a good surface, replace the disc.
+2. If cracks or signs of cracking are found, replace the disc.
 
-### Diagnosis Table (Service Manual PS10, pages 5-10 to 5-11)
+Installation (5-30):
+1. Align marks (A) and fix the disc to the hub: **3.5 Kg-m (35 Nm)**.
+2. Install the hub and adjust it (see 4A-13).
+3. Install caliper support (2) and caliper (1):
+   - Screws fixing brake caliper support: **6.5–7.5 Kg-m (65–75 Nm)**
+   - Screws fixing brake caliper: **3.1–3.5 Kg-m (31–35 Nm)**
 
-**Condition: Not enough braking force**
+### Master cylinder replacement (5-31)
 
-Possible causes:
-- Brake oil leakage
-- Brake from brake lines discs or pads stained with oil
-- Overheated brakes
-- Broken shoes linings stained with oil or wet with water
-- Air in system
-- Badly adjusted LSPV connecting spring length
-- Broken LSPV connecting spring
-- Faulty spring connectors
+The master cylinder cannot be repaired. If abnormal behaviour or leaks are found, replace the assembly.
 
-Correction:
-- Find out location of leaks and repair. Clean or substitute.
-- Find out reason and repair.
-- Purge system.
-- Revise or adjust.
-- Substitute.
-- Substitute.
+1. Disconnect the three brake pipes (2) from the master cylinder and plug them. (Brake fluid damages paint.)
+2. Remove the nuts fixing the cylinder and take it away.
+3. Clean the mating area and fit a new master cylinder; nuts: **1–1.6 Kg-m (10–16 Nm)**.
+4. Carry out master cylinder purging (5-19).
+5. Connect the brake pipes (2); unions: **1.4–1.8 Kg-m (14–18 Nm)**. Purge the circuit (5-17).
 
-**Condition: Brake pull (Brakes not working in unision)**
+### Vacuum pump replacement (5-32)
 
-Possible causes:
-- Uneven tyres pressure
-- Wheel alignment inadequately adjusted
-- Unequal tyres in same axle
-- Damaged pipes or brake hoses
-- Faulty running of brake caliper assembly
-- Loosened suspension pieces
-- Loosened brake caliper
+See Service Manual 6A-65.
 
-Correction:
-- Inflate uniformly. Correct as specified. Use tires with thread as equal as possible in same axle.
-- Look for damaged sleeves. Check for gripped of faulty pistons and check brake caliper sliding bushing lubrication.
-- Check all fixtures at suspension.
-- Check and tighten fixing elements according to specifications.
+### Brake booster replacement (5-32)
 
-**Condition: Noises (free brakes screech)**
+The brake booster ("lung") cannot be repaired; replace the whole unit when faulty.
 
-Possible causes:
-- Wear of brake pads
+Removal:
+1. Remove the brake fluid from the tank with a syringe or similar, disconnect the three brake pipes (2), remove the nuts connecting master cylinder (1) to the booster and withdraw the master cylinder with the tank.
+2. Disconnect the vacuum pipe from the booster (3).
+3. Remove rubber caps (4) from the brake pedal support and disconnect fork (5).
+4. Remove nuts (6) fixing the booster to the pedal support and withdraw booster (3).
 
-Correction:
-- Substitute brake pads
+Installation:
+1. On the new booster, set fork distance (B) with fork (5) and lock it with its locknut. The distance must match the removed booster: **147.5 mm** (tolerance printed as ±0,05 on 5-32, ±0.5 on 5-12 and 5-35).
+2. Continue in reverse order of removal.
 
-**Condition: Back wheel brakes blocking too early**
+Torques (5-32):
+- Booster to support: 1–1.6 Kg-m (10–16 Nm) (5-35 table: 11–13 Nm, see note 1)
+- Brake pipe unions: 1.4–1.8 Kg-m (14–18 Nm)
 
-Possible causes:
-- Badly adjusted LSPV connecting spring length
-- Faulty running faulty of ensemble of LSPV
+Then purge the master cylinder (5-19) and the circuit (5-17), as for master cylinder replacement (5-31).
 
-Correction:
-- Check or correct. Substitute ensemble.
+### LSPV removal, installation and adjustment (5-33, 5-34)
 
-**Condition: Excessive pedal path course (Pedal path course too long)**
+Removal (5-33):
+1. Clean around the brake fluid tank cap and remove the fluid with a syringe or similar.
+2. Place the vehicle on suitable working ground.
+3. Disconnect the brake pipes from the LSPV (1).
+4. Remove screws (2) fixing the LSPV (1) and the support (4).
+5. Withdraw the LSPV assembly (1), spring (3) and its support (4).
+6. Disconnect spring (3) from the LSPV lever.
 
-Possible causes:
-- Partial brake system failure
-- Not enough brake fluid in tank
-- Air into system (soft brake pedal/spongy feeling)
+CAUTION (5-33):
+- Do not loosen or tighten the screws/nuts of the LSPV assembly indicated in the figure on 5-33.
+- The LSPV must not be disassembled; replace it if defective.
 
-Correction:
-- Check brake system in order to carry out necessary repairs.
-- Fill tank with recommended brake fluid. Check for leaks and air in system. Check warning light. If required, purge system.
-- Purge system.
+Installation (5-33, 5-34):
+1. Reverse of removal. Apply Grease AGUILA 95 (ref. 790999) to the upper and lower connections (5) of spring (3).
 
-**Condition: Dragging brakes (every light dragg is present all disc brakes after lifting brake pedal)**
+   Torques (5-34):
+   - Screws fixing LSPV valve: 1.8–2.8 Kg-m (18–28 Nm)
+   - Fixing screws of support: 1.8–2.8 Kg-m (18–28 Nm)
+   - Purger (LSPV bleed screw): 1–1.3 Kg-m (10–13 Nm)
+   - Brake pipe unions: 1.4–1.8 Kg-m (14–18 Nm)
+2. Fill the tank with the recommended fluid and purge the brake system (5-17). Make sure to purge air at the LSPV purger as well.
+3. After purging, check that the LSPV is properly installed and adjusted.
 
-Possible causes:
-- Master cylinder pistons do not return back correctly.
-- Damaged or strangled pipes or hoses.
-- Wheel cylinder or brake caliper piston sticking.
+Adjustment (5-34):
 
-Correction:
-- Repair master cylinder. Look for damaged sleeves or tubes, and replace for new sleeves and/or new steel tubes.
-- Repair as required.
+Conditions before adjusting or inspecting:
+- Fuel tank full.
+- Spare wheel, tools, jack and its crank on the vehicle.
+- No other load on the vehicle.
 
-**Condition: Brake pedal beats (When applying brake pedal is pressed)**
+1. Place the vehicle on level ground.
+2. Push the LSPV lever with a finger until it contacts the screw and measure length (L) of the coil spring (3): **150 ±1 mm**.
+3. If different, adjust length (L) by turning the eccentric head of screw (5), then tighten nut (6): **1.8–2.8 Kg-m (18–28 Nm)**.
 
-Possible causes:
-- Damaged or loose wheel bearing.
-- Excessive disc lateral run out.
-- Parallelism not within specifications.
-
-Correction:
-- Substitute wheel bearings.
-- Read instructions.
-- Read instructions.
-
-**Condition: Braking noises**
-
-Possible causes:
-- Loosen front wheel bearings.
-- Loosened fixing elements.
-
-Correction:
-- Substitute wheel bearings.
-- Substitute or tighten fixing elements.
-
----
-
-## References and Notes
-
-All specifications and procedures extracted from:
-- **Service Manual PS10.pdf** (document code 791044 - C11) - Section 5 BRAKES (pages 175-210)
-- **Rear Brakes 5-29.pdf** - Brake disc replacement procedures and specifications
-
-Key sources by topic:
-- Brake system overview: Service Manual pages 5-4 to 5-8
-- On-vehicle service procedures: Service Manual pages 5-12 to 5-16
-- Service procedures: Service Manual pages 5-17 to 5-34
-- Torque specifications and data: Service Manual page 5-35
-- Diagnostics: Service Manual pages 5-9 to 5-11
-- Rear brake specifications: Rear Brakes 5-29.pdf
+Check that the LSPV body and brake pipes are free from fluid leakage; replace defective parts.
