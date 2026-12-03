@@ -91,6 +91,8 @@ Details: Section 6C.
 | Pressure at minimum travel | 1.29 ± 0.019 bar | 1.29 ± 0.019 bar |
 | Pressure at maximum travel | 1.45 ± 0.039 bar | 1.45 ± 0.039 bar |
 
+The wastegate test on Service Manual 6C-52 gives different minimum-lift figures per engine for the Mitsubishi turbo: 1.29 ± 0.019 bar mechanical injection, 1.21 ± 0.02 bar common rail (maximum lift 1.45 ± 0.04 bar for both). The two pages contradict each other for common rail (1.29 vs 1.21 bar); 6C-52 is the page that separates the engines, so 1.21 bar is the more likely common rail figure.
+
 (The manual prints no unit for the shaft play values.) Details: Sections 6A and 6K.
 
 ## Lubrication (6A-15)

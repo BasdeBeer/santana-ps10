@@ -38,7 +38,7 @@ Service Manual 6C-52 (PDF page 434), Mitsubishi turbo, Common Rail column:
 | Minimum lift, 1 mm | 1.21 ± 0.02 bar |
 | Maximum lift, 5 mm | 1.45 ± 0.04 bar |
 
-The General Characteristics table in section 6A (PDF page 226) gives 1.29 ± 0.019 bar for minimum and 1.45 ± 0.039 bar for maximum in both engine columns. 1.29 bar is the mechanical injection figure on 6C-52, so for this common rail engine use 6C-52.
+The General Characteristics table in section 6A (PDF page 226) gives 1.29 ± 0.019 bar for minimum and 1.45 ± 0.039 bar for maximum in both engine columns. The manual contradicts itself here. On 6C-52, 1.29 bar is the mechanical injection figure, so 1.21 bar is the more likely value for this common rail engine; expect first movement somewhere between 1.2 and 1.3 bar.
 
 The manual's engine columns are headed 8140.43C (mechanical injection) and 8140.43S (common rail). The plate on this vehicle reads 8140.43P; it is the common rail engine.
 
