@@ -55,7 +55,7 @@ During periodic maintenance, or when the vehicle is lifted for other work, check
 | Pressure at minimum travel | 1.29 ± 0.019 bar | 1.29 ± 0.019 bar |
 | Pressure at maximum travel | 1.45 ± 0.039 bar | 1.45 ± 0.039 bar |
 
-Service Manual 6C-52 (wastegate bench test) gives 1.21 ± 0.02 bar at minimum lift for the Mitsubishi turbo on common rail and 1.29 ± 0.019 bar on mechanical injection; maximum lift 1.45 ± 0.04 bar for both. The two pages contradict each other for common rail. Test procedure and notes: `Projects/Turbo Investigation/README.md`.
+Service Manual 6C-52 (wastegate bench test) gives 1.21 ± 0.02 bar at minimum lift for the Mitsubishi turbo on common rail and 1.29 ± 0.019 bar on mechanical injection; maximum lift 1.45 ± 0.04 bar for both. The table above (6A-15) and 6C-52 contradict each other for common rail. Test procedure and notes: `Projects/Turbo Investigation/README.md`.
 
 (The manual prints no unit for the shaft play values. Overfeeding is with intercooler on both variants.)
 

@@ -55,7 +55,7 @@ This project contains documentation for a **2006 Santana PS10** station wagon, T
 | Service Manual | `Service Manual PS10.pdf` | 627pg | Workshop procedures, torque specs, diagnostics, electrical diagrams |
 | Parts Catalogue | `002  ZF equipped Parts catalogue (updated parts info).pdf` | 283pg | Part numbers, exploded diagrams |
 | Owner's Manual | `004   Owner's manual 791160-2L (English-French).pdf` | 241pg | Driver info, specs, fuses, warning lights |
-| Training Manual | `Santana Training Manual.pdf` | 275pg, scanned | Dealer seminar, largely a condensed Service Manual |
+| Training Manual | `Santana Training Manual.pdf` | 274pg, scanned | Dealer seminar, largely a condensed Service Manual |
 | Rear Brakes | `Rear Brakes 5-29.pdf` | 1pg, scanned | Service Manual page 5-29 with a previous owner's notes |
 
 ## Important Notes
