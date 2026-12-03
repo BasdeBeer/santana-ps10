@@ -1,37 +1,37 @@
-# Santana PS10 Owner's Manual
+# Santana PS-10 Owner's Manual - Overview
 
-Complete owner's manual for the Santana PS10 four-wheel drive vehicle.
+Source: `Manuals/004   Owner's manual 791160-2L (English-French).pdf`. English part = PDF pages 1-120, French part = PDF pages 121-241. References below use the manual's own page notation (e.g. "5-12" = section 5, page 12).
 
-## Table of Contents
+The manual covers both the mechanical-injection and the electronic-injection (common rail) engine. This vehicle is the electronic-injection version; items that apply only to mechanical injection are labelled as such.
 
-0. [Foreword](owners-manual-foreword.md) - Important information and safety symbols
-1. [Before Driving](Before-Driving/before-driving.md) - Keys, seats, belts, mirrors
-2. [Control and Instrument Panel](instruments-controls.md) - Gauges and warning lights
-3. [Interior Equipment](interior-equipment.md) - Interior features and controls
-4. [Driving and Maintenance](Driving-and-Maintenance/driving-maintenance.md) - Driving and maintenance procedures
-5. [Owner Maintenance](Driving-and-Maintenance/owner-maintenance.md) - Routine owner maintenance
-6. [Breakdowns and Emergency Repairs](Breakdowns-Emergency/breakdowns-emergency.md) - Emergency procedures
-7. [Vehicle Cleanliness and Care](vehicle-care.md) - Cleaning and vehicle care
-8. [Driving Advice](driving-advice.md) - Safe driving tips
-9. [Towing Rules](Towing/towing-rules.md) - Towing equipment and procedures
-10. [General Information](general-info.md) - Additional information
-11. [Technical Specifications](specifications.md) - Vehicle specifications
-12. General Index - Reference index
+## Contents
 
-## Document Information
+| Section | Manual title | KB file |
+|---|---|---|
+| 0 | Foreword | this file |
+| 1 | Before driving | [Before-Driving/before-driving.md](Before-Driving/before-driving.md) |
+| 2 | Control and instrument panel | [instruments-controls.md](instruments-controls.md) |
+| 3 | Interior equipment | [interior-equipment.md](interior-equipment.md) |
+| 4 | Driving and functioning | [Driving-and-Maintenance/driving-maintenance.md](Driving-and-Maintenance/driving-maintenance.md) |
+| 5 | Maintenance by the owner (schedule, fluids, fuses, bulbs) | [Driving-and-Maintenance/owner-maintenance.md](Driving-and-Maintenance/owner-maintenance.md) |
+| 6 | Break downs and emergency repairs | [Breakdowns-Emergency/breakdowns-emergency.md](Breakdowns-Emergency/breakdowns-emergency.md) |
+| 7 | Vehicle cleaning and care | [vehicle-care.md](vehicle-care.md) |
+| 8 | Off road | [driving-advice.md](driving-advice.md) |
+| 9 | Towing and dragging rules | [Towing/towing-rules.md](Towing/towing-rules.md) |
+| 10 | General information (chassis / engine number) | [specifications.md](specifications.md) |
+| 11 | Specifications | [specifications.md](specifications.md) |
+| 12 | General index | not extracted |
 
-- **Vehicle Model**: Santana PS10
-- **Manual Number**: 791160-2L
-- **Languages**: English & French
-- **Document Type**: Owner's Manual
+## Foreword (Owner's Manual 0-1)
 
-## Important Safety Information
+- The manual is part of the vehicle and should be kept in it.
+- The vehicle must not be modified. Unauthorised modification may affect safety, driving, functioning and durability, may be illegal, and resulting problems cannot be claimed under warranty.
+- Illustrations may not match the vehicle because of different options and finishes.
+- The vehicle may not meet the regulations of other countries; check before registering it elsewhere.
+- Santana Motor S.A. reserves the right to make changes without notice.
 
-Always read and follow the instructions in this manual carefully. Pay special attention to:
-- WARNING messages indicating potential danger
-- CAUTION messages indicating vehicle damage risks
-- NOTE messages with special maintenance information
+Signal words used in the manual:
 
----
-
-*This is the main overview page for the Santana PS10 Owner's Manual*
+- **WARNING** - potential danger which could cause death or bodily injuries.
+- **CAUTION** - potential danger which could cause vehicle damage.
+- **NOTE** - special information to facilitate maintenance or clear up an important instruction.

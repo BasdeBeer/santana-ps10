@@ -1,276 +1,150 @@
-# Heater and Ventilation System (Section 1A)
+# Heater and Ventilation (Section 1A)
 
-**Source:** Santana PS10 Service Manual (791044-C1I), Pages 34-51
+**Source:** Service Manual PS10, Section 1A, pages 1A-1 to 1A-11 (PDF pages 39-49)
 
-## System Overview
+## General Description (1A-2)
 
-The heater and ventilation system is designed to provide permanent and pleasant ventilation through air outlets on the front panel. Hot air outlet is on the glove compartment side and air outlets for windscreen demisting are located on the upper sides of the glove compartment.
+The heater is of the hot water type with in and out air flow. Air outlets are on the front panel. The hot air outlet is located on the glove compartment side, and the air outlets for windscreen demisting are located in the upper part and sides of the glove compartment.
 
----
+Components as numbered in the figure on 1A-2:
 
-## General System Description
-
-### System Components
-
-The system consists of:
-
-1. **Front side air outlet** - Provides demisting for windscreen
-2. **Front center air outlet** - Central ventilation
-3. **Side demister outlet** - Side window demisting
-4. **Upper demister outlet** - Upper windscreen demisting
-5. **Heater assembly** - Hot water heating core
-6. **Demister duct** - Routes demisting air
-7. **Air flow ducts** - Distributes heated/cooled air
-8. **Heating unit** - Contains heater core and fan motor
-9. **Protector** - Directs air flow
-10. **Heating control panel** - Manual controls for heating
-11. **Heating control levers unit** - Operating levers for heating
-12. **Heater valve control cable** - Controls hot water flow
-13. **Heater valve** - Regulates coolant flow to heater
-14. **Heater control cable** - Controls air temperature
-15. **Grommet** - Sealing component
+1. Front side air outlet
+2. Front center air outlet
+3. Side demister outlet
+4. Upper demister outlet
+5. Fan assy and protector
+6. Demister duct
+7. Air flow ducts
+8. Heater assy
+9. Protector
+10. Heating control panel
+11. Heating control levers unit
+12. Heater valve control cable
+13. Ventilator control cable
+14. Heater control cable
+15. Heater valve
+16. Grommet
 
 ---
 
-## Heater Control Operation
+## Heater Control Operation (1A-3, 1A-4)
 
-The heating system control is based on the use and proper handling of four control levers:
+The heating system is controlled with four levers.
 
-### Control Lever A - Air Distribution
+- **Control lever A** - three working positions: ventilation (1), ventilation and demisting (2), demisting (3).
+- **Control lever B** - two working positions: air circulation (4), fresh air (5).
+- **Control lever C** - temperature control lever. Displaced totally to the left: maximum hot air. Displaced totally to the right: maximum fresh air.
+- **Control lever D** - air speed selection lever. The fan speed increases when the lever is displaced from left to right.
 
-**Three working positions:**
-1. **Ventilation position (1)** - Fresh air only, no heating
-2. **Ventilation and demisting position (2)** - Combination mode
-3. **Demisting position (3)** - Full demisting mode
-
-### Control Lever B - Air Circulation
-
-**Two working positions:**
-1. **Air circulation position (4)** - Recirculates cabin air
-2. **Fresh air position (5)** - Draws outside air
-
-### Control Lever C - Temperature Control
-
-Temperature control lever is temperature control lever. Air temperature can be controlled moving the lever to the chosen temperature.
-
-**Positions:**
-- Displaced totally to the left: Maximum hot air
-- Displaced totally to the right: Maximum fresh air
-
-### Control Lever D - Fan Speed Control
-
-Control lever D is air speed selection lever. Fan speed increases when lever is displaced from left to right.
-
-**Positions:** 0, 1, 2, 3 (OFF to HIGH)
+Page 1A-4 shows three air-flow figures without text: "Forced ventilation", "Heating introducing outside air" and "Heating with inside air circulation". See the PDF for the lever positions and air paths.
 
 ---
 
-## Heating System Operation Modes
+## Diagnosis (1A-5)
 
-### Mode 1: Forced Ventilation
-
-**Configuration:** Control levers positioned for outside air intake, demister outlet, and fan operation.
-
-**Air Flow Path:**
-- Outside air enters through front grille
-- Air flows through demister ducts
-- Exits through windscreen demisting vents
-
-### Mode 2: Heating with Outside Air Introduction
-
-**Configuration:** Heater valve open, heating core active, fresh outside air drawn in.
-
-**Air Flow Path:**
-- Outside air enters and passes through heater core
-- Hot water from engine coolant heats the air
-- Air distributed through heating outlets
-
-### Mode 3: Heating with Inside Air Circulation
-
-**Configuration:** Heater activated, inside air recirculated through heating unit.
-
-**Air Flow Path:**
-- Inside cabin air drawn back to heater
-- Passes through heating core
-- Distributed back to cabin at controlled temperature
+| Condition | Possible cause | Reference item |
+|---|---|---|
+| Heater fan does not work when the switch is "ON" | Fan fuse broken | Check fuse and for short-circuit |
+| | Heater resistor faulty | Change resistor |
+| | Fan motor faulty | Change motor |
+| | Faulty connection or poor grounded | Repair as necessary |
+| Odd temperature output | Control cables broken or interconnected | Check cables |
+| | Air regulator broken | Repair regulator |
+| | Air flow ducts blocked | Repair air ducts |
+| | Heater radiator has leaks or blockages | Change radiator |
+| | Heater hoses have leaks or blockages | Change sleeves |
 
 ---
 
 ## On-Vehicle Service
 
-### Ventilator and Diffusor Unit
+### Ventilator and Diffusor Unit (1A-6)
 
-**Removal Procedure:**
+**Removal**
+1. Disconnect negative cable at battery.
+2. Disconnect connector at ventilator and diffusor unit.
+3. Remove air recirculation lever cable bolt (1) from ventilator and diffusor unit.
+4. Remove ventilator nuts (2).
+5. Extract unit (3).
 
-1. Disconnect negative cable at battery
-2. Disconnect connector at ventilator and diffusor unit
-3. Remove air recirculation lever cable bolt (1) front ventilator and diffusor unit
-4. Remove ventilator nuts (2)
-5. Extract unit (3)
+**Installation:** reverse removal procedure.
 
-**Installation:**
-1. Reverse removal procedures
+### Heater Valve (1A-7)
 
----
+**Removal**
+1. Remove bolts (1) from the tank.
+2. Remove degassing tank without forcing the water hoses.
+3. Disconnect opening and closing drive from valve (2).
+4. Disconnect water inlet and outlet hoses (3) and (4) from valve and cover them up.
+5. Remove fixing nuts and valve.
 
-### Heater Valve
+**Installation**
+1. Reverse removal procedure.
+2. Refill cooling system with proper coolant referring to Section 0B-8 and check each joint for leakage with motor running.
 
-**Removal Procedure:**
+### Heater Blower Motor Switch (1A-8)
 
-1. Remove bolts (1) from tank
-2. Remove degassing tank without forcing water hoses
-3. Disconnect opening and closing drive from valve (2)
-4. Disconnect water inlet and outlet hoses (3) and (4) from valve and cover up them
-5. Remove fixing nuts and valve
+**Removal**
+1. Remove heating system control levers (see 1A-9).
+2. Remove heater blower motor switch nuts.
+3. Remove switch, disconnect connector and check continuity from terminal to terminal.
 
-**Installation:**
+**Installation:** install a new switch, if necessary, and the other components reversing the removal procedure. (The manual says "tighten to specified torque" but Section 1A gives no torque values.)
 
-1. Reverse removal procedures
-2. Refill cooling system with proper coolant (refer to Section 0B-8)
-3. Check each joint for leakage with motor running
-
----
-
-### Heater Blower Motor Switch
-
-**Removal Procedure:**
-
-1. Remove heating system control levers (see 1A-9)
-2. Remove heater blower motor switch nuts
-3. Remove switch, disconnect connector and check continuity from terminal to terminal
-
-**Installation:**
-
-1. Install new switch if necessary
-2. Reverse removal procedure, noting tightening torques
-
----
-
-### Control Cable Adjustment
+### Control Cable Adjustment (1A-8)
 
 To adjust any control cable:
-1. Put the control lever at the OFF position
-2. Place the corresponding acting element at the OFF position and fix the cable
+1. Put the control lever at the OFF position.
+2. Place the corresponding acting element at the OFF position and fix the cable.
+
+### Cables and Control Levers (1A-9)
+
+**Removal**
+1. Remove control levers hub caps (1) from levers and withdraw the control panel (2).
+2. Remove fixing screws (3) on the glove box where levers unit (4) is located.
+3. Remove glove box (see 1A-10).
+4. Remove control cables from their unions to: ventilator, protector, heater, valve.
+5. Remove heating control levers unit (4).
+
+NOTE: To substitute control cables, disconnect from unions and replace by another having the same replacement reference number.
+
+**Installation**
+1. Install a new lever unit set if required.
+2. Install the other components reversing removal procedure.
+3. Adjust the control cables (see 1A-8).
+
+### Heater Unit (1A-10)
+
+**Glove box removal** (the manual calls the dashboard assembly "glove box")
+1. Remove steering wheel (see 3C-3).
+2. Remove combined drives (see 3C-5).
+3. Remove ventilator nozzles (1) and clock (2).
+4. Remove hub caps (3), control panel (4) and the levers unit screws.
+5. Remove glove box nuts and fixing clips.
+6. Disconnect glove box wiring connections.
+7. Remove glove box.
+
+NOTE: Remove required components to extract the glove box, to avoid damaging them.
+
+**Heater removal**
+
+8. Disconnect drive cable from heater unit (7).
+9. Drain the radiator, disconnect water hoses from heater unit and cover them up.
+10. Remove fixing nuts (8) and bolt (9) from heater (7).
+11. Remove heater unit.
+
+**Installation**
+1. Install heater unit reversing removal procedure.
+2. Add coolant ("refrigerant" in the manual) till reaching the correct level (see 0B-8 under Maintenance and Lubrication) and check there are no leaks with the motor on.
 
 ---
 
-### Heating Control Cables and Levers
+## Inside Ventilation (1A-11)
 
-**Removal Procedure:**
-
-1. Remove control levers hub caps (1) from front levers and withdraw control panel (2)
-2. Remove fixing screws (3) on glove box where levers unit (4) is located
-3. Remove glove box (see 1A-10)
-4. Remove control cables from their unions connecting to:
-   - Ventilator
-   - Protector
-   - Heater
-   - Valve
-5. Remove heating control levers unit (4)
-
-**Installation:**
-
-1. Install new lever unit set if required
-2. Install other components reversing removal procedures
-3. Note tightening torques to specified values
-4. Proceed to adjust control cables (see 1A-8)
+When the air admission control lever is at fresh air position, outside air enters the vehicle through the admission grille in the front part of the windscreen, and comes out through the ventilation outlet located in the back side of the vehicle roof.
 
 ---
 
-### Heating Unit - Removal and Installation
+## Related
 
-**Complete Glove Box Removal Required**
-
-**Removal Procedure:**
-
-1. Remove steering wheel (see 3C-3)
-2. Remove combined drives (see 3C-5)
-3. Remove ventilator nozzles (1) and clock (2)
-4. Remove hub caps (3), control panel (4) and levers unit screws
-5. Remove glove box nuts and fixing clips
-6. Disconnect glove box wiring connections
-7. Remove glove box
-
-**Heater Removal:**
-
-8. Disconnect drive cable from front heater unit (7)
-9. Drain radiator; disconnect water hoses from heater unit and cover up them
-10. Remove fixing nuts (8) and bolt (9) from heater (7)
-11. Remove heater unit
-
-**Installation:**
-
-1. Install heater unit reversing removal procedure, noting tightening torques
-2. Add refrigerant till reaching correct level (see 0B-8 under MAINTENANCE AND LUBRICATION)
-3. Check there are no leaks with motor on
-
----
-
-## Inside Ventilation
-
-When air admission control lever is at fresh air position, outside air enters inside the vehicle through the admission grille to be found in the front part of the windscreen, and comes through the ventilation outlet located in the back side of the vehicle roof.
-
----
-
-## Diagnosis Table
-
-| Condition | Possible Cause | Reference Item |
-|---|---|---|
-| Heater fan does not work when switch is "ON" | Fan fuse broken | Check fuse and for short-circuit; Change resistor |
-| | Heater resistor faulty | |
-| | Fan Motor faulty | Change motor |
-| | Faulty connection or poor grounded | Repair as necessary |
-| Odd temperature output | Control cables broken or interconnected | Check cables; Repair regulator |
-| | Air Regulator broken | Repair air ducts |
-| | Air flow ducts blocked | Change radiator |
-| | Heater Radiator has leaks or blockages | Change sleeves |
-| | Heater hoses have leaks or blockages | |
-
----
-
-## Key Specifications
-
-### Fluid Capacity
-- **Total Circuit Capacity:** 12 litres (see Maintenance Section 0B)
-- **Coolant Mixture:** 50% demineralized water + 50% Dinagel 9103
-
-### Temperature Range
-- **Operating Temperature:** 94°C to 110°C
-- **Freezing Protection:** -38°C
-
-### Important Notes
-
-- Use only recommended heating liquids
-- Do not open expansion vase while engine and radiator are hot
-- Clean filter regularly for optimal performance
-- Check control cable operation frequently
-- Maintain proper coolant level
-
----
-
-## Safety Warnings
-
-**WARNING:** Do not open expansion vase while engine and radiator are hot; high temperature liquid and vapours could be spouted and bring about serious bodily harm.
-
-**CAUTION:** The coolant mixture should be revised in summer and in winter, as it works as an anti-freezer, refrigerant, corrosion protector and lubricating agent.
-
----
-
-## Service Material Reference
-
-**Product:** Coolant Mixture
-- **Composition:** 50% Demineralized water + 50% Dinagel 9103 (Dinamic)
-- **Freezing Protection:** -38°C
-- **Reference:** 791008
-
----
-
-## Cross-References
-
-- **Coolant System Details:** Section 6B (Cooling System)
-- **Steering Wheel Removal:** Section 3C-3
-- **Glove Box Removal:** Section 1A-10
-- **Radiator Procedures:** Section 0B-11
-- **Control Lever Operation:** Section 1A-3
-- **Air Filter Service:** Section 6C-48
-
+- Coolant draining/filling and mixture: Service Manual 0B-8 / 0B-9. To drain, the heating tap must be fully open (lever C displaced totally to the left) - 0B-9.

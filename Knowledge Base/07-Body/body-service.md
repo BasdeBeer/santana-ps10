@@ -1,12 +1,10 @@
 # Santana PS10 Body Service
 
-**Source:** Service Manual PS10, Section 9 (Pages 9-1 through 9-33)
+**Source:** Service Manual PS10, Section 9, pages 9-1 to 9-33 (PDF pages 564-596)
 
 ---
 
-## Section Overview
-
-Complete body service procedures for the Santana PS10, including doors, windows, glass, locks, seals, seats, frame, and anticorrosion treatment.
+Section 9 gives no torque values. Figures (item numbers in brackets) are only in the PDF.
 
 ---
 
@@ -31,21 +29,20 @@ Complete body service procedures for the Santana PS10, including doors, windows,
 4. Separate glass from channel
 
 **Installation - Page 9-2 to 9-3:**
-1. To fix glass (6) in the lower guiding channel (7), apply soapy water on the guide and fit the glass using a plastic hammer
-2. Dimensions: Width A = Width B (adjust for even spacing)
-3. If glass does not lift or lower easily, check that glass is inclined towards the door frame
-4. Adjust window run regulator so dimensions A and B are the same
-5. Put glass in the lower guide as shown
-6. If glass difficulty is encountered, it could be that the glass is inclined towards the door frame
-7. Adjust the window run regulator in such a way that dimensions A and B are the same
-8. Secure sealing door cover with appropriate adhesive
+
+Reverse removal procedure, noting:
+- To fix glass (6) in the lower guiding channel (7), apply soapy water on the guide and fit the glass using a plastic hammer
+- Put glass in the lower guide as shown in the figure on 9-3 (the figure shows two glasses with the channel positioned at 244 and 285; see the PDF to identify which glass is which)
+- If the glass does not lift or lower easily, it could be that the glass is inclined towards the door frame
+- Adjust the window run regulator in such a way that dimensions (A) and (B) are the same (figure on 9-3)
+- Secure sealing door cover with appropriate adhesive
 
 ---
 
 ### Window Regulator - Page 9-4
 
 #### Removal
-1. Remove regulator supporting plate and screws fixing the regulator to the guide
+1. Remove regulator supporting plate and screws fixing the regulator to the guide (see 9-2)
 2. Withdraw the door regulator
 
 #### Inspection
@@ -72,7 +69,7 @@ Complete body service procedures for the Santana PS10, including doors, windows,
 
 ---
 
-### Door Installation - Page 9-6
+### Door Assy ("Door Instalation") - Page 9-6
 
 #### Removal
 1. Remove fixing screw (1) of limiter (2) to the body
@@ -86,14 +83,13 @@ Complete body service procedures for the Santana PS10, including doors, windows,
 **NOTE:** When replacing the door you should apply a wax layer inside the new door as anticorrosion treatment (see 9-27)
 
 1. Reverse removal procedure, noting:
-   - Apply sealant off component in the door internal wedge
-   - Put back again the door sealant cover
+   - Apply sealant in the door internal wedge ("sealant off component" in the manual), and put back the door sealant cover
 
 ---
 
 ## Back Door
 
-### Door Glass and Lateral Window - Page 9-7 to 9-9
+### Door Glass and Lateral Window - Page 9-7 to 9-8
 
 #### Removal
 1. Clean around the internal and external sides of glass
@@ -101,11 +97,9 @@ Complete body service procedures for the Santana PS10, including doors, windows,
 3. Stick band at body, around the glass, to avoid possible damages when extracting and assembling the glass
 4. Disconnect defrosting electrical heating pad
 5. Remove expanding strip (1)
+6. Using an appropriate punch, remove weather strip (2) and glass (3)
 
-**Glass Removal - Page 9-8:**
-1. Using an appropriate punch, remove weather strip (2) and glass (3)
-
-**Installation - Page 9-8 to 9-9:**
+**Installation - Page 9-7 to 9-8:**
 
 **NOTE:** If the weather strip to be fixed has been provided as a roll, slice a piece having the glass perimeter plus a 25 mm excess in order to be sure there will be a proper fitting of the glass when installed.
 Do the cutting at right angles with some sort of fretting saw.
@@ -114,10 +108,10 @@ Do the cutting at right angles with some sort of fretting saw.
 2. Apply soapy water to the glass border and put it on the weather strip and assembly the strip lip progressively onto the glass using an appropriate punch
 3. Once the weather strip lip has been assembled on glass, press firmly glass onto the weather strip
 
-**Installation of the Expanding Strip - Page 9-9:**
-1. Take a roll of expanding strip (4), cut one end at right angle and start assembly the strip tip beginning now at the opposite lip to the weather strip joint
-2. To assemble expanding strip use tool (A) ref. 262771
-3. Once done, cut at right angle the expanding strip leaving 6 mm more and pressing till proper fitting
+**Installation of the Expanding Strip - Page 9-8:**
+
+4. Take a roll of expanding strip (4), cut one end at right angle and start assembling it on the weather strip, beginning at the lip opposite to the weather strip joint. To assemble the expanding strip use tool (A) ref. 262771
+5. Once done, cut the expanding strip at right angle leaving 6 mm more, and press till proper fitting
 
 ---
 
@@ -132,8 +126,7 @@ Do the cutting at right angles with some sort of fretting saw.
 
 #### Installation
 1. Reverse removal procedure, noting:
-   - Apply sealant off component in the door internal wedge
-   - Put back again the door sealant cover
+   - Apply sealant in the door internal wedge ("sealant off component" in the manual), and put back the door sealant cover
 
 ---
 
@@ -173,64 +166,81 @@ Do the cutting at right angles with some sort of fretting saw.
 
 ---
 
-## Windscreen - Page 9-12 to 9-15
+## Windscreen (frame) - Page 9-12 to 9-13
 
 #### Removal - Page 9-12
 1. Remove windscreen arms (1)
 2. Remove screws fixing windscreen to roof
-
 3. Remove internal fixing screws (2)
-
 4. Remove covers (3) from plates fixing windscreen (4)
+5. Remove plate fixing screws (5) and windscreen
 
-5. Remove plate fixing screws (5) and winscreem
-
-#### Installation - Page 9-13 to 9-15
-
+#### Installation - Page 9-13
 1. Reverse removal procedure, noting:
    - Apply recommended adhesive to windscreen plates
+2. Inspect impermeability, throwing water with a hosepipe over the windscreen
 
-**Windscreen Installation Notes - Page 9-15:**
+**NOTE:** Do not use highly pressurized water, neither pressurized air nor infrared radiation for drying.
 
-**CAUTION:** This procedure describes the glass substitution using a component of urethane adhesive combined with a primer. Each adhesive has its own drying time and setting time, and should be used in accordance to each specific procedure. Neglecting the stated prescriptions for the correct use of the adhesive, could modify the adhesive strength. Consequently, before carrying out the work, you should read with care the instructions given by the manufacturer of the adhesive to be used, and keep strictly to each one of the stated cautions.
+3. If water is letting in, dry windscreen and fill the entrance region with adhesive. If water is still coming in, remove windscreen and repeat the assembly
 
-**Detailed Installation Steps:**
-1. Using a clearing solvent, clean all around the windscreen where the glass is going to fix and let it dry for more than ten minutes
+---
 
-2. To determine the installing position of the glass in the body, put the glass in such a way that the distance between the glass borders and the body be uniform
+## Windscreen Glass - Page 9-14 to 9-17
 
+#### Removal - Page 9-14 to 9-15
+1. Clean glass inside and outside and around it
+2. Remove windscreen wiper arms
+3. To avoid damages, stick a band at body, around the windscreen
+4. Remove internal mirror and internal fittings
+5. With an appropriate punch, open a hole through the adhesive and pass a steel wire through it
+6. With the steel wire, cut the adhesive all around the windscreen
+
+**NOTE:** To avoid damages on body, use the steel wire as near as possible to the glass.
+
+7. Using a knife, smoothen the adhesive on the body side in such a way that 1 to 2 mm thickness stays all around
+
+**NOTE:** Before using your knife, clean it with alcohol or similar to eliminate oil from the knife.
+
+8. If you are using the windscreen glass again, take away the old moulding and the adhesive, paying attention not to damage the surface covered with primer
+
+#### Installation - Page 9-15 to 9-17
+
+**CAUTION:** This procedure describes the glass substitution using a component of urethane adhesive combined with a primer. Each adhesive has its own drying time and setting time, and should be used in accordance to each specific procedure. Neglecting the stated prescriptions for the correct use of the adhesive could modify the adhesive strength. Consequently, before carrying out the work, read with care the instructions given by the manufacturer of the adhesive to be used, and keep strictly to each one of the stated cautions.
+
+1. Using a cleaning solvent, clean all around the windscreen where the glass is going to fix and let it dry for more than ten minutes
+2. To determine the installing position of the glass in the body, put the glass in such a way that the distance between the glass borders and the body is uniform
 3. Place aligning marks in glass and body
-
 4. Clean properly the contact surfaces of the old adhesive, paint or naked metal
 
-**NOTE:** If metal naked surfaces appear then apply body primer taking care of not applying it in the adhesive surfaces remaining in the body.
+**NOTE:** If naked metal surfaces appear, apply body primer, taking care not to apply it on the adhesive surfaces remaining in the body.
 
-5. Clean the glass surfaces to be glued in the body with a clean rag and if you use cleaning solvent let it dry for more than ten minutes
-
+5. Clean the glass surfaces to be glued to the body with a clean rag; if you use cleaning solvent let it dry for more than ten minutes
 6. Install new moulding in glass
-
-7. Apply enough primer in the entire glass surface to be glued to the body
-
-8. Apply primer for moulding in the moulding coupling face to the body
-
-9. Apply recommended adhesive all the glass coupling face to windscreen
+7. Apply enough primer on the entire glass surface to be glued to the body
+8. Apply primer for moulding on the moulding coupling face to the body
+9. Apply recommended adhesive on all the glass coupling face to windscreen
 
 **NOTE:**
 - Begin applying the adhesive from the lower side of glass
-- Be careful full not to damage the primer
-- The width of the adhesive strip must be 10 + 12 mm
+- Be careful not to damage the primer
+- The width of the adhesive strip must be 10 ÷ 12 mm (10 to 12 mm)
 - Press glass quickly against the body after applying adhesive
 - Use a rubber suction pad to fix and transport the glass after applying the adhesive
 
-10. Fix using rubber suction pad and place the glass against the body, aligning the marks you did and press
-
+10. Using the rubber suction pad, place the glass against the body, aligning the marks you made, and press
 11. Inspect for impermeability, throwing water with a hose pipe over the windscreen
 
-**NOTE:** Do not use highly pressured water either pressurized air nor infrared radiation for drying.
+**NOTE:** Do not use highly pressurized water, neither pressurized air nor infrared radiation for drying.
 
-12. If there is water coming in, dry the glass and fill the entrance point with adhesive. If water keeps coming in dismantle the glass and repeat assembly.
+12. If there is water coming in, dry the glass and fill the entrance point with adhesive. If water keeps coming in dismantle the glass and repeat assembly
+13. Wipe the water used in the impermeability test and assemble the moulding
 
-13. Wipe the water used in the impermeability test and assemble the moulding.
+**CAUTION (Page 9-17) - to finish the installation note the following:**
+- If a door is closed suddenly before the adhesive has stuck completely, the glass could be loosened or come out. Consequently, be careful if you open or close the door before the adhesive has settled
+- If the moulding is not firmly anchored in place, fix it with tape till the adhesive has settled
+- Each adhesive has its own settling time. Check the manufacturer's instructions about the fixing time of the adhesive and take into account the stated cautions till the adhesive is fully settled
+- Do not drive the vehicle till the adhesive has fully settled
 
 ---
 
@@ -270,6 +280,11 @@ Do the cutting at right angles with some sort of fretting saw.
 1. Reverse removal procedure, noting the specifications of the complementary tasks and following remarks:
    - Assemble new sound insulating plates, if necessary in the new rear body
    - Assemble new sealant rubbers connecting sides to rear body
+2. Inspect impermeability throwing water with a hose pipe on the external side of the rear body (Page 9-20)
+
+**NOTE:** Do not use highly pressurized water, neither pressurized air nor infrared radiation for drying.
+
+3. If there are water inlets, wipe the loading box and fill the water entrance point with adhesive. If water entrance continues inspect sealant gaskets; repeat assembly if necessary
 
 ---
 
@@ -317,7 +332,7 @@ Before doing the service or replacing seat belts, note the following remarks:
 
 - Belts must be in normal position with respect to the retractor and/or buckle
 - Keep away belts from sharp objects or others damaging them
-- Pay attention no to bend neither damage any buckle parts and the belt tension
+- Pay attention no to bend neither damage any buckle parts and the belt tensioner
 - Avoid whitening or dye the belt. (Use only soft soap and tepid water for cleaning)
 - When installing the seat belt anchoring bolt, do it first by hand to avoid damaging the thread
 - Don't tray to repair the retracting mechanism or its cover. Replace faulty pieces by new ones
@@ -327,6 +342,8 @@ Before doing the service or replacing seat belts, note the following remarks:
 - Do not block the slit on panel through which the band passes
 
 ### Removal - Page 9-25
+
+**NOTE:** When replacing a safety belt, change both the fixing buckle and the belt retractor with emergency blockage, to be sure the buckle and the tongue close properly. If pieces are changed individually, they may not assemble properly.
 
 1. Remove screws fixing safety belt ensemble to body
 2. Remove safety belt ensemble
@@ -342,7 +359,7 @@ Inspect the followings components:
 
 - **Seat belt:** The strip or belt must be free
 - **Retractor:** Should block the strip when pulling it fast. Beside, the retractor should block strip when strip is inclined (approx 15°) in a longitudinal or transversal direction
-- **Anchoring bolt:** Anchoring bolts must be tightened to the specified values
+- **Anchoring bolt:** Anchoring bolts must be tightened to the specified values (Section 9 itself does not give the value)
 - **Belt hook:** Must stay blocked adequately
 
 ---
@@ -389,6 +406,10 @@ To seal open unions, use an impermeable material. Select sealant appropriate to 
 
 At times repair must be painted, in these cases follow the normal painting and finishing procedures.
 
+Anticorrosion wax is a penetrating compound applied to the metal-metal contact surfaces (door insides and main lateral frame) where other coating material cannot be used. Hence an anticorrosion wax must be of the penetrating type. (Page 9-28)
+
+When a vinyl protecting layer is applied, it must be done carefully to avoid it getting on the motor, damper ensemble and rotating pieces. After the protecting coating has been applied, any draining holes within the body should still be operational.
+
 **Sequence of Work with Anticorrosive Materials - Page 9-28:**
 1. Clean and prepare the metal surfaces
 2. Apply primer
@@ -396,6 +417,10 @@ At times repair must be painted, in these cases follow the normal painting and f
 4. Apply the adequate colour paint at all the part previously coloured
 5. Apply anticorrosion compound (penetrating wax)
 6. Apply protecting layer (rust proof material)
+
+When welding or heating has burned the original galvanic protection or the anticorrosive materials, the surfaces of internal sheets and under the bodywork must be cleaned. Scrape easily accessible surfaces; use a flexible scraper in difficult areas. Compressed air can remove most of the shavings in closed places.
+
+**WARNING:** Take all the usual workshop cautions, especially protecting goggles.
 
 ---
 
@@ -412,7 +437,13 @@ Metallic spare pieces (or ensembles) are covered with electrodeposited primer. T
 7. Apply adequate colour paint on top
 8. Paints require different drying methods. Follow manufacturer instructions indicated in the paint container
 9. When applying lacquer (fast drying paint layer), dry the painted surface and polish with a polishing compound. If melamine or acrylic is being used, no latter polishing after drying is required
-10. If a lacquer coating is used, do no apply wax on the covered surface till full complete drying (about two months)
+10. If a lacquer coating is used, do not apply wax on the covered surface till full complete drying (about two months)
+
+Before replacing pieces or external ensembles, check the paint on all the covered surfaces or hidden interiors. If rust has set in:
+
+1. Use an adequate metal brush, blocker or antirust liquid to eliminate corrosion, following the instructions for each of these materials
+2. If necessary, wash with detergent, rinse and dry
+3. Before assembling the body external pieces, apply an anticorrosion compound on all the cleaned external body surfaces, and also on the internal surfaces of the external sheets to be assembled
 
 ---
 
@@ -428,14 +459,7 @@ When it is found that the plugging treatment or the anticorrosion one on the fra
 
 ### Frame Main Dimensions - Page 9-31 to 9-32
 
-Complete technical drawings showing frame main dimensions with measurements in millimeters. Key dimensions include:
-- Front and rear crossbow center measurements
-- Body mount point locations
-- Wheel base reference points
-- Brake line routing points
-- Suspension mounting locations
-
-*See technical drawings on pages 9-31 to 9-32 for complete dimensional specifications*
+Two dimensioned drawings of the frame (in mm). They are not transcribed here; read the dimensions from the PDF (PDF pages 594-595).
 
 ---
 
@@ -447,23 +471,3 @@ Complete technical drawings showing frame main dimensions with measurements in m
 | Door panel | ADHESIVE | XK21233 |
 | Doors | SEALANT | 17550 |
 | Doors | PUTTY | 13991 |
-
----
-
-## Summary
-
-Complete body service procedures encompassing:
-- Door and window removal and installation
-- Glass replacement with proper adhesive techniques
-- Lock and latch servicing
-- Roof removal and installation
-- Windscreen replacement
-- Side and rear body service
-- Seat removal and installation
-- Seat belt servicing and inspection
-- Coating and silencer installation
-- Anticorrosion treatment procedures
-- Frame dimensional specifications
-- Required service materials and part numbers
-
-*For complete technical specifications, torque values, and detailed dimensional drawings, refer to pages 9-31 through 9-32.*
