@@ -1,450 +1,283 @@
-# Santana PS10 PDF Master Index
+# PDF Page Index
 
-## Overview
-This document maps topics to specific page ranges across all five official Santana PS10 manuals. Use this index to quickly locate information in the source PDFs.
+Maps the manuals' printed page notation to actual PDF page numbers, so a page can be opened directly. All files are in `Manuals/`.
 
----
+How the numbers were obtained: for the Service Manual and Owner's Manual the printed page label was read from the header of every PDF page in the text layer. The Training Manual is a scan; its chapter map was read from rendered page images. Parts Catalogue ranges are taken from `09-Parts-Catalogue/Figure-Index/figure-index.md`.
 
-## SERVICE MANUAL PS10 (627 pages)
-**File:** `Service Manual PS10.pdf`
-**Document Code:** 791044 - C11
+Within a section the printed page numbers run without gaps, so any page can be computed: **PDF page = printed page number + offset** (offset column below).
 
-### Section 0B: Maintenance and Lubrication (Pages OB-1 to OB-33)
-
-| Topic | Page Range | Description |
-|-------|-----------|-------------|
-| Maintenance Schedule | OB-2 to OB-3 | Intervals for normal and severe driving conditions up to 120,000 km |
-| Maintenance Under Normal Driving Conditions | OB-2 | Service schedule table with intervals in km, miles, and months |
-| Maintenance Under Severe Driving Conditions | OB-3 | Codes A through I for various driving conditions and maintenance intervals |
-| Engine Maintenance (Item 1) | OB-4 to OB-12 | |
-| - Accessory Belt (Item 1.1) | OB-4 | Inspection and replacement for generator and water pump belts |
-| - Timing Belt (Item 1.2) | OB-5 | Reference to section 6A-28 for substitution procedures |
-| - Engine Oil and Filter (Item 1.3) | OB-5 to OB-7 | Oil change, type (SAE 10W/40), amounts (7.3 liters drained, 7.0 liters with filter) |
-| - Oil Filter Change | OB-7 | Detailed procedure with torque specs (2.5 Kg-m / 25 Nm) |
-| - Injectors Gauging (Item 1.4) | OB-8 | For mechanical injection only; Bosch type sprayer specs |
-| - Engine Coolant (Item 1.5) | OB-8 to OB-10 | Control, inspection, substitution, level; coolant mixture specs |
-| - Water Radiator (Item 1.6) | OB-11 | External cleaning methods and maintenance |
-| - Intercooler (Item 1.7) | OB-11 | External cleaning procedures |
-| - Air Filter (Item 1.8) | OB-11 | Purging, cleaning and substitution of filtering element |
-| - Exhaust System (Item 1.9) | OB-12 | Inspection for defects, leaks, and loose couplings |
-| - Visual Control (Item 1.10) | OB-12 | Inspection of sleeves, pipes, braces and unions |
-| Fuel System (Item 2) | OB-13 to OB-14 | |
-| - Fuel Filter and Air Purge (Item 2.1) | OB-13 | Procedures for mechanical injection and common rail systems |
-| - Water Purging and Residues (Item 2.2) | OB-13 | Mechanical and common rail procedures |
-| - Fuel Lines and Connections (Item 2.3) | OB-13 | Visual inspection of flexible tubing and rigid pipes |
-| - Fuel Tank (Item 2.4) | OB-13 | Inspection of cap, sleeves, braces and general condition |
-| - Fuel Prefilter (Item 2.5) | OB-14 | For common rail only; clamp and mounting procedures |
-| Transmission (Item 3) | OB-15 to OB-18 | |
-| - Gear Box Oil (Item 3.1) | OB-15 | Oil levelling and replacement; oil type SAE 75W-90 API GL-4, amount 3.120 cc |
-| - Transfer Box Oil (Item 3.2) | OB-16 | Levelling and oil changing |
-| - Differential Groups Oil (Item 3.3) | OB-17 | For front and rear differential systems |
-| - Transmission Shafts (Item 3.4) | OB-18 | Visual control and operation |
-| - Clutch Liquid (Item 3.5) | OB-19 | Checking and topping up fluid levels |
-| - Clutch Pedal (Item 3.6) | OB-20 | Adjustment and operation |
-| - Visual Control and Operation (Item 3.7) | OB-21 | General inspection procedures |
-| Brakes, Suspension, Steering and Wheels (Item 4) | OB-22 to OB-29 | |
-| - Brake Discs and Brake Blocks (Item 4.1) | OB-22 | Inspection and replacement procedures |
-| - Brake Liquid (Item 4.2) | OB-22 | Level checking and refilling |
-| - Parking Brake (Item 4.3) | OB-23 | Adjustment and inspection |
-| - Mechanical Steering System (Item 4.4) | OB-24 | Inspection and maintenance |
-| - Servo-Steering Hydraulic Oil (Item 4.6) | OB-25 to OB-26 | Filter replacement and oil level checking |
-| - Servo-Steering Hydraulic Oil Filter (Item 4.7) | OB-26 | Replacement procedures |
-| - Dampers, Silent-Blocks and Springs (Item 4.8) | OB-26 | Visual inspection |
-| - Tyres (Item 4.9) | OB-27 | Inspection and maintenance |
-| - Wheels and Wheel Nuts (Item 4.10) | OB-28 | Inspection and tightening |
-| - Visual Control (Item 4.11) | OB-29 | General suspension and steering inspection |
-| Chassis, Body and Electrical System (Item 5) | OB-30 | |
-| - Locks and Hinges (Item 5.1) | OB-30 | Inspection and lubrication |
-| - Chassis and Body Silent-Blocks Supports (Item 5.2) | OB-30 | Inspection procedures |
-| - Optical and Acoustic Equipment and Wiring (Item 5.3) | OB-30 | Inspection and checking |
-| Final Inspection | OB-31 | Post-service checklist |
-| Recommended Lubricants and Fluids | OB-33 | Reference table for all service fluids |
-| Tightening Torques | OB-33 | Specifications for fasteners |
-| Required Service Material | OB-33 | Tools and supplies needed |
-
-### Section 1A: Heater and Ventilation
-**Page Range:** 1A (specific pages referenced in index)
-**Topics Covered:**
-- Heater operation and maintenance
-- Ventilation system components
-
-### Section 2: Bumpers, Front Hood and Frontal (Pages 2)
-**Topics Covered:**
-- Front bumper assembly and removal
-- Engine hood operation and adjustment
-- Frontal trim and weathersealing
-
-### Section 3: Steering, Suspension, Wheels and Tires (Pages 3 to 3F)
-
-| Topic | Page Range | Description |
-|-------|-----------|-------------|
-| General Diagnosis | 3-2 | Diagnostic procedures for steering system |
-| Front End Alignment | 3A | Wheel alignment specifications and procedures |
-| Steering Gear Box and Linkage | 3B | Inspection, adjustment, and repair |
-| Steering Wheel, Column and Lower Shaft | 3C | Component inspection and replacement |
-| Front Suspension | 3D | Spring, shock absorber, and linkage service |
-| Rear Suspension | 3E | Rear axle suspension maintenance |
-| Wheels and Tires | 3F | Tire service, rotation, and replacement |
-
-### Section 4: Front and Rear Propeller Shafts (Pages 4 to 4C)
-
-| Topic | Page Range | Description |
-|-------|-----------|-------------|
-| Front Drive Shaft | 4A | Drive shaft service and replacement |
-| Rear Drive Shaft | 4B | Service procedures for rear propeller shaft |
-| Front and Rear Propeller Shafts | 4C | Joint and bearing maintenance |
-
-### Section 5: Brakes (Page 5)
-**Topics Covered:**
-- Brake system diagnosis
-- Brake fluid and bleeding procedures
-- Brake pad and rotor service
-
-### Section 6: Engine (Pages 6 to 6L)
-
-| Topic | Page Range | Description |
-|-------|-----------|-------------|
-| Engine General Information | 6-2 | Specifications and general overview |
-| Engine Repair | 6A | Detailed repair procedures for all engine components |
-| Cooling System | 6B | Radiator, water pump, thermostat service |
-| Fuel System and Emissions Control | 6C | Fuel injection, emission control devices |
-| Exhaust System | 6K | Muffler, exhaust pipe, and catalyst maintenance |
-| Lubrication System | 6L | Oil pump, oil filter, and lubrication procedures |
-
-### Section 7: Transmission (Pages 7 to 7E)
-
-| Topic | Page Range | Description |
-|-------|-----------|-------------|
-| Manual Transmission | 7A | ZF LT-85 gearbox service (PS10 specific) |
-| Clutch | 7C | Clutch disc, pressure plate, and linkage service |
-| Transfer | 7D | 4WD transfer case maintenance and repair |
-| Front and Rear Differential System | 7E | Differential lock and axle service |
-
-### Section 8: Body Electrical System (Page 8)
-**Topics Covered:**
-- Wiring diagrams and electrical schematics
-- Component location and testing procedures
-
-### Section 9: Body Service (Page 9)
-**Topics Covered:**
-- Door and window service
-- Panel repair and replacement
-- Rust protection
-
-### Section 10: Technical Data (Page 10)
-**Topics Covered:**
-- Specifications table
-- Torque values for fasteners
-- Fluid capacities and types
+Note on applicability: the vehicle has the ZF gearbox. Service Manual Section 7A and the Owner's Manual describe the earlier LT-85 gearbox; neither contains ZF service data.
 
 ---
 
-## SANTANA TRAINING MANUAL (274 pages)
-**File:** `Santana Training Manual.pdf`
-**Type:** Technical dealer training seminar materials
+## Service Manual (`Service Manual PS10.pdf`, 627 PDF pages)
 
-### MAINTENANCE AND LUBRICATION (Pages 1-4)
+Front matter: PDF 3 = warning/caution/note definitions, PDF 4 = foreword and section index. PDF 626 = imprint (printed October 2002).
 
-| Topic | Page Range | Description |
-|-------|-----------|-------------|
-| Maintenance And Lubrication | 1 | Overview and contents |
-| Maintenance Under Normal Driving Conditions | 2 | Service intervals and procedure table |
-| Maintenance Under Severe Driving Conditions | 3-4 | Severe driving codes and special maintenance intervals |
+### Section map
 
-### ENGINE REPAIR (Pages 2-16)
+| Section | Title | Printed pages | PDF pages | Offset |
+|---|---|---|---|---|
+| 0B | Maintenance and Lubrication | 0B-1 to 0B-33 | 6-38 | +5 |
+| 1A | Heater and Ventilation | 1A-1 to 1A-11 | 39-49 | +38 |
+| 2 | Bumpers, Front Hood and Frontal | 2-1 to 2-8 | 51-58 | +50 |
+| 3 | Steering, Suspension, Wheels and Tires (section index) | 3-1 | 59 | - |
+| 3-2 | General Diagnosis | 3-2-1 to 3-2-9 | 60-68 | +59 |
+| 3A | Front End Alignment | 3A-1 to 3A-5 | 70-74 | +69 |
+| 3B | Steering Gear Box and Linkage | 3B-1 to 3B-15 | 75-89 | +74 |
+| 3C | Steering Wheel, Column and Lower Shaft | 3C-1 to 3C-12 | 91-102 | +90 |
+| 3D | Front Suspension | 3D-1 to 3D-8 | 103-110 | +102 |
+| 3E | Rear Suspension | 3E-1 to 3E-6 | 111-116 | +110 |
+| 3F | Wheels and Tires | 3F-1 to 3F-7 | 117-123 | +116 |
+| 4 | Front and Rear Propeller Shaft (section index) | 4-1 | 125 | - |
+| 4A | Front Drive Shaft (front axle) | 4A-1 to 4A-23 | 126-148 | +125 |
+| 4B | Rear Drive Shaft (rear axle) | 4B-1 to 4B-13 | 150-162 | +149 |
+| 4C | Front and Rear Propeller Shafts | 4C-1 to 4C-8 | 164-171 | +163 |
+| 5 | Brakes | 5-1 to 5-36 | 172-207 | +171 |
+| 6 | Engine (section index) | 6-1 | 208 | - |
+| 6-2 | General Information About the Engine | 6-2-1, 6-2-2 | 210-211 | +209 |
+| 6A | Engine Repair | 6A-1 to 6A-160 | 212-371 | +211 |
+| 6B | Cooling System | 6B-1 to 6B-11 | 372-382 | +371 |
+| 6C | Engine Fuel and Emission Control System | 6C-1 to 6C-56 | 383-438 | +382 |
+| 6K | Exhaust System | 6K-1 to 6K-4 | 439-442 | +438 |
+| 6L | Lubrication System | 6L-1 to 6L-4 | 443-446 | +442 |
+| 7 | Transmission (section index) | 7-1 | 447 | - |
+| 7A | Manual Transmission (LT-85) | 7A-1 to 7A-40 | 449-488 | +448 |
+| 7C | Clutch | 7C-1 to 7C-15 | 490-504 | +489 |
+| 7D | Transfer Box | 7D-1 to 7D-36 | 506-541 | +505 |
+| 7E | Differentials | 7E-1 to 7E-18 | 542-559 | +541 |
+| 8 | Body Electrical System | 8-1 to 8-4 | 560-563 | +559 |
+| 9 | Body Service | 9-1 to 9-33 | 564-596 | +563 |
+| 10 | Technical Data | 10-1 to 10-4 | 597-600 | +596 |
+| - | Electrical Diagrams (title page) | - | 601 | - |
+| - | Electrical Diagrams | Diagrams-2 to -25 | 602-625 | +600 |
 
-| Topic | Page Range | Description |
-|-------|-----------|-------------|
-| Engine Repair Content | 1 | Chapter overview |
-| Belt Substitution | 2 | Water pump and generator belt tensions |
-| Driving Belt Air Conditioning | 2 | A/C compressor belt tension specifications |
-| Timing Belt Substitution | 3-5 | Removal and installation with detailed alignment procedures |
-| Valves Play | 6 | Checking and adjusting valve clearances |
-| Valve Adjustment Plates | 7 | Thickness calculations for valve play adjustment |
-| Cylinder Head Repair | 8-16 | Support diameters, camshaft measurements, run-out and cam wear specs |
+There are no sections 1B, 6D to 6J, 7B. The electrical diagrams are headed "ELECTRICAL DIAGRAMS-n"; they are not numbered 10-x.
 
-### COOLING SYSTEM (Page 3)
-**Topics Covered:**
-- Cooling system operation and maintenance
+### Most-used topics
 
-### LUBRICATION SYSTEM (Page 4)
-**Topics Covered:**
-- Engine oil specifications
-- Oil circulation system maintenance
+| Topic | Printed page | PDF page |
+|---|---|---|
+| Maintenance schedule, normal conditions | 0B-2 | 7 |
+| Maintenance schedule, severe conditions | 0B-3 | 8 |
+| Accessory belt | 0B-4 | 9 |
+| Engine oil and filter change | 0B-5 to 0B-7 | 10-12 |
+| Engine coolant (check, drain, fill, purge) | 0B-8 to 0B-10 | 13-15 |
+| Radiator, intercooler, air filter | 0B-11 | 16 |
+| Fuel filter, air purging, water draining | 0B-13 | 18 |
+| Fuel prefilter (common rail) | 0B-14 | 19 |
+| Gearbox oil (LT-85) | 0B-15 | 20 |
+| Transfer box oil | 0B-16 | 21 |
+| Differential oil | 0B-17 | 22 |
+| Clutch fluid, clutch pedal | 0B-19, 0B-20 | 24, 25 |
+| Brake discs and pads, brake fluid | 0B-22 | 27 |
+| Parking brake (transmission brake) | 0B-23 | 28 |
+| Power steering oil filter and oil | 0B-25, 0B-26 | 30, 31 |
+| Tyres; wheels and wheel nuts | 0B-27, 0B-28 | 32, 33 |
+| Final inspection | 0B-31, 0B-32 | 36, 37 |
+| Recommended fluids, torques, service material | 0B-33 | 38 |
+| Heater diagnosis | 1A-5 | 43 |
+| General diagnosis table (steering, suspension) | 3-2-2 | 61 |
+| Tyre wear diagnosis | 3-2-5 | 64 |
+| Toe setting; camber, caster, turning radius | 3A-4, 3A-5 | 73, 74 |
+| Drag rod, tie rods | 3B-4 to 3B-6 | 78-80 |
+| Power steering filter, level, bleeding, pressure test | 3B-11 to 3B-13 | 85-87 |
+| Steering torques and data | 3B-15 | 89 |
+| Front springs and shock absorbers; torques | 3D-3, 3D-8 | 105, 110 |
+| Rear springs and shock absorbers; torques | 3E-3, 3E-6 | 113, 116 |
+| Wheel removal and installation; wheel torques | 3F-4, 3F-7 | 120, 123 |
+| Front axle: swivel pin and wheel hub | 4A-12 to 4A-21 | 137-146 |
+| Front axle torques, data, tools | 4A-22, 4A-23 | 147, 148 |
+| Rear axle shaft, rear wheel hub | 4B-5, 4B-8 | 154, 157 |
+| Rear axle torques, data, tools | 4B-12, 4B-13 | 161, 162 |
+| Propeller shafts; torques | 4C-3, 4C-7, 4C-8 | 166, 170, 171 |
+| Brake diagnosis table | 5-10 | 181 |
+| Brake pedal height, stop light switch | 5-12, 5-13 | 183, 184 |
+| Parking brake inspection and adjustment | 5-15 | 186 |
+| Brake fluid change and bleeding | 5-17 to 5-19 | 188-190 |
+| Brake pad replacement | 5-24 | 195 |
+| Caliper replacement and repair | 5-25 to 5-28 | 196-199 |
+| Brake disc replacement | 5-29 | 200 |
+| Master cylinder, booster, LSPV | 5-31 to 5-33 | 202-204 |
+| Brake torques and data | 5-35, 5-36 | 206, 207 |
+| Engine identification | 6-2-2 | 211 |
+| Engine diagnostics | 6A-3 | 214 |
+| Engine general characteristics | 6A-13 to 6A-15 | 224-226 |
+| Engine installation data and tolerances | 6A-17 | 228 |
+| Belt replacement (water pump/alternator, A/C) | 6A-26, 6A-27 | 237, 238 |
+| Timing belt replacement | 6A-28, 6A-29 | 239, 240 |
+| Water pump replacement | 6A-30 | 241 |
+| High pressure pump removal (common rail) | 6A-36 | 247 |
+| Flywheel (common rail) | 6A-42 | 253 |
+| Valve play: checking, adjusting | 6A-49, 6A-50 | 260, 261 |
+| Cylinder head removal / head gasket | 6A-53 | 264 |
+| Starter motor; turbocharger removal | 6A-61, 6A-62 | 272, 273 |
+| Engine removal and installation | 6A-77 | 288 |
+| Engine bench repair | 6A-84 to 6A-147 | 295-358 |
+| Engine tightening torques | 6A-148 to 6A-152 | 359-363 |
+| Engine service materials; special tools | 6A-153; 6A-154 to 6A-159 | 364; 365-370 |
+| Cooling system description and circuit | 6B-2, 6B-3 | 373, 374 |
+| Electromagnetic fan pulley, water pump, thermostat | 6B-4, 6B-6, 6B-7 | 375, 377, 378 |
+| Radiator removal | 6B-8 | 379 |
+| Fuel system overview (common rail) | 6C-4 | 386 |
+| Emission values | 6C-6 | 388 |
+| Fuel filter: bleeding, water draining, replacement | 6C-8, 6C-9 | 390, 391 |
+| Fuel tank, level gauge | 6C-10 to 6C-12 | 392-394 |
+| Thermostarter | 6C-13, 6C-14 | 395, 396 |
+| Common rail system MS 6.3: generalities, functions | 6C-19 to 6C-26 | 401-408 |
+| Prefilter, feed pump, main filter, HP pump, regulator, rail | 6C-27 to 6C-33 | 409-415 |
+| Electro-injectors | 6C-34 | 416 |
+| ECU connector "A" pin list and connection diagram | 6C-37, 6C-38 | 419, 420 |
+| ECU connector "B" pin list and connection diagram | 6C-39, 6C-40 | 421, 422 |
+| Sensors | 6C-41 to 6C-44 | 423-426 |
+| Blink code procedure; code table | 6C-45; 6C-46 | 427; 428 |
+| Air filter; intercooler | 6C-48; 6C-50 | 430; 432 |
+| Turbocharger checks; wastegate test; replacement | 6C-51; 6C-52; 6C-53 | 433; 434; 435 |
+| Fuel/air torques, data, tools | 6C-56 | 438 |
+| Exhaust system | 6K-2 to 6K-4 | 440-442 |
+| Lubrication circuit; oil pump, filter, heat exchanger | 6L-2; 6L-4 | 444; 446 |
+| LT-85 gearbox description | 7A-2 | 450 |
+| LT-85 diagnosis; gear lever; removal with transfer box | 7A-5; 7A-6; 7A-8 | 453; 454; 456 |
+| LT-85 torques; data; tools | 7A-38; 7A-39; 7A-40 | 486; 487; 488 |
+| Clutch diagnosis | 7C-3 | 492 |
+| Clutch pedal height; bleeding | 7C-4; 7C-5 | 493; 494 |
+| Clutch master and slave cylinder replacement | 7C-6; 7C-7 | 495; 496 |
+| Clutch plate inspection; torques and data | 7C-10; 7C-15 | 499; 504 |
+| Transfer box description; diagnosis | 7D-2; 7D-5 | 507; 510 |
+| Transfer box: 4WD switch; parking brake assembly | 7D-8; 7D-9 | 513; 514 |
+| Speedometer gear box; speedometer cable | 7D-12; 7D-16 | 517; 521 |
+| Transfer box overhaul | 7D-17 to 7D-34 | 522-539 |
+| Transfer box torques; data, materials, tools | 7D-35; 7D-36 | 540; 541 |
+| Differentials description; diagnosis | 7E-2; 7E-5 | 543; 546 |
+| Front differential repair; rear differential repair | 7E-6; 7E-15 | 547; 556 |
+| Differential torques and data; tools | 7E-17; 7E-18 | 558; 559 |
+| Wiring harness layout drawings | 8-2 to 8-4 | 561-563 |
+| Doors, glass, locks | 9-2 to 9-10 | 565-573 |
+| Windscreen | 9-12 to 9-17 | 575-580 |
+| Seats; seat belts | 9-21; 9-24 | 584; 587 |
+| Anticorrosion treatment; frame | 9-27; 9-30 | 590; 593 |
+| Technical data: engine; gearbox and transfer; dimensions and weights | 10-2; 10-3; 10-4 | 598; 599; 600 |
+| Wiring diagrams, common rail (power supply, ECU A/B, heater, glow, filter sensors, stop switch, fuel pump, diagnosis, A/C) | Diagrams-2 to -11 | 602-611 |
+| Wiring diagrams headed "only mechanical injection" | Diagrams-12 to -16 | 612-616 |
+| Wiring diagrams, general (lighting, horn, wipers, charging ...) | Diagrams-17 to -25 | 617-625 |
 
-### ENGINE FUEL AND EMISSION CONTROL SYSTEM (Page 5)
-
-| Topic | Page Range | Description |
-|-------|-----------|-------------|
-| Fuel and Emission Control | 5 | EDC system overview |
-
-### MANUAL TRANSMISSION (Page 6)
-**Topics Covered:**
-- ZF LT-85 transmission operation
-- Shift mechanism maintenance
-
-### TRANSFER (Page 7)
-**Topics Covered:**
-- Part-time 4WD transfer case operation
-- Range and mode selection
-
-### FRONT AND REAR DIFFERENTIAL SYSTEM (Page 8)
-**Topics Covered:**
-- Differential lock operation
-- Axle service procedures
-
-### WIRING DIAGRAM (Page 9)
-**Topics Covered:**
-- Complete electrical schematic for PS10
-- Circuit paths and connector locations
-
----
-
-## OWNER'S MANUAL (245 pages)
-**File:** `004   Owner's manual 791160-2L (English-French).pdf`
-**Document Code:** 791160-2L
-
-### FOREWORD (Page 0-1)
-**Contents:**
-- Important safety and modification warnings
-- Warranty information
-
-### BEFORE DRIVING (Pages 1-1.10)
-
-| Topic | Page Range | Description |
-|-------|-----------|-------------|
-| Key and Locks | 1.1 | Key identification and lock operation |
-| Seats | 1.3 | Front and rear seat adjustment |
-| Seat Belts | 1.5 to 1.7 | Safety belt fastening, adjustment, and emergency retractor |
-| Mirrors | 1.8 | Interior and exterior mirror adjustment |
-| Windows | 1.8 | Door window operation |
-| Engine Bonnet | 1.9 | Bonnet opening and support procedures |
-| Towing Hooks | 1.10 | Location and use of front and rear towing points |
-
-### CONTROL AND INSTRUMENT PANEL (Pages 2-2.3)
-
-| Topic | Page Range | Description |
-|-------|-----------|-------------|
-| Instrument Panel | 2.1 | Dashboard layout and component identification |
-| Instrument Panel in Detail | 2.2 | Detailed gauge descriptions (speedometer, tachometer, fuel gauge, temperature gauge, warning lights) |
-| Speedometer | 2.3 | Odometer and trip meter operation |
-| Tachometer | 2.3 | Engine RPM reading and red zone warning |
-| Fuel Gauge | 2.3 | Fuel level indication and reserve light |
-| Control Levers | 2.9 | Steering indicator, beam graduation, parking light, wiper operation |
-| Switches (Switch Panel) | 2.11 | Lighting, wiper, and accessory controls |
-
-### INTERIOR EQUIPMENT (Page 3)
-**Topics Covered:**
-- Interior trim and upholstery
-- Storage compartments
-
-### DRIVING AND MAINTENANCE (Page 4)
-**Topics Covered:**
-- Pre-drive checks
-- Basic driving guidance
-- Emergency procedures
-
-### MAINTENANCE BY THE OWNER (Page 5)
-**Topics Covered:**
-- Owner-level maintenance tasks
-- Fluid checking and topping procedures
-
-### BREAK DOWNS AND EMERGENCY REPAIRS (Page 6)
-**Topics Covered:**
-- Roadside assistance procedures
-- Emergency repair guidance
-
-### VEHICLE CLEANLINESS AND CARE (Page 7)
-**Topics Covered:**
-- Exterior washing and protection
-- Interior cleaning
-
-### DRIVING ADVICE (Page 8)
-**Topics Covered:**
-- Operating tips for optimal performance
-- Fuel economy guidance
-
-### TOWING RULES (Page 9)
-**Topics Covered:**
-- Towing capacity and procedures
-- Trailer coupling information
-
-### GENERAL INFORMATION (Page 10)
-**Topics Covered:**
-- Vehicle identification numbers
-- Maintenance records
-
-### SPECIFICATIONS (Page 11)
-**Topics Covered:**
-- Engine specifications
-- Dimensions and capacities
-- Electrical system data
-
-### GENERAL INDEX (Page 12)
-**Topics Covered:**
-- Alphabetical reference to all topics in owner's manual
-
----
-
-## PARTS CATALOGUE - ZF EQUIPPED (approximately 300 pages)
-**File:** `002  ZF equipped Parts catalogue (updated parts info).pdf`
-**Type:** Parts illustration index with part numbers (1st REM - Updated Edition)
-
-### CATALOGUE STRUCTURE
-
-**Pages 1-10: Introductory Material**
-- Cover page with model designation: PS-10 (TYPE 1 / TYPE 2) 1ST REM
-- General information and catalogue instructions
-- Parts catalogue numbering system: 791241
-
-**Pages 3-43: UPDATED PARTS (1st REM)**
-
-| Section | Page Range | Description |
-|----------|-----------|-------------|
-| Information Illustration Index | 1 | Figure reference key for all diagrams |
-| Engine | 2 | Engine assembly components and specifications |
-| Electrical | 4 | Electrical system components, wiring harness, rear lamps |
-| Suspension Brake | 5 | Suspension linkages, brake system components |
-| Body | 6 | Chassis frame, fenders, doors, body panels, interior trim |
-| Parts Number Index | 7 | Alphabetical listing of all part numbers with cross-references |
-
-**Key Updated Figures (1st REM)**
-- FIG. 40: Label (engine designation: 2.8 TD diesel, turbo) | Page 13
-- FIG. 00A: Rear Lamps | Page 18
-- FIG. 01: Wiring Harness (main harness, floor harness, room lamps) | Page 19
-- FIG. 06: Chassis Frame | Page 26
-- FIG. 08A: Rear Body (multiple body configurations) | Page 28-29
-- FIG. 09A: Anti-Squeak | Page (body-related)
-- FIG. 10A: Floor Carpet | Page (interior)
-- FIG. 11A: Front Seat | Page (interior seating)
-- FIG. 10B/10C: Ventilation Heater (floor-mounted and roof-mounted variants) | Pages (body)
-
-**Pages 44+: ORIGINAL CATALOGUE (1st VERSION)**
-- Complete parts listing for original PS10 models
-- Use these pages if updated figure not found in pages 3-43
-
-**Parts Listing Notes**
-- Each figure includes REF NO., PART NO., DESCRIPTION, QTY, and REMARKS
-- Multiple variant configurations shown (e.g., body types, heating options)
-- ZF transmission-specific components highlighted throughout
+Per-diagram list: `08-Electrical/Wiring-Diagrams/wiring-diagrams-index.md`.
 
 ---
 
-## REAR BRAKES SPECIFICATION SHEET (1 page)
-**File:** `Rear Brakes 5-29.pdf`
+## Owner's Manual (`004   Owner's manual 791160-2L (English-French).pdf`, 241 PDF pages)
 
-| Topic | Content | Details |
-|-------|---------|---------|
-| Rear Disc Brake Replacement | Complete procedure | Page 5-29 |
-| Brake Disc Specifications | Thickness and diameter | Technical specifications provided |
-| Brake Pad Material | Friction material requirements | Assembly instructions |
+English part = PDF 1-120. The French part repeats it at **English PDF page + 120** (PDF 121-241).
 
----
+| Section | Title | Printed pages | PDF pages (English) | Offset |
+|---|---|---|---|---|
+| - | Contents | - | 1 | - |
+| 0 | Foreword | 0-1 | 3 | - |
+| 1 | Before Driving | 1-1 to 1-10 | 6-15 | +5 |
+| 2 | Control and Instrument Panel | 2-1 to 2-12 | 18-29 | +17 |
+| 3 | Interior Equipment | 3-1 to 3-6 | 32-37 | +31 |
+| 4 | Driving and Functioning | 4-1 to 4-8 | 40-47 | +39 |
+| 5 | Maintenance by the Owner | 5-1 to 5-31 | 50-80 | +49 |
+| 6 | Break Downs and Emergency Repairs | 6-1 to 6-4 | 82-85 | +81 |
+| 7 | Vehicle Cleaning and Care | 7-1 to 7-3 | 88-90 | +87 |
+| 8 | Off Road | 8-1 to 8-4 | 92-95 | +91 |
+| 9 | Towing and Dragging Rules | 9-1 to 9-10 | 98-107 | +97 |
+| 10 | General Information (chassis and engine number) | 10-1 | 110 | +109 |
+| 11 | Specifications | 11-1 to 11-4 | 112-115 | +111 |
+| 12 | General Index | - | 117-120 | - |
 
-## CROSS-MANUAL REFERENCE GUIDE
+Each section is preceded by a title page (PDF 5, 17, 31, 39, 49, 81, 87, 91, 97, 109, 111).
 
-### Topics Spanning Multiple Manuals
-
-| Topic | Service Manual | Training Manual | Owner's Manual | Parts Cat. |
-|-------|---|---|---|---|
-| Engine Oil Specifications | OB-6 | Page 4 | Page 5, 11 | Page 2 |
-| Maintenance Schedules | OB-2 to OB-3 | Pages 2-4 | Page 5 | N/A |
-| Cooling System | 6B | Page 3 | Page 4 | Page 2 |
-| Fuel System | 6C, OB-13 to OB-14 | Page 5 | Page 4, 11 | Page 2 |
-| Transmission Service | 7A, OB-15 to OB-18 | Page 6 | Page 4, 5 | Page 6 |
-| Transfer Box | 7D, OB-16 | Page 7 | Page 4, 5 | Page 6 |
-| Differential Service | 7E, OB-17 | Page 8 | Page 4, 5 | Page 6 |
-| Brake Service | Section 5, OB-22-29 | Page (brake section) | Page 4 | Page 5 |
-| Electrical System | Section 8 | Page 9 | Page 2-3 | Page 4 |
-| Body and Interior | Section 9 | N/A | Page 1-3, 7 | Page 6 |
-| Wiring Diagrams | Section 8 | Page 9 | N/A | Page 4 |
-| Torque Specifications | Section 10, OB-33 | Various sections | Page 11 | N/A |
-
----
-
-## QUICK LOOKUP BY TASK
-
-### Maintenance
-- **Oil Change:** Service Manual OB-5 to OB-7; Training Manual Page 2; Owner's Manual Page 5
-- **Coolant Flush:** Service Manual OB-8 to OB-10; Training Manual Page 3
-- **Air Filter:** Service Manual OB-11; Training Manual Page 2
-- **Fuel Filter:** Service Manual OB-13; Training Manual Page 5
-- **Brake Fluid:** Service Manual OB-22; Training Manual (brake section)
-- **Transmission Oil:** Service Manual OB-15; Training Manual Page 6
-- **Transfer Oil:** Service Manual OB-16; Training Manual Page 7
-
-### Engine Work
-- **Timing Belt:** Service Manual OB-5, 6A-28; Training Manual Pages 3-5
-- **Belts & Pulleys:** Service Manual OB-4; Training Manual Page 2
-- **Valve Adjustment:** Training Manual Pages 6-7
-- **Cylinder Head:** Training Manual Pages 8-16
-- **Fuel Injection (Common Rail):** Service Manual 6C, OB-13-14; Training Manual Page 5
-
-### Transmission & Drivetrain
-- **Manual Gearbox (ZF LT-85):** Service Manual 7A, OB-15-18; Training Manual Page 6; Parts Cat. Page 6
-- **Clutch Service:** Service Manual 7C, OB-19-20; Training Manual Page 6
-- **4WD Transfer:** Service Manual 7D, OB-16; Training Manual Page 7
-- **Differentials:** Service Manual 7E, OB-17; Training Manual Page 8
-- **Drive Shafts:** Service Manual 4A-4C
-
-### Suspension & Steering
-- **Front End Alignment:** Service Manual 3A
-- **Suspension Bushings:** Service Manual 3D-3E; OB-26
-- **Steering Gear:** Service Manual 3B
-- **Wheels & Tires:** Service Manual 3F; OB-27-28
-
-### Electrical & Wiring
-- **Wiring Diagrams:** Service Manual Section 8; Training Manual Page 9; Parts Cat. Page 4
-- **Instrument Panel:** Owner's Manual Pages 2.1-2.11
-- **Lighting:** Service Manual Section 8; Parts Cat. Page 4 (FIG. 00A, FIG. 59)
-- **Battery:** Service Manual Section 8; Owner's Manual Page 11
-
-### Body & Interior
-- **Door Locks & Windows:** Owner's Manual Pages 1.1-1.8
-- **Seats & Belts:** Owner's Manual Pages 1.3-1.7
-- **Body Panels:** Service Manual Section 9; Parts Cat. Page 6 (FIG. 08A)
-- **Interior Trim:** Parts Cat. Pages 6, 9 (FIG. 10A, 11A)
-
-### Diagnostics & Troubleshooting
-- **General Diagnosis:** Service Manual 3-2
-- **Steering Issues:** Service Manual Section 3
-- **Brake Problems:** Service Manual Section 5, OB-22-29
-- **Engine Diagnosis:** Service Manual Section 6
+| Topic | Printed page | PDF page |
+|---|---|---|
+| Dashboard layout | 2-1 | 18 |
+| Warning lights and indicators | 2-4 to 2-9 | 21-26 |
+| Engine starting | 4-2, 4-3 | 41, 42 |
+| Gear lever; transfer lever; free wheel hubs | 4-6; 4-7; 4-8 | 45; 46; 47 |
+| Maintenance schedule, normal conditions | 5-3 to 5-5 | 52-54 |
+| Maintenance schedule, severe conditions | 5-6 to 5-8 | 55-57 |
+| Engine oil and filter | 5-12 to 5-14 | 61-63 |
+| Coolant | 5-14, 5-15 | 63, 64 |
+| Tyres, rotation, wheel change | 5-21 to 5-23 | 70-72 |
+| Battery | 5-24 | 73 |
+| Fuses and relay boxes | 5-25 to 5-27 | 74-76 |
+| Bulb replacement | 5-28 to 5-31 | 77-80 |
+| Jack; jump starting | 6-1; 6-2 | 82; 83 |
+| Trailer towing | 9-1 to 9-5 | 98-102 |
+| Towing the vehicle itself | 9-6 to 9-10 | 103-107 |
+| Dimensions; weights; transmission; bulbs and engine | 11-1; 11-2; 11-3; 11-4 | 112; 113; 114; 115 |
 
 ---
 
-## Notes for Users
+## Training Manual (`Santana Training Manual.pdf`, 274 PDF pages, scanned, no text layer)
 
-1. **Service Manual Sections:** Pages are labeled with section codes (e.g., OB for Maintenance and Lubrication). Use the index on the inside front cover to locate sections.
+"Technical Training Seminar PS10 EIII". Each chapter has its own page numbering starting at 1 on its contents page; the cover page before it is unnumbered. PDF 1 = cover, PDF 2 = overall contents. Annex pages are reproduced Service Manual pages and carry no chapter page number.
 
-2. **Training Manual:** Designed for dealer technician training. Contains more detailed repair procedures than the Service Manual and includes torque specifications and adjustment procedures.
+| Chapter | Cover | Contents | Body (PDF) | Offset (chapter page to PDF) | Annex (PDF) |
+|---|---|---|---|---|---|
+| 1 Maintenance and Lubrication | 3 | 4 | 5-7 | +3 | - |
+| 2 Engine Repair | 8 | 9 | 10-42 | +8 | 43-57 |
+| 3 Cooling System | 58 | 59 | 60-62 | +58 | - |
+| 4 Lubrication System | 63 | 64 | 65-68 | +63 | - |
+| 5 Engine Fuel and Emission Control System | 69 | 70 | 71-162 | +68 | - |
+| 6 Manual Transmission (LT-85) | 163 | 164 | 165-199 | +162 | 200-203 |
+| 7 Transfer | 204 | 205 | 206-230 | +203 | 231-233 |
+| 8 Front and Rear Differential System | 234 | 235 | 236-251 | +233 | 252-254 |
+| 9 Wiring Diagram | 255 | - | 256-274 | - | - |
 
-3. **Owner's Manual:** For driver-level information. Pages are numbered individually within sections (e.g., 1.1, 2.2). Use the table of contents on page 1 for navigation.
+Chapter numbers are those of the manual's own contents page (PDF 2). Some Knowledge Base files call cooling "chapter 4" and lubrication "chapter 5", following the section numbers printed inside those chapters; the PDF pages they cite are correct.
 
-4. **Parts Catalogue:**
-   - First check pages 3-43 (Updated 1st REM) for current parts
-   - If not found, refer to pages 44+ (Original 1st Version)
-   - All figures are cross-referenced in the Information Illustration Index
-
-5. **Cross-References:** Most sections in the Service Manual reference detailed procedures in other sections. Follow these references for complete procedures.
-
-6. **ZF Transmission Note:** This PS10 is equipped with the ZF LT-85 manual transmission. Transmission-specific information is found in:
-   - Service Manual Section 7A
-   - Training Manual Page 6
-   - Parts Catalogue Section pages 6 and 273 (ZF-specific figures)
-
-7. **Engine Specifications:** This PS10 features the Iveco 8140.43P engine (Euro III with EDC). Specifications are found in:
-   - Service Manual Section 6-2
-   - Training Manual Pages 1-16
-   - Owner's Manual Page 11
-   - Parts Catalogue Page 2, FIG. 40 (engine label)
-
-8. **Electrical System Variants:** The PS10 may be equipped with electronic injection (EDC) or mechanical injection. Fuel system procedures vary:
-   - Mechanical injection: Service Manual OB-13 (Mechanical section)
-   - Common rail: Service Manual OB-14 (Common Rail section)
+| Topic | Chapter page | PDF page |
+|---|---|---|
+| Maintenance schedules (normal, severe), severe codes | 1: p.2-4 | 5-7 |
+| Belt and timing belt replacement | 2: p.2-5 | 10-13 |
+| Valve play | 2: p.6-7 | 14-15 |
+| Cylinder head | 2: p.8-14 | 16-22 |
+| Cylinder block | 2: p.15-20 | 23-28 |
+| Crankshaft | 2: p.21-27 | 29-35 |
+| Pistons, rings, connecting rods | 2: p.28-34 | 36-42 |
+| Engine annex: technical data | - | 44 |
+| Engine annex: tightening torques | - | 45-49 |
+| Engine annex: service materials; special tools | - | 50; 51-57 |
+| Cooling description, running, circuit diagram | 3: p.2-4 | 60-62 |
+| Lubrication circuit, oil vapour recycling | 4: p.2-5 | 65-68 |
+| Fuel: generalities | 5: p.3 | 71 |
+| Fuel: fuel system (feed pump, filter, HP pump, regulator, rail, injectors, thermostarter) | 5: p.6-41 | 74-109 |
+| Fuel: air intake system | 5: p.42 | 110 |
+| Fuel: electric/electronic components (ECU, pin lists, sensors) | 5: p.50 | 118 |
+| Fuel: blink code | 5: p.82 | 150 |
+| Fuel: system function | 5: p.86 | 154 |
+| Fuel: power supply diagram | 5: p.94 | 162 |
+| LT-85 gearbox: description; diagnosis; removal; inspection; assembly | 6: p.3; 7; 8; 18; 21 | 165; 169; 170; 180; 183 |
+| LT-85 annex: torques; data and products; tools | - | 201; 202; 203 |
+| Transfer: description; diagnosis; removal; inspection; assembly | 7: p.3; 7; 8; 15; 16 | 206; 210; 211; 218; 219 |
+| Transfer annex: torques; data, materials, tools | - | 232; 233 |
+| Differentials: description; diagnosis; front repair; rear repair | 8: p.3; 5; 6; 17 | 236; 238; 239; 250 |
+| Differential annex: torques, data, materials; tools | - | 253; 254 |
+| Wiring diagrams, common rail (same drawings as Service Manual Diagrams-2 to -11) | - | 256-265 |
+| Wiring diagrams, general (same as Service Manual Diagrams-17 to -25) | - | 266-274 |
 
 ---
 
-**Last Updated:** March 2026
-**Document Purpose:** Quick reference for locating topics across all PS10 source manuals
-**Accuracy:** Verified against PDF table of contents and manual indices
+## Parts Catalogue (`002  ZF equipped Parts catalogue (updated parts info).pdf`, 283 PDF pages)
+
+For any figure, use `09-Parts-Catalogue/Figure-Index/figure-index.md`; it lists every figure with its PDF page. The printed page numbers of the catalogue are not used in the Knowledge Base. Top-level structure:
+
+| PDF pages | Content |
+|---|---|
+| 2 | Contents page (French) |
+| 3-34 | 1st REM supplement, No. 791124I (updated figures; check here first). Parts lists p.12-29 |
+| 35-231 | Basic catalogue, No. 790960-02I. General information p.39-41, parts lists p.58-217, part number index p.219-228 |
+| 232-269 | Pick-up supplement, No. 791134I (not applicable to the station wagon) |
+| 270-278 | Spanish transfer box plates for vehicles with the ZF gearbox |
+| 279-282 | Service bulletin PS-009/04-I2 (frame and front engine brackets) |
+
+Basic catalogue sections: Engine Fig. 1-40 = p.58-106; Transmission Fig. 41-52 = p.109-136; Electrical Fig. 53-63 = p.138-150; Suspension/Brake Fig. 64-79A = p.152-172; Body Fig. 80-118 = p.174-217.
+
+ZF-specific figures: 41A clutch p.110, 43A gearbox housing p.116, 45B gear lever p.122, 79A handbrake p.172.
+
+---
+
+## Rear Brakes (`Rear Brakes 5-29.pdf`, 1 page, scanned)
+
+Service Manual page 5-29 (= Service Manual PDF 200) with a previous owner's typed notes over the lower half. See `05-Brakes/rear-brake-disc-replacement.md`.

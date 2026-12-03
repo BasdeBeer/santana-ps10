@@ -146,7 +146,7 @@ Wheel nut misprint: pages 3F-4, 4A-4 and 4A-9 print "11÷17 Kg-m (110÷117 Nm)".
 | Cylinder head bolts, step 1 | 60 ± 5 | 6 ± 0.5 | 6A-148 |
 | Cylinder head bolts, step 2 (repeat) | 60 ± 5 | 6 ± 0.5 | 6A-148 |
 | Cylinder head bolts, step 3 | 180° ± 10° | - | 6A-148 |
-| Cylinder head bolt minimum thread diameter (else replace) | 11.5 mm | - | TM engine p.14 |
+| Cylinder head bolt minimum thread diameter (else replace) | 11.5 mm | - | 6A-137 |
 | Lower to upper block bolts (main bearings), step 1 | 50 ± 5 | 5 ± 0.5 | 6A-148 |
 | Lower to upper block bolts, step 2 | 90° ± 5° | - | 6A-148 |
 | Connecting rod cap bolts (always new), step 1 | 50 ± 5 | 5 ± 0.5 | 6A-148 |
@@ -157,42 +157,35 @@ Wheel nut misprint: pages 3F-4, 4A-4 and 4A-9 print "11÷17 Kg-m (110÷117 Nm)".
 | Timing belt tensioner nut | 40 | 4 | 6A-148, 6A-29 |
 | Timing belt tensioner bracket bolt | 25 | 2.5 | 6A-149 |
 | Timing cover bolts, upper and lower | 7.5 | 0.75 | 6A-148, 6A-29 |
-| Sound-proofing upper cover nuts | 5 | 0.5 | 6A-29 |
 | Camshaft drive gear bolts | 25 | 2.5 | 6A-149 |
-| Camshaft cover nuts | 18 | 1.8 | 6A-151 |
 | Cylinder head cover bolts | 10 | 1.0 | 6A-149 |
 | Auxiliary organs group pulley bolts | 100 | 10 | 6A-150 |
 | Fan hub to water pump nut (left-hand thread) | 40, then 110° ± 10° | 4 | 6A-148 |
-| Fan to hub bolts | 6 | 0.6 | 6A-148 |
 | Water pump to block bolts (sealant 790961) | 50 | 5 | 6A-148 |
 | Thermostat box screws / cover nuts | 18 | 1.8 | 6A-149, 6B-7 |
 | Coolant temperature transmitter to thermostat box (sealant) | 30 | 3.0 | 6A-151 |
 | Generator belt tensioner bolt | 45 | 4.5 | 6A-148 |
-| Generator front bracket bolts | 50 | 5 | 6A-148 |
 | Starter motor bolts | 41 | 4.1 | 6A-149 |
 | Intake and exhaust manifold nuts | 25 | 2.5 | 6A-149 |
-| Turbocharger to exhaust manifold nuts | 25 | 2.5 | 6A-150, 6A-63 |
-| Exhaust elbow to turbocharger bolts | 25 | 2.5 | 6A-150 |
+| Turbocharger to exhaust manifold nuts | 25 | 2.5 | 6A-149, 6A-63 |
+| Exhaust elbow to turbocharger bolts | 25 | 2.5 | 6A-149 |
 | Turbo oil inlet pipe union | 25 | 2.5 | 6A-149 |
 | Turbo oil drain union bolts / drain adapter to block | 25 / 40 | 2.5 / 4.0 | 6A-150 |
 | Oil pressure switch | 40 | 4.0 | 6A-149 |
 | Oil pressure switch adapter / turbo oil inlet connection to block | 80 | 8.0 | 6A-150 |
 | Oil pan bolts | 18 | 1.8 | 6A-151 |
-| Oil strainer bolts | 25 | 2.5 | 6A-151 |
 | Piston cooling oil injector bolts | 40 | 4.0 | 6A-151 |
 | Oil pressure regulating valve plug | 65 | 6.5 | 6A-150 |
-| Vacuum pump bolts M8 / M6 | 18 / 12 | 1.8 / 1.2 | 6A-150 |
 | Power steering pump nuts | 35 | 3.5 | 6A-150 |
 | Electro-injector clamp bolts | 40 | 4.0 | 6A-148 |
 | High pressure pump nuts | 25 | 2.5 | 6A-149 |
 | High pressure pump splined hub nut M12 / M14 | 55 / 80 | 5.5 / 8.0 | 6A-149 |
-| High pressure pipe union nuts: pump outlet, rail inlet, rail outlet, injector inlet | 20 | 2.0 | 6A-152 |
-| Fuel return multiple connector union | 27 | 2.7 | 6A-152 |
+| High pressure pipe union nuts: pump outlet, rail inlet, rail outlet, injector inlet | 20 | 2.0 | 6A-151 |
+| Fuel return multiple connector union | 27 | 2.7 | 6A-151 |
 | Rail fixing nuts | 25 | 2.5 | 6A-152 |
 | Rail pressure sensor | 35 | 3.5 | 6A-152 |
 | Rail flow limiters / pressure limiter valve | 45 | 4.5 | 6A-152 |
 | Engine mounting bolts M12 | 74 to 90 | 7.4 to 9.0 | 6A-151 |
-| Silent-blocks to engine mounting nuts | 49 | 4.9 | 6A-151 |
 | Gearbox to engine nuts and bolts | 40 to 60 | 4 to 6 | 6A-151 |
 | Flywheel housing bolts | 70 to 100 | 7 to 10 | 6A-151 |
 
@@ -229,7 +222,7 @@ Internal gearbox and transfer torques: GBX (7A-38) and TRF (7D-35).
 | Drive flange screws (front and rear) | 35 to 42.5 | 3.5 to 4.25 | 4A-22, 4B-12 | AXL |
 | Swivel housing (hemisphere) flange and spindle flange fixings | 35 to 42.5 | 3.5 to 4.25 | 4A-22 | AXL |
 | Rear flange and caliper support flange fixings | 35 to 42.5 | 3.5 to 4.25 | 4B-12 | AXL |
-| Hub lock nut (key ref. 161950) | 120 to 140 | 12 to 14 | 4A-21, 4A-22 | AXL |
+| Hub lock nut (key ref. 161950) | 120 to 140 | 12 to 14 | 4A-20, 4A-22 | AXL |
 | Upper and lower swivel pin fixings | 70 | 7 | 4A-22 | AXL |
 | Swivel oil seal retainer screws | 8 to 11 | 0.8 to 1.1 | 4A-22 | AXL |
 | Pinion flange nut, front differential | 117.5 (7E-12 step 13 prints 112.4) | 11.75 | 4A-22, 7E-17 | DIF, AXL |
@@ -327,7 +320,9 @@ Internal gearbox and transfer torques: GBX (7A-38) and TRF (7D-35).
 | Crown wheel run-out, maximum | 0.1 mm | 7E-17 | DIF |
 | Pinion turning resistance without oil seal, front / rear | 13 to 15.2 / 12.3 to 14.3. Unit printed as "Kg" in the 7E-17 table and as "Kg-m (130 ÷ 152 Nm)" / "(123 ÷ 143 Nm)" in the text on 7E-11 and 7E-16. Read the PDF before setting preload | 7E-17, 7E-11, 7E-16 | DIF |
 
-### 4.4 Clutch (pedal values apply; release parts differ on ZF, see caveat) - KB: CLU
+### 4.4 Clutch - KB: CLU
+
+Section 7C is written around the LT-85 installation. The Parts Catalogue lists the same clutch cover, disc and slave cylinder for both gearboxes, but a different release bearing, fork and push rod for ZF (Fig. 41A). Not confirmed for this vehicle.
 
 | Item | Value | Page |
 |---|---|---|
@@ -350,34 +345,27 @@ Internal gearbox and transfer torques: GBX (7A-38) and TRF (7D-35).
 | Valve timing | inlet opens 8° BTDC, closes 37° ABDC; exhaust opens 48° BBDC, closes 8° ATDC | 6A-14 | GEN |
 | Compression at TDC, cranking, oil at 40 to 50 °C | 20 ± 2.6 bar; minimum 16 bar | 6A-13 | GEN |
 | Idle speed / maximum no-load speed | 800 ± 25 rpm / 4200 ± 50 rpm | 6A-13 | GEN |
-| Cylinder head thickness | 150 ± 0.1 mm; maximum removal 0.4 mm | TM engine p.11 | ENG |
-| Piston protrusion and head gasket | 0.40 to 0.60 mm: gasket 1.20 mm fitted; 0.61 to 0.80 mm: gasket 1.40 mm fitted; spread between pistons below 0.2 mm | TM engine p.17 | ENG |
-| Valve recess, inlet / exhaust | 1.2 to 1.5 mm / 1.0 to 1.3 mm | TM engine p.12 | ENG |
+| Cylinder head thickness | 150 ± 0.1 mm; maximum removal 0.4 mm | 6A-116 | ENG |
+| Piston protrusion and head gasket | 0.40 to 0.60 mm: gasket 1.20 mm fitted; 0.61 to 0.80 mm: gasket 1.40 mm fitted; spread between pistons below 0.2 mm | 6A-133 | ENG |
+| Valve recess, inlet / exhaust | 1.2 to 1.5 mm / 1.0 to 1.3 mm | 6A-20 | ENG |
 | Injector protrusion, common rail | 3.7 to 4.3 mm (6A-21). TM prints only the mechanical-injection value 2.230 to 2.690 mm | 6A-21 | ENG |
-| Cylinder bore, standard | 94.402 to 94.432 mm | TM engine p.15 | ENG |
-| Piston diameter, standard (10 mm from skirt base) | 94.306 to 94.320 mm | TM engine p.28 | ENG |
-| Piston to cylinder play | 0.082 to 0.126 mm | TM engine p.28 | ENG |
-| Ring end gap, 1st / 2nd / 3rd | 0.20 to 0.35 / 0.30 to 0.50 / 0.30 to 0.55 mm | TM engine p.31 | ENG |
+| Cylinder bore, standard | 94.402 to 94.432 mm | 6A-17 | ENG |
+| Piston diameter, standard (measured at height X = 10 mm, see figure) | 94.306 to 94.320 mm | 6A-17 | ENG |
+| Piston to cylinder play | 0.082 to 0.126 mm | 6A-17 | ENG |
+| Ring end gap, 1st / 2nd / 3rd | 0.20 to 0.35 / 0.30 to 0.50 / 0.30 to 0.55 mm | 6A-18 | ENG |
 | Main journals 1-4 / journal 5 | 80.182 to 80.208 mm / 86.182 to 86.208 mm | 6A-19 | ENG |
 | Crankpin journals | 56.515 to 56.538 mm | 6A-19 | ENG |
 | Main bearing clearance | 0.032 to 0.102 mm | 6A-19 | ENG |
-| Big-end bearing clearance | 0.035 to 0.083 mm | 6A-132, 6A-133 | ENG |
-| Crankshaft end play | 0.060 to 0.310 mm | TM engine p.25 | ENG |
-| Crankshaft undersizes | 0.254 and 0.508 mm | TM engine p.22 | ENG |
-| Gudgeon pin diameter | **Contradiction:** 31.994 to 32.000 mm (TM p.29, 6A-104/106) vs 31.990 to 31.996 mm (6A-17) | as shown | ENG |
+| Big-end bearing clearance | 0.035 to 0.083 mm | 6A-19, 6A-133 | ENG |
+| Crankshaft end play | 0.060 to 0.310 mm | 6A-19 | ENG |
+| Crankshaft undersizes | 0.254 and 0.508 mm | 6A-19 | ENG |
+| Gudgeon pin diameter | **Contradiction:** 31.994 to 32.000 mm (TM engine chapter p.29, 6A-104/106) vs 31.990 to 31.996 mm (6A-17) | as shown | ENG |
 | Camshaft journal / radial play | 33.934 to 33.950 mm / 0.035 to 0.081 mm | 6A-21 | ENG |
 | Turbocharger shaft play, radial / axial (no unit printed) | 0.396 to 0.602 / 0.034 to 0.106 | 6A-15 | EXH |
 
 More engine tolerances (valve guides, seats, springs, rings, rods): ENG sections 4 to 7.
 
-### 4.6 Gearbox and transfer box internals - LT-85 values, see the gearbox caveat
-
-| Item | Value | Page | KB |
-|---|---|---|---|
-| Gear end play 1st, 2nd, 3rd, 5th | 0.075 to 0.125 mm; limit 0.190 mm | 7A-39 | GBX |
-| Synchro and bearing plays | 0.00 to 0.08 mm | 7A-39 | GBX |
-| Transfer main shaft gear end play (no unit printed) | 0.05 to 0.15 | 7D-36 | TRF |
-| Transfer bearing preload shim range (no unit printed) | 0.025 to 0.076 | 7D-36 | TRF |
+Gearbox and transfer box internal plays (LT-85 values, see the gearbox caveat): GBX (7A-39) and TRF (7D-36).
 
 ---
 
@@ -392,9 +380,9 @@ More engine tolerances (valve guides, seats, springs, rings, rods): ENG sections
 | Wastegate actuator, pressure at maximum lift (5 mm) | 1.45 ± 0.039 bar (6A-15); 1.45 ± 0.04 bar (6C-52) | 6A-15, 6C-52 | EXH, GEN |
 | Rail pressure | 150 to 1350 bar; maximum 1350 bar | 6C-19 | FUEL |
 | Electric feed pump | 2.5 bar delivery; more than 155 l/h; internal relief above 5 bar | 6C-28 | FUEL |
-| High pressure pump minimum supply pressure | 0.5 bar | TM fuel p.19 | FUEL |
+| High pressure pump minimum supply pressure | 0.5 bar | TM fuel chapter p.19 | FUEL |
 | Fuel filter | 5 micron; internal working pressure 0.6 bar | 6C-29 | FUEL |
-| Fuel temperature limits | above 75 °C rail pressure reduced; above 90 °C power reduced to 60 % | TM fuel p.13 | FUEL |
+| Fuel temperature limits | above 75 °C rail pressure reduced; above 90 °C power reduced to 60 % | TM fuel chapter p.13 | FUEL |
 | Thermostart (intake pre/post heating) active | coolant, intake air or fuel below 0 °C (6C-4); Owner's Manual says below 2 °C, lamp on about 35 to 40 s | 6C-4, OM 4-2 | FUEL |
 | Thermostat starts to open, common rail | 82 ± 2 °C (6A-15). The running data on 6B-7 and the description on 6B-2 say 79 ± 2 °C (the 6A-15 figure for mechanical injection) | 6A-15, 6B-7 | COOL, GEN |
 | Thermostat fully open | 110 °C; travel at least 7 mm at 97 °C, at most 10.5 mm at 110 °C | 6A-15, 6B-7 | COOL |
@@ -439,7 +427,7 @@ More engine tolerances (valve guides, seats, springs, rings, rods): ENG sections
 | LL Wiper, wash | 15 A | OM 5-26 |
 | In-line fuses, main harness | ECM supply 25 A and 10 A; fuel pump relay 10 A; fuel heater relay 15 A; starting heater valve relay 10 A; diagnosis 5 A (+IG) and 5 A (battery +) | Electrical Diagrams-2 |
 | In-line fuse, instrument panel harness | rear fog relay 10 A | Electrical Diagrams-2 |
-| Relay box at left wing (injection) | 25 A, 10 A, 5 A; circuits not stated in the Owner's Manual | OM 5-27 |
+| Relay box at left wing (injection) | 25 A, 10 A, 5 A; circuits not stated in the Owner's Manual | OM 5-26 |
 | Micro-relay box on bulkhead (injection) | 10 A, 5 A, 10 A, 15 A; circuits not stated in the Owner's Manual | OM 5-27 |
 
 Fuse box positions, top row left to right: A, A, B, C, D, E, F; bottom row: G, H, I, J, K, L, LL. The manuals contain no relay table and no alternator or starter ratings.
@@ -461,7 +449,7 @@ Fuse box positions, top row left to right: A, A, B, C, D, E, F; bottom row: G, H
 |---|---|---|---|
 | System voltage / battery | 12 V negative ground; battery part PS-610004 "VB 88 AH" | 8-1; Parts Catalogue FIG.55 | ELE |
 | Fuel temperature sensor (NTC, ECU pins A15/A30); coolant temperature sensor (A1/A30) has the same curve | -40 °C 48.30 kOhm; -20 °C 15.46; 0 °C 5.89; 20 °C 2.50; 40 °C 1.17; 60 °C 0.59; 80 °C 0.32; 100 °C 0.19; 120 °C 0.11 kOhm | 6C-42 | ELE, FUEL |
-| Sensor supply at harness connector, sensor unplugged, ignition on | 5 V | TM fuel p.15 | FUEL |
+| Sensor supply at harness connector, sensor unplugged, ignition on | 5 V | TM fuel chapter p.15 | FUEL |
 | Electric feed pump | 13.5 V, below 5 A; coil resistance 28.5 Ohm at 20 °C; ECU pins A7 / A8 (relay) | 6C-28 | FUEL, ELE |
 | Fuel heater relay | ECU pin A32; 15 A fuse | 6C-37, Electrical Diagrams-2 | ELE |
 | ECU | Bosch MS 6.3, two 43-pole connectors (A engine, B vehicle); pin lists 6C-37 and 6C-39 | 6C-37 | ELE |
@@ -503,7 +491,7 @@ LT-85 ratios, not confirmed for the ZF gearbox (see the gearbox caveat). KB: GBX
 | Transfer low | 3.319 | 3.320 |
 | Differentials, front and rear (43:11) | 3.909 | 3.909 |
 
-The table on 7D-2 prints the high and low transfer columns under swapped headings; the assignment above follows 10-3 and the Owner's Manual. Shift 2H to 4H on the move only below 90 km/h and in a straight line (OM, KB: `11-Owner-Guide/Driving-and-Maintenance/driving-maintenance.md`).
+The table on 7D-2 prints the high and low transfer columns under swapped headings; the assignment above follows 10-3 and the Owner's Manual. Shift 2H to 4H on the move only below 90 km/h and in a straight line (OM 4-7, KB: `11-Owner-Guide/Driving-and-Maintenance/driving-maintenance.md`).
 
 ---
 
@@ -533,6 +521,6 @@ The manuals contradict each other on the braked towing limit and on the maximum 
 
 | Towing item | Value | Page |
 |---|---|---|
-| Nose weight | about 10 % of gross trailer weight | OM 9 (KB: TOW) |
-| Vehicle being towed, no free wheel hubs: gearbox neutral, transfer in 2H | at most 160 km at a stretch | OM 6 (KB: TOW) |
-| Vehicle being towed with one axle lifted | at most 50 km/h | OM 6 (KB: TOW) |
+| Nose weight | about 10 % of gross trailer weight | OM 9-3 (KB: TOW) |
+| Vehicle being towed, no free wheel hubs: gearbox neutral, transfer in 2H | at most 160 km at a stretch | OM 9-8, 9-10 (KB: TOW) |
+| Vehicle being towed with one axle lifted | at most 50 km/h | OM 9-8, 9-10 (KB: TOW) |
