@@ -27,13 +27,24 @@ Note: slight play on the flap pivot is normal.
 
 **Permanent fix:** Replace wastegate actuator (see Sourcing section below). Must match original boost pressure rating.
 
-## Factory Boost Pressure (Verified)
+## Wastegate Actuator Pressures (Service Manual)
 
-**Maximum boost pressure: 1.45 ± 0.039 bar**
+These are the pressures applied to the wastegate actuator ("pressure limiting valve") in the bench test, not a maximum boost figure. The manuals do not give a single "maximum boost" number.
 
-Source: `Service Manual PS10.pdf`, Section 6A "Engine Repair", General Characteristics → "OVERFEEDING" table, **page 227**. The table column is headed for the 8140.43S.4 (Common Rail with intercooler). Engine plate on this vehicle reads 8140.43P; the same Mitsubishi TD04 turbo is used across the 8140.43 family so the spec is expected to apply, but a 43P-specific column has not been confirmed. Verify by re-reading pages around 227 if certainty is needed.
+Service Manual 6C-52 (PDF page 434), Mitsubishi turbo, Common Rail column:
 
-Implication: any replacement actuator must have a spring rated to crack at ~1.4-1.5 bar gauge. **Earlier "0.8-1.0 bar" estimates were general knowledge and are wrong for this engine.**
+| Rod lift | Pressure |
+|---|---|
+| Minimum lift, 1 mm | 1.21 ± 0.02 bar |
+| Maximum lift, 5 mm | 1.45 ± 0.04 bar |
+
+The General Characteristics table in section 6A (PDF page 226) gives 1.29 ± 0.019 bar for minimum and 1.45 ± 0.039 bar for maximum in both engine columns. 1.29 bar is the mechanical injection figure on 6C-52, so for this common rail engine use 6C-52.
+
+The manual's engine columns are headed 8140.43C (mechanical injection) and 8140.43S (common rail). The plate on this vehicle reads 8140.43P; it is the common rail engine.
+
+Test procedure (6C-52): disconnect the pipe from the actuator, fit a test pipe, put a dial gauge on the rod end and zero it, apply the specified pressure and check the lift. If the pressure does not hold, replace the valve.
+
+Implication: a replacement actuator should start to move at about 1.2 bar and reach full stroke at about 1.45 bar. Earlier notes in this repo called 1.45 bar "maximum boost pressure" and before that "0.8-1.0 bar"; both were wrong.
 
 ## Sourcing (EU only — see `Knowledge Base/Owner/sourcing-preferences.md`)
 
@@ -50,7 +61,7 @@ Implication: any replacement actuator must have a spring rated to crack at ~1.4-
 ### Preferred standalone-actuator source (verified live, requires contact form)
 - **Depotop.com (FR)** — `https://depotop.com/actuator/wastegate-49377-07010`
   - "Actuator pour IVECO 49377-07000 / 49377-07010", ~€85 TTC
-  - Spring rating not published — must request via on-site form
+  - Spring rating not published — must request via on-site form (target: starts opening ~1.2 bar, full stroke ~1.45 bar)
   - Form text to send (in French) is in conversation history; ask for spring rating in bar before ordering
 
 ### Other verified EU whole-turbo options (backup)
@@ -81,7 +92,7 @@ Two viable paths:
 
 **Recommended approach:** inspect cartridge first (10 min: pull intake hose, wiggle compressor wheel, look for oil), then pick path based on result.
 
-## In-Situ Actuator Replacement Procedure (research summary)
+## In-Situ Actuator Replacement Procedure (web research summary, not from the manuals)
 
 The actuator on a TD04L 49377-07000 **can** be replaced with the turbo still on the engine:
 - 2× 12mm bolts thread directly into the aluminum compressor housing (accessible from outside)
@@ -91,7 +102,7 @@ The actuator on a TD04L 49377-07000 **can** be replaced with the turbo still on 
 
 Procedure:
 1. **Mark current rod position** (count threads under locknut, photo) — preserves boost setting
-2. Disconnect vacuum reference hose
+2. Disconnect the pressure reference hose
 3. Pop E-clip off clevis pin (flat screwdriver) — have spare E-clips ready
 4. Slide clevis off wastegate arm pin
 5. Undo 2× 12mm bracket bolts from compressor housing
@@ -103,7 +114,7 @@ Gotchas:
 - **Tight clearance** — use a stubby 12mm socket, may need to flex intercooler/intake hose aside
 - **Don't grease the new rod** — should run clean and dry
 
-Bench test before driving: hand pump 0.7-0.9 bar to actuator nipple, watch for 1-2mm rod travel. Do not exceed 1.0 bar during test.
+Bench test before driving (Service Manual 6C-52): apply pressure to the actuator nipple with a dial gauge on the rod end. Rod lift should be 1 mm at 1.21 ± 0.02 bar and 5 mm at 1.45 ± 0.04 bar, and the pressure must hold. An earlier note here said 0.7-0.9 bar and "do not exceed 1.0 bar"; that did not come from the manual.
 
 Setup: preload rod 1-2mm (1-2 full turns from flap-just-closed) so wastegate seats firmly at idle.
 
@@ -116,14 +127,14 @@ Pressure-tested at 0.5 bar and found:
 
 ## Boost Gauge
 
-Recommended: mechanical 0-2 bar gauge, tee into wastegate actuator pressure line. Confirms actual boost and wastegate behavior. Shows both vacuum (off-throttle) and boost (under load).
+Recommended: mechanical 0-2.5 bar gauge, tee into wastegate actuator pressure line. Confirms actual boost and wastegate behavior. Use a gauge that reads past 1.5 bar.
 
 ## Next Steps
 
 1. **Inspect turbo cartridge** — pull intake hose, wiggle compressor wheel for axial/radial play, check housing for oil. Decides actuator-only vs whole-turbo.
 2. **Soak bracket bolts** with penetrating oil now (front-loading — gives best chance of clean removal whichever path is chosen)
 3. **If turbo passes inspection:**
-   - Submit Depotop contact form with French message asking for spring rating in bar (target ~1.4-1.5 bar)
+   - Submit Depotop contact form with French message asking for spring rating in bar (target: starts opening ~1.2 bar, full stroke ~1.45 bar)
    - Order spare E-clips at the same time
    - Adjust wastegate rod nut / try spacers in the meantime to reduce flutter
 4. **If turbo fails inspection:**

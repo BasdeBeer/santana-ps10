@@ -2,36 +2,53 @@
 
 Retrofitting cruise control using the existing Bosch MS 6.3 EDC capability with custom buttons.
 
+**Status:** blocked by the speedometer fault (`Projects/Speedometer Issue/`). The EDC needs a reliable speed signal. Crimp pins are ordered.
+
 ## Files
 
-- [Shopping List](shopping-list.md) - What to buy and where
-- [Wiring Plan](wiring-plan.md) - How to wire it, step by step
+- [Wiring Plan](wiring-plan.md) - How each switch works and the build steps
+- [Shopping List](shopping-list.md) - What to buy, what is ordered
 - [EDC Housing B Pinout](edc-housing-b-pinout.md) - Full connector pin reference
-- [Research Notes](research-notes.md) - Forum findings and background info
+- [Research Notes](research-notes.md) - Forum findings and background
+- [Fallback Options](fallback-options.md) - Troubleshooting, diagnostic connector, ECU enable options
 
 ## The Short Version
 
-The ECU already supports cruise control. Brake and clutch switches are already wired. You just need to:
+The ECU supports cruise control and the brake and clutch switches are already wired. To do:
 
-1. Buy 4x Bosch BDK 2.8mm crimp pins (P/N 1928498056)
-2. Solder wires to them
-3. Insert into EDC Housing B at pins 1, 25, 32, 33
-4. Route wires through firewall to cabin
-5. Connect to momentary buttons fed by fused 12V ignition
-6. Test
+1. Solder wires to 4x Bosch BDK 2.8mm crimp pins (P/N 1928498056)
+2. Insert into EDC Housing B at pins 1, 25, 32, 33
+3. Route wires through the firewall to the cabin
+4. Pin 32: permanent fused 12V ignition. Pins 33, 1, 25: momentary buttons fed by the same fused 12V
+5. Test
 
-Minimum viable: just wire pin 33 (SET+) for "hold current speed". Brake/clutch cancel automatically.
+## Decision: Pin 32 Wired Permanently
 
-## Key Technical Details
+Pin 32 (cable 8154) uses normally-closed logic: continuous 12V = system armed, 0V = system off and stored speed erased. Source: Iveco forum t8593 and the Iveco Aufbauherstellerschulung document (web-sourced, to be confirmed by testing).
 
-**Pin 32 (cable 8154) uses normally-closed logic.** Continuous 12V = system armed. 0V = system off + stored speed erased. Source: Iveco forum t8593 and Aufbauherstellerschulung document.
+Pin 32 goes permanently to fused 12V ignition, so the system arms with the key. Only three momentary buttons are needed: SET+ (pin 33), SET- (pin 1), RES (pin 25). Brake and clutch cancel.
 
-**Recommended wiring:** Wire pin 32 permanently to fused 12V ignition (no toggle needed). System arms with key, disarms with key. Brake/clutch cancel safely. Only 3 momentary buttons needed: SET+ (pin 33), SET- (pin 1), RES (pin 25).
+## Evidence
 
-**Decision:** Simple permanent wire on pin 32 (preferred over toggle switch).
+From the PS10 Service Manual:
+- 6C-45: actuators with a continuous ON/OFF signal include "Cruise control (if fitted)"
+- 6C-44: clutch and brake pedal sensors deactivate "cruise control (if fitted)"
+- 6C-46: blink code 13 = Cruise Control (if fitted)
 
-## Background
+Web-sourced and owner-supplied:
+- The Housing B pinout labels pins 1, 25, 32, 33 as cruise control
+- Forum reports: 1999-2006 Daily III with electronic injection worked without ECU coding. The PS10 has the same MS 6.3 EDC family, but this is unconfirmed for the PS10 until tested
 
-- Forum evidence: 140+ posts confirm every electronically-injected 1999-2006 Daily III worked plug-and-play. No ECU coding needed. PS10 has the same MS 6.3 EDC with 8140.43P engine.
-- **Fallback if not enabled:** Send ECU to specialist (ECU Connection UK, ~EUR 150-300) for 24C16 EEPROM bench programming. 38-pin round diagnostic connector with K-Line protocol; standard OBD tools don't work.
-- **Why:** Highway cruise comfort. No stalk fits PS10 column.
+## Using It (from forum reports)
+
+1. Drive above 30 km/h (some report 40), in gear, clutch released
+2. Press SET+ once. The EDC holds the current speed
+3. Tap SET+ / SET- to adjust
+4. Brake or clutch cancels and keeps the stored speed; RES resumes it
+5. There is no dashboard indicator
+
+## If It Does Not Work
+
+See [fallback-options.md](fallback-options.md): check power, brake and clutch switches, grounds and pin positions before assuming the ECU needs enabling.
+
+**Why:** Highway cruise comfort. No Daily stalk fits the PS10 column.

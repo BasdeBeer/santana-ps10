@@ -1,6 +1,6 @@
 # Fallback Options - If Cruise Control Doesn't Engage
 
-> **Source:** Iveco forums (t5519, t8912), MHH AUTO forum, web research on Bosch MS 6.3 ECU programming, ECU tuning service listings. This is web-sourced information.
+> **Source (all web-sourced unless marked as Service Manual):** Iveco forums (t5519, t8912), MHH AUTO forum, web research on Bosch MS 6.3 ECU programming, ECU tuning service listings. This is web-sourced information.
 
 ## Before Assuming the ECU Needs Work
 
@@ -26,16 +26,39 @@ Cruise only engages above ~30 km/h. Test at 50+ km/h on a straight road.
 
 ## The Diagnostic Situation
 
-### Your PS10's connector
-The PS10 uses a **38-pin round Iveco diagnostic connector** (not standard OBD-II). It's located above the clutch pedal. The MS 6.3 speaks **ISO 9141 K-Line protocol** (KWP2000), not CAN.
+### Connector and pins
+The PS10 has a **38-pin round Iveco diagnostic connector**, not an OBD-II socket. The MS 6.3 communicates over a K-Line, not CAN (web-sourced).
 
-### Why your adapter doesn't work
-Standard OBD-II scan tools likely can't communicate because:
-- The adapter may not map the K-Line pin correctly from the 38-pin round to the 16-pin OBD-II socket
-- Your scan tool may not support the Iveco-specific dialect of KWP2000
-- Some tools report "short circuit to ground (0.00V)" on MS 6.3, requiring direct chip access instead
+Verified in the Service Manual (6C-39, PDF page 421):
 
-### Tools that actually work with MS 6.3
+| ECU connector B pin | Signal | Diagnosis connector pin |
+|---|---|---|
+| 7 | K line | 2 |
+| 19 | L line | 1 |
+| 28 | Phase signal | 23 |
+
+Web-sourced, not in the Service Manual text and partly contradictory between sources: pin 27 = +12V, pin 30 = ground (some sources add 4/5 ground and 16 +12V). Measure before relying on it.
+
+### The 38-pin to OBD adapter
+The owner has a 38-pin to 16-pin OBD adapter. Seller and forum descriptions put 38-pin pin 2 on OBD pin 7 (the standard K-Line position), which matches the Service Manual, so the adapter is probably wired correctly. Check with a multimeter:
+
+1. Continuity 38-pin pin 2 to OBD pin 7.
+2. Continuity pin 30 to OBD pin 4 or 5, and pin 27 to OBD pin 16.
+3. On the car, ignition on: about 12V between socket pins 27 and 30.
+
+The more likely reason a scan tool fails is the tool: generic OBD-II readers are widely reported not to talk to the MS 6.3 (research 12-2026, from search summaries only; the forum pages themselves could not be opened).
+
+### Tools reported to connect (web-sourced, unverified)
+| Tool | Reported result |
+|------|-----------------|
+| MaxiECU Iveco | Engine fault codes and live data on a 2002 2.8 Daily |
+| MultiEcuScan + KKL (VAG-COM 409.1 type) USB cable | Fault codes only (2010 thread); other KKL software failed |
+| Delphi / Autocom | Worked through a 38-pin adapter |
+| FiCOM | Vendor claims support for 2000-2006 Daily |
+
+Sources: multiecuscan.net forum t=258, ivecoforums.com t5388, mhhauto.com "How to read Engine Ecu Iveco Daily 2.8JTD 2002", pinoutguide.com Iveco 38 pole diagnostic connector.
+
+### Dealer and bench tools
 | Tool | Type | Cost | Notes |
 |------|------|------|-------|
 | Iveco EASY / Eltrac | Genuine dealer tool | ~EUR 2,300+ | Full access, but one user saw cruise "always off" with no option to change |
@@ -83,7 +106,7 @@ If another Iveco Daily III with the same 8140.43 engine had factory cruise, its 
 
 ## Path 4: Iveco EASY Clone (~EUR 50-100)
 
-Try a cheap clone of the Iveco EASY diagnostic software. It communicates over K-Line via the 38-pin connector. Your existing adapter might work with this software. One forum user saw cruise parameters in EASY, though options were limited. Worth trying before more expensive options.
+Try a cheap clone of the Iveco EASY diagnostic software. It communicates over K-Line via the 38-pin connector, so the existing 38-pin to OBD adapter should be usable with it. One forum user saw cruise parameters in EASY, though options were limited. Worth trying before more expensive options.
 
 ## What the Evidence Suggests
 

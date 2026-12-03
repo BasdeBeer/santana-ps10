@@ -1,137 +1,116 @@
 # Wiring Plan - Cruise Control Retrofit
 
-## How It Works
+> Web-sourced (Iveco forum threads) plus the owner-supplied Housing B pinout. Not from the PS10 manuals.
 
-Each cruise function is a simple switch. Press a button, 12V goes to an EDC pin. The ECU does the rest.
+## Approach
 
-```
-                          ┌─── [SET+]  ───► EDC Pin 33 (cable 8157) - engage / increase speed
-                          │
- 12V IGN ─── 5A fuse ───┤─── [SET-]  ───► EDC Pin 1  (cable 8156) - decrease speed
-                          │
-                          ├─── [RES]   ───► EDC Pin 25 (cable 8155) - resume last speed
-                          │
-                          └─── [OFF]   ───► EDC Pin 32 (cable 8154) - cancel cruise
-```
+Wire pin 32 permanently to 12V ignition (system always armed when key is on). Three momentary buttons for SET+, SET-, RES mounted in cabin. Wires route through firewall to crimp pins in EDC Housing B.
 
-All buttons are **momentary, normally open**. Press = 12V signal. Release = no signal.
-
-Brake pedal and clutch pedal already cancel cruise automatically (pins 31 and 38 are wired from factory).
+Optional: add a latching toggle on pin 32 instead of permanent wire, if you want a master kill switch.
 
 ---
 
-## Minimum Viable: Just SET+
+## Parts
 
-If you only want "hold current speed", wire just one button:
+| Item | Qty | Part Number | Est. Cost |
+|------|-----|-------------|-----------|
+| Bosch BDK 2.8mm socket contacts | 4 | 1928498056 | ~EUR 2-4 |
+| Automotive wire 0.75mm2 | ~5m | - | ~EUR 5 |
+| Momentary push buttons (NO) | 3 | - | ~EUR 5-15 |
+| Inline fuse holder + 5A fuse | 1 | - | ~EUR 3 |
+| Heat shrink tubing | assorted | - | - |
+| Firewall grommet (if needed) | 1 | - | ~EUR 2 |
+| *Optional:* latching toggle (SPST, 12V) | 1 | - | ~EUR 3-5 |
 
-```
- 12V IGN ─── 5A fuse ─── [SET+ button] ─── wire ─── EDC Pin 33
-```
-
-That's it. Press the button at your desired speed, release the accelerator, engine holds speed. Tap brake or clutch to cancel.
+**Total: EUR 15-30.** See [shopping-list.md](shopping-list.md) for what is already ordered.
 
 ---
 
-## Step by Step
+## How Each Switch Works
 
-### 1. Disconnect battery
-You're working on the ECU connector. Disconnect the negative terminal.
+### Pin 32 - ARM (permanent wire or toggle)
 
-### 2. Prepare crimp pins (engine bay work)
+The EDC needs continuous 12V on this pin to listen for cruise commands. No 12V = system completely deaf.
 
-For each wire:
-1. Cut ~1.5m of 0.75mm² wire (enough to reach from ECU through firewall to cabin)
-2. Strip 5-6mm off one end
-3. Tin the stripped wire with solder
-4. Place wire in the open barrel of the BDK 2.8mm socket contact (P/N 1928498056)
-5. Solder from below, let solder wick into the barrel
-6. Fold the insulation barrel tabs over the wire jacket for strain relief
-7. Heat shrink over the joint up to the pin shoulder
+**Simplest approach:** Wire it straight from fused 12V ignition. System arms automatically with the key. Brake and clutch still cancel safely. No switch needed.
 
-Label each wire:
-- **Pin 33** = SET+ (most important)
-- **Pin 1** = SET-
-- **Pin 25** = RES
-- **Pin 32** = OFF
+**With toggle:** Flip ON = armed. Flip OFF = cruise killed AND stored speed erased. Forum users with the Daily stalk say they never use the OFF ring.
 
-### 3. Insert pins into EDC Housing B
+### Pin 33 - SET+ (momentary button)
 
-1. Release Housing B from the ECU (it may have a locking lever or clip)
-2. Looking at the connector face, locate the empty pin positions using the layout:
+Press once to engage cruise at current speed. Tap while cruising to increase speed (~1 km/h per tap). Hold to accelerate continuously.
+
+### Pin 1 - SET- (momentary button)
+
+Tap while cruising to decrease speed (~1 km/h per tap). Hold to decelerate continuously.
+
+### Pin 25 - RES (momentary button)
+
+After brake/clutch cancel, press to resume the last stored speed. Does NOT work if pin 32 was de-energized (stored speed is erased when system disarms).
+
+### Brake / Clutch (already wired)
+
+Cancel cruise but preserve stored speed. Preferred cancel method for daily use. Clutch cancel may cause brief engine rev-up (normal on manual).
+
+---
+
+## Build Steps
+
+### Phase 1: ECU Side (Engine Bay)
+
+1. **Prep crimp pins.** For each of the 4 pins: cut ~1.5m of 0.75mm2 wire, strip 5-6mm, solder to the BDK 2.8mm socket contact's open barrel, heat shrink the joint. Label each wire.
+2. **Disconnect battery.**
+3. **Release Housing B** from the ECU.
+4. **Insert pins** into correct positions (see [edc-housing-b-pinout.md](edc-housing-b-pinout.md)):
+   - Pin 1 (SET-): top row, far right
+   - Pin 25 (RES): second row area
+   - Pin 32 (ARM): bottom rows
+   - Pin 33 (SET+): bottom rows
+5. **Tug each wire** to confirm the pin clicked and locked.
+6. **Reconnect Housing B.**
+7. **Route wires** along existing loom, through firewall to cabin.
+
+### Phase 2: Cabin Side
 
 ```
-Row 1: [12][11][10][ 9][ 8][ 7][ 6][ 5][ 4][ 3][ 2][ 1] ← PIN 1 (SET-) here
-Row 2: [24][23][22][21][20][19][18][17][16][15][14][13]
-Row 3: [43][42][41][40][39][38][37][36][35][34][33][32] ← PIN 32 (OFF) + PIN 33 (SET+)
-       ...                              [31][30][29][28][27][26][25] ← PIN 25 (RES)
+                                    ┌── permanent wire ──────── Pin 32
+                                    │
+Fuse box ► 5A fuse ► 12V IGN ──────┼── [SET+] momentary ───── Pin 33
+                                    │
+                                    ├── [SET-] momentary ───── Pin 1
+                                    │
+                                    └── [RES]  momentary ───── Pin 25
 ```
 
-3. Insert each pin straight into its cavity. Push until it clicks (the internal latch grabs)
-4. Gently tug each wire to confirm it's locked
-5. Reconnect Housing B to the ECU
+1. Find 12V ignition-positive source (fuse F11, fuse 24, or any source live only with key ON).
+2. Wire through inline 5A fuse.
+3. **Pin 32 wire:** connect directly to fused 12V (or through toggle switch).
+4. **Button wires:** connect fused 12V to one terminal of each button, other terminal to its EDC pin wire.
+5. **Mount buttons.** Suggested: `[SET-] [SET+] [RES]` in a row near steering column or centre console.
 
-### 4. Route wires to cabin
+### Phase 3: Test
 
-1. Bundle the wires with cable ties
-2. Follow existing wiring loom where possible
-3. Pass through the firewall. Options:
-   - Existing rubber grommet with spare capacity
-   - Near the accelerator cable pass-through
-   - Near the clutch cable / hydraulic line pass-through
-4. Seal the grommet after passing wires through (silicone or similar)
-
-### 5. Wire the cabin side
-
-1. Find your 12V ignition source:
-   - **Option A:** The unconnected plug in the steering column (12V + 12V-ign you found)
-   - **Option B:** Tap from the fuse box (fuse F11 or fuse 24)
-   - Must be live only when ignition is ON
-2. Connect through the **5A inline fuse**
-3. Wire fused 12V to one terminal of each button (common feed)
-4. Wire the other terminal of each button to its respective EDC wire:
-   - SET+ button → wire going to pin 33
-   - SET- button → wire going to pin 1
-   - RES button → wire going to pin 25
-   - OFF button → wire going to pin 32
-5. Solder all connections, heat shrink everything
-
-### 6. Mount buttons
-
-Your call where to put them. Ideas:
-- Blank switch slot on dashboard (if available)
-- Small panel mounted near steering column
-- Centre console near gear lever
-
-### 7. Reconnect battery and test
-
-**Electrical check (ignition on, engine off):**
-- Multimeter: verify 12V at button common rail
-- Press each button, measure 12V at the corresponding wire at the EDC end
-- Check dashboard for any new warning lights
+**Electrical check (engine off, key ON):**
+- 12V at common rail after fuse
+- 12V at pin 32 wire (continuous)
+- 12V at pin 33/1/25 wires only when respective button pressed
+- No new EDC warning lights
 
 **Road test:**
-1. Drive to a quiet road, reach ~50 km/h
-2. Press SET+
-3. Release accelerator
-4. Engine should hold speed
-5. Tap brake to cancel
-6. Try RES to resume
-7. Try SET+ / SET- to adjust speed in small increments
+1. Drive to 50+ km/h, in gear, clutch released
+2. Press SET+ once, release accelerator
+3. Car should hold speed
+4. Test: brake cancel, then RES to resume
+5. Test: SET+/SET- to adjust speed
+6. Test: clutch cancel (shift gear), then RES
+
+**If nothing happens:** See [fallback-options.md](fallback-options.md). Check pin positions, brake/clutch switches, instrument cluster ground, fuses.
 
 ---
 
-## If It Doesn't Work
+## Notes
 
-| Symptom | Check |
-|---------|-------|
-| Nothing happens when pressing SET+ | Measure 12V at EDC pin 33 while pressing. If 12V present but no cruise: ECU may need cruise enabled via diagnostics |
-| Cruise engages then immediately cancels | Brake or clutch switch may be stuck/faulty. Measure pins 31 and 38 with pedals released |
-| Warning light on dashboard | Read EDC blink codes (diagnosis button) |
-| Works but won't hold speed accurately | Normal for first test. EDC needs vehicle speed signal (already has it from injection system) |
-
-## Safety Notes
-
-- This is low-current signaling only (milliamps). No risk of damaging the ECU.
-- The 5A fuse protects against short circuits in your wiring.
-- Cruise will always disengage on brake or clutch press (factory safety, independent of your buttons).
-- Test on a quiet road first. Get a feel for how it engages/disengages before using in traffic.
+- Low-current signals only (~10mA max per pin). No relays needed.
+- 5A fuse is for short-circuit protection only.
+- Iveco Daily stalk (42535373 / 42558821) won't fit PS10 steering column.
+- A warning light after the install: read the EDC blink codes with the diagnosis button (Service Manual 6C-45). Code 13 is cruise control, 15 clutch switch, 16 brake switch, 11 vehicle speed (6C-46).

@@ -23,13 +23,14 @@
 | Brake fluid | 20-02-2026 / 121,388 km | DOT-4 |
 | Wastegate actuator diagnosed | 04-2026 / ~121,400 km | Rod stuck open; freed with MoS2, replacement actuator needed (49377-07000) |
 | Transfer case oil | 03-04-2026 / 121,700 km | Kroon-Oil SP Gear 1011 (75W-90 GL-5+), 2.8L |
-| Oil + oil filter | 30-07-2026 / 124,072 km | |
+| Oil + oil filter | 30-07-2026 / 124,072 km | Kroon-Oil Armado Synth LSP Ultra 10W-40 |
 
 ## Upcoming / Planned
 
 | Item | Status | Notes |
 |------|--------|-------|
-| Engine oil + filter | Done 30-07-2026 | Done at 124,072 km. Next due ~139,072 km or 07-2027 (15,000 km / 12 months) |
+| Engine oil + filter | Done 30-07-2026 | Done at 124,072 km. Next due 07-2027 (12 months, applies under 15,000 km/year) or 154,072 km, whichever comes first (Service Manual 0B-2) |
+| Timing belt | Unknown, check | No replacement on record. Schedule: 90,000 km / 72 months normal, 60,000 km / 48 months severe use (Service Manual 0B-2, 0B-3). Overdue unless it was replaced within the last 72 months |
 | Transfer case oil | Done 03-04-2026 | Kroon-Oil SP Gear 1011. Next due ~151,700 km or 04-2028 |
 | Rear differential oil | Soon | Last done 08-08-2024 / 109,553 km — within 30k interval but approaching. Needs 2.5L SAE 80W-90 GL-5 |
 | Wastegate actuator replacement | Planned | Actuator 49377-07000 / 07010. Temporarily freed with MoS2 |
@@ -40,17 +41,16 @@
 |---------|----------|---------|
 | Kroon-Oil SP Gear 1011 (75W-90 GL-5+) | ~0.2 L remaining | Transfer case done — leftover only |
 | Kroon-Oil Gearlube GL-5 80W-90 | 1.6 L | Rear differential (needs 2.5L — short ~0.9L) |
-| Kroon-Oil Armado Synth LSP Ultra 10W-40 | 1.5 L | Engine oil (needs ~7.0L total with filter — short ~5.5L) |
+| Kroon-Oil Armado Synth LSP Ultra 10W-40 | Unknown | Used for the 30-07-2026 oil change; remaining quantity not checked |
 
 ## Parts to Source
 
 | Part | Specification | Sources |
 |------|--------------|---------|
-| Wastegate actuator | For Mitsubishi TD04L 49377-07000 / 07010, Iveco 500372214 | Depotop.com (~€85), eBay, AliExpress. Must match original boost pressure rating. |
+| Wastegate actuator | For Mitsubishi TD04L 49377-07000 / 07010, Iveco 500372214 | Depotop.com (~€85), eBay, AliExpress. Must match the original actuator pressures (see Turbo & Boost Reference). |
 | Kroon-Oil Gearlube GL-5 80W-90 | 1 L extra needed for rear diff | Any Kroon-Oil retailer |
-| Kroon-Oil Armado Synth LSP Ultra 10W-40 | ~5.5 L extra needed for engine oil change | Any Kroon-Oil retailer |
 | Air filter restriction gauge | Donaldson X002352 ServiSignal, 25" H₂O / 6.23 kPa | shop.donaldson.com, eBay (search X002352). 1/8" NPT fitting, mounts on air cleaner housing. Red flag indicator when filter needs replacement. |
-| Boost gauge (optional) | Mechanical, 0-2 bar range | Tee into wastegate actuator pressure line. Useful for verifying wastegate opens at correct pressure after actuator replacement. |
+| Boost gauge (optional) | Mechanical, 0-2.5 bar range | Tee into wastegate actuator pressure line. Useful for verifying wastegate opens at correct pressure after actuator replacement. |
 
 ## Turbo & Boost Reference
 
@@ -58,11 +58,11 @@
 |------|-------|-------|
 | Turbo model | Mitsubishi TD04L (49377-07000) | Confirmed on vehicle |
 | Iveco P/N | 500372214 | Stamped on housing |
-| Typical factory boost | ~0.8-1.0 bar | General knowledge — not verified in PS10 manual |
+| Wastegate actuator pressure | 1.21 ± 0.02 bar at 1 mm rod lift, 1.45 ± 0.04 bar at 5 mm | Service Manual 6C-52, Mitsubishi turbo, common rail. Actuator test pressures, not a boost limit |
 | Wastegate type | Internal, mechanical actuator | Diaphragm + spring, rod connects to flap via screw thread + nut |
 | Wastegate lubrication | MoS2 penetrating oil only | Silicone burns off at exhaust temps |
 | Air filter max restriction | 25" H₂O / 6.23 kPa | Replace filter at or before this threshold |
 
 ## Notes
 - Santana part numbers often differ from the underlying Iveco/OEM brand part numbers for the same component. When searching for parts, cross-reference both Santana and Iveco/aftermarket numbers.
-- At ~121,000 km, the vehicle has completed a full 120k maintenance cycle. Next cycle repeats from the beginning of the schedule.
+- The Service Manual schedule (0B-2) runs to 120,000 km and then repeats at the same intervals.
